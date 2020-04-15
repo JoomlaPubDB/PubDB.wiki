@@ -25,12 +25,17 @@ trigger durch den Aufruf:
 ## Main View "Controller"
 components/com_pubdb/views/publicationlists/view.html.php
 setzen der Parameter, so dass die Liste automatisch generiert werden kann.
-$this->state = $this->get('State');
-$this->items = $this->get('Items');
-$this->pagination = $this->get('Pagination');
-$this->params = $app->getParams('com_pubdb');
-$this->filterForm = $this->get('FilterForm');
-$this->activeFilters = $this->get('ActiveFilters');
+`$this->state = $this->get('State');`
+
+`$this->items = $this->get('Items');`
+
+`$this->pagination = $this->get('Pagination');`
+
+`$this->params = $app->getParams('com_pubdb');`
+
+`$this->filterForm = $this->get('FilterForm');`
+
+`$this->activeFilters = $this->get('ActiveFilters');`
 
 ## Frontend View DAtei
 components/com_pubdb/views/publicationlists/tmpl/default.php
