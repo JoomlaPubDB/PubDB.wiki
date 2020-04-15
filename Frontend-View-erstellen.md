@@ -3,7 +3,8 @@
 ##  Filter
 /components/com_pubdb/models/forms/filter_[list_model].xml
 XML Definition der Filter, wird dann durch die View mit
-`code` $this->filterForm = $this->get('FilterForm');
+
+`$this->filterForm = $this->get('FilterForm');`
 
 geladen und automatisch generiert im Frontend
 filter.search in state ist z.B. das suchfeld
@@ -19,7 +20,7 @@ funktion getListQuery generiert die DB Abfrage
 funktion getItems liefert dann die Objekte als ItemList an die View
 trigger durch den Aufruf:
 
-`code` $this->items = $this->get('Items');
+`$this->items = $this->get('Items');`
 
 ## Main View "Controller"
 components/com_pubdb/views/publicationlists/view.html.php
