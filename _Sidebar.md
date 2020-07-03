@@ -1,1 +1,1 @@
-sdf
+[Admin Doku](https://github.com/RobertStrobel/PubDB/wiki/Admin-Dokumetation)
