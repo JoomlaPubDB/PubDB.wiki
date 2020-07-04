@@ -10,6 +10,7 @@ Für jede View wird hier der entsprechende Controller erstellt und bereitgestell
 Hier wurden Hilfsklassen erstellt, welche in verschiedene Klassen bzw. Logiken eingebunden und eingesetzt werden konnten. So können Funktionen der PubdbLiteraturesCitation Klasse in verschiedenen Controllern und Views genutzt werden.
 ### Languages
 Bei den Sprachen gibt es zwei Dateien:
+
 [de-DE.com_pubdb.ini](https://github.com/RobertStrobel/PubDB/blob/master/administrator/languages/de-DE/de-DE.com_pubdb.ini "de-DE.com_pubdb.ini")
 
 Wird für die Darstellung in den Views genutzt bzw. die Administration der Menüeinträge.
