@@ -69,4 +69,18 @@ Die default.php wird hauptsächlich für die Listenansichten genutzt hier wird e
 
 ## Site
 
+Nahezu identisch zur Administration, hier werden jedoch alle Einstellungen für die Front End View vorgenommen, also die Ausgabe auf der Webseite selbst.
+
+### Controllers
+Controller Klassen welche jede View benötigt.
+
+### Helpers
+Helper Klasse, wird bei diesem Projekt jedoch nicht verwendet, da die Helper in der Administration gesammelt wurden.
+### Models
+Model-Klassen, Fields und XML-Forms wie auch bei der Administration.
+Für die Anzeige wird jedoch hauptsächlich die [publicationlists.php](https://github.com/RobertStrobel/PubDB/blob/master/site/models/publicationlists.php "publicationlists.php") genutzt, diese stellt die Publikationsliste dar.
+Hier befindet sich auch die Logik für die Datenbankabfragen der Publikationsliste
+### Views
+View Dateien für die Erstellung der Menü-Einträge. Auch hier hauptsächlich die View [publicationlists](https://github.com/RobertStrobel/PubDB/tree/master/site/views/publicationlists "publicationlists").
+
 # Modul
