@@ -2,7 +2,7 @@
 
 ## Administration
 In diesem Dateipfad werden alle Dateien für die Administation der Komponente im Joomla! Administrationsbereich editiert.
-#### Assets
+### Assets
 Wurde in diesem Projekt nicht benötigt, da die Administration nur mit Joomla! Standards erstellt werden konnte.
 ### Controllers
 Für jede View wird hier der entsprechende Controller erstellt und bereitgestellt. Hier können z.B. bestimmte Tasks wie der Import bzw. Export der Daten gesteuert werden.
