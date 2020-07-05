@@ -11,13 +11,13 @@ class to export literature in BibTeX formatting for download
 ---
 ### Methods
 * [public __construct()](#method___construct)
-* [public startExport()](./#method_startExport)
-* [private getItems()](./#method_getItems)
-* [private formatItems()](./#method_formatItems)
-* [private buildBibTexOutput()](./#method_buildBibTexOutput)
-* [private getCiteKey()](./#method_getCiteKey)
-* [private formatAuthors()](./#method_formatAuthors)
-* [private formatBibTexString()](./#method_formatBibTexString)
+* [public startExport()](#method_startExport)
+* [private getItems()](#method_getItems)
+* [private formatItems()](#method_formatItems)
+* [private buildBibTexOutput()](#method_buildBibTexOutput)
+* [private getCiteKey()](#method_getCiteKey)
+* [private formatAuthors()](#method_formatAuthors)
+* [private formatBibTexString()](#method_formatBibTexString)
 ---
 ### Details
 * File: [PubdbBibTexExporter.php](../files/PubdbBibTexExporter.md)
@@ -40,7 +40,7 @@ public __construct(  $ids)
 ```
 
 **Details:**
-* Inherited From: [\PubDB\PubdbBibTexExporter](../classes/PubDB.PubdbBibTexExporter.md)
+* Inherited From: [\PubDB\PubdbBibTexExporter]()
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -62,7 +62,7 @@ Public entry point to trigger export, call database function to get all items
 and build export
 
 **Details:**
-* Inherited From: [\PubDB\PubdbBibTexExporter](../classes/PubDB.PubdbBibTexExporter.md)
+* Inherited From: [\PubDB\PubdbBibTexExporter]()
 
 **Returns:** string - formatted BibTeX String
 
@@ -83,7 +83,7 @@ private getItems() : mixed
 Query database to get all records of stored literature and if id filter exists use only these
 
 **Details:**
-* Inherited From: [\PubDB\PubdbBibTexExporter](../classes/PubDB.PubdbBibTexExporter.md)
+* Inherited From: [\PubDB\PubdbBibTexExporter]()
 
 **Returns:** mixed
 
@@ -105,7 +105,7 @@ Loop through all Items and map all values to corresponding bibtex fields
 If an extra formatting function exists use it in addition
 
 **Details:**
-* Inherited From: [\PubDB\PubdbBibTexExporter](../classes/PubDB.PubdbBibTexExporter.md)
+* Inherited From: [\PubDB\PubdbBibTexExporter]()
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -131,7 +131,7 @@ Build BibTeX Literature Blocks from given items and generate random citekey for 
 and remove empty fields
 
 **Details:**
-* Inherited From: [\PubDB\PubdbBibTexExporter](../classes/PubDB.PubdbBibTexExporter.md)
+* Inherited From: [\PubDB\PubdbBibTexExporter]()
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -156,7 +156,7 @@ private getCiteKey(  $item) : string
 generate unique citekey for corresponding literature with it's author, year and random number
 
 **Details:**
-* Inherited From: [\PubDB\PubdbBibTexExporter](../classes/PubDB.PubdbBibTexExporter.md)
+* Inherited From: [\PubDB\PubdbBibTexExporter]()
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -182,7 +182,7 @@ Format Authors of an Literature with last and first name
 In addition connect them with an "and" to get BibTeX format
 
 **Details:**
-* Inherited From: [\PubDB\PubdbBibTexExporter](../classes/PubDB.PubdbBibTexExporter.md)
+* Inherited From: [\PubDB\PubdbBibTexExporter]()
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -211,7 +211,7 @@ Format strings to get ensure BibTex format.
 Add Brackets, replace special chars with escaping etc
 
 **Details:**
-* Inherited From: [\PubDB\PubdbBibTexExporter](../classes/PubDB.PubdbBibTexExporter.md)
+* Inherited From: [\PubDB\PubdbBibTexExporter]()
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -223,21 +223,3 @@ Add Brackets, replace special chars with escaping etc
 | Tag | Version | Description |
 | --- | ------- | ----------- |
 | since |  | v0.0.5 |
-
-
----
-
-### Top Namespaces
-
-* [\PubDB](../namespaces/PubDB.html.md)
-
----
-
-### Reports
-* [Errors - 18](../reports/errors.md)
-* [Markers - 0](../reports/markers.md)
-* [Deprecated - 0](../reports/deprecated.md)
-
----
-
-This document was automatically generated from source code comments on 2020-07-05 using [phpDocumentor](http://www.phpdoc.org/) and [fr3nch13/phpdoc-markdown](https://github.com/fr3nch13/phpdoc-markdown)
