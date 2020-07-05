@@ -10,7 +10,7 @@ class to export literature in BibTeX formatting for download
 ### Properties
 ---
 ### Methods
-* [public __construct()](./#method___construct)
+* [public __construct()](#method___construct)
 * [public startExport()](./#method_startExport)
 * [private getItems()](./#method_getItems)
 * [private formatItems()](./#method_formatItems)
