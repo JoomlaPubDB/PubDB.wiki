@@ -1,12 +1,9 @@
-# [My Project Documentation](../home.md)
-
-# Class: \PubdbBibTexExporter
-### Namespace: [\](../namespaces/default.md)
----
 **Summary:**
 
 Class PubdbBibTexExporter
-class to export literature in BibTeX formatting for download
+Class for downloading the literature in BibTex format.
+The class can be used for single and multiple exports.
+Integration by calling the registered Joomla Helpers
 
 ---
 ### Constants
