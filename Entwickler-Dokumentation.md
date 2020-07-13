@@ -1,0 +1,4 @@
+
+
+Der Einstieg in die PHP Doku ist hier:
+[PHP Klassen Dokumentation](PHP-Doku)
