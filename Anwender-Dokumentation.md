@@ -1,23 +1,34 @@
 
 Die Verwendung von Funktionen und der grafischen Benutzeroberfläche lässt sich anhand einer visuellen Vorführung sehr gut nachvollziehen. Deshalb wurde die Verwendung der Extension von der Installation bis zur Deinstallation anhand von Bildschirmaufnahmen dokumentiert.
 Da es sich um ein Open-Source-Projekt handelt, sollen auch die Tutorials für jeden verfügbar sein.
-Die übersichtliche Gestaltung und Ordnung der Tutorials erfolgt über einen eingerichteten Channel namens „Joomla PubDB“. Das Anlegen von Playlists und die eindeutige Benennung der Videos ermöglicht ein schnelles auffinden des gewünschten Topics. Der Channel ist über diesen [Link](https://www.youtube.com/channel/UCHPz5TWr02ssu2oEKpHy68w) erreichbar.
+Die übersichtliche Gestaltung und Ordnung der Tutorials erfolgt über einen eingerichteten Channel namens „Joomla PubDB“. Der Channel ist über diesen [Link](https://www.youtube.com/channel/UCHPz5TWr02ssu2oEKpHy68w) erreichbar.
 <br>
 <br>
 Dabei wurde streng darauf geachtet, dass das Ende des einen Videos der Startpunkt des nächstens bildet. Einzelne Videos wurden möglichst kurzgehalten und mit einem eindeutigen Titel versehen. Dadurch kann auch das entsprechende Tutorial zum gesuchten Thema sehr schnell gefunden werden.
 Es wurde folgende Playlist mit den entsprechenden Videos erstellt: 
-<ul>• PubDB: Installation, Konfiguration, Literaturverwaltung
-o 1 Extension zippen und installieren
-Hier wird gezeigt wo die Extension zu finden ist und wie sich aus dem Source-Code ein installierbares .zip-File erstellen lässt. An- schließend wird die Installation in Joomla! durchgeführt.
-o 2 Installieren der Extension
-Dieses Video zeigt die Installation der Extension, wenn man das .zip-File schon hat.
-o 3 Einzelnen Literatureintrag anlegen
-Im Admin-Backend kann manuell ein Literatureintrag erstellt werden. Die Eingabe der Daten kann zentral unter dem Menü- Punkt "Publikationen --> neu“ erfolgen. Dabei kann aus schon angelegten Datenbankeinträgen gewählt werden oder unter dem zugehörigen Reiter ein neuer Eintrag angelegt werden.
-o 4 Person, Verlag oder Schlüsselwort anlegen
-Einzelne Personen, Verlage oder Schlüsselwörter können auch unabhängig voneinander direkt angelegt werden. Dies kann di- rekt unter dem entsprechenden Menüpunkt erledigt werden. An- schließend können die Einträge bei den Publikationen verwendet werden.
-o 5 Literaturliste als Menü-Punkt anlegen
-Die angelegten Literatureinträge können durch das Anlegen von Menüpunkten veröffentlicht werden. In diesem Video wird exemplarisch ein Menüpunkt angelegt und das dadurch erzielte Ergebnis präsentiert.
-o 6 Literaturdaten importieren
+* [PubDB: Installation, Konfiguration, Literaturverwaltung](https://www.youtube.com/playlist?list=PLz4tlIoBD0NY_LWyk_TBbkKZ_SwxlIGq8)
+  * [1 Extension zippen und installieren](https://www.youtube.com/watch?v=d6mwQd2fgSg&list=PLz4tlIoBD0NY_LWyk_TBbkKZ_SwxlIGq8&index=1)
+   <br> Hier wird gezeigt wo die Extension zu finden ist und wie sich aus dem Source-Code ein installierbares .zip-File erstellen lässt. 
+   Anschließend wird die Installation in Joomla! durchgeführt.<br>
+   [![1 Extension zippen und installieren](http://img.youtube.com/vi/d6mwQd2fgSg/0.jpg)](http://www.youtube.com/watch?v=d6mwQd2fgSg "1 Extension zippen und installieren")
+
+  * [2 Installieren der Extension](https://www.youtube.com/watch?v=M-_nvV9pwQo&list=PLz4tlIoBD0NY_LWyk_TBbkKZ_SwxlIGq8&index=2)<br>
+    Dieses Video zeigt die Installation der Extension, wenn man das .zip-File schon hat.<br>
+ [![2 Installieren der Extension](http://img.youtube.com/vi/M-_nvV9pwQo/0.jpg)](http://www.youtube.com/watch?v=M-_nvV9pwQo "2 Installieren der Extension")
+ 
+  * [3 Einzelnen Literatureintrag anlegen](https://www.youtube.com/watch?v=ESkFMW0UkoY&list=PLz4tlIoBD0NY_LWyk_TBbkKZ_SwxlIGq8&index=3)<br>
+    Im Admin-Backend kann manuell ein Literatureintrag erstellt werden. Die Eingabe der Daten kann zentral unter dem Menü-Punkt "Publikationen --> neu“ erfolgen. Dabei kann aus schon angelegten Datenbankeinträgen gewählt werden oder unter dem zugehörigen Reiter ein neuer Eintrag angelegt werden.<br>
+[![3 Einzelnen Literatureintrag anlegen](http://img.youtube.com/vi/ESkFMW0UkoY/0.jpg)](http://www.youtube.com/watch?v=ESkFMW0UkoY "3 Einzelnen Literatureintrag anlegen")
+
+  * [4 Person, Verlag oder Schlüsselwort anlegen](https://www.youtube.com/watch?v=yybjeLNGqCw&list=PLz4tlIoBD0NY_LWyk_TBbkKZ_SwxlIGq8&index=4)<br>
+Einzelne Personen, Verlage oder Schlüsselwörter können auch unabhängig voneinander direkt angelegt werden. Dies kann direkt unter dem entsprechenden Menüpunkt erledigt werden. Anschließend können die Einträge bei den Publikationen verwendet werden.<br>
+[![4 Person, Verlag oder Schlüsselwort anlegen](http://img.youtube.com/vi/yybjeLNGqCw/0.jpg)](http://www.youtube.com/watch?v=yybjeLNGqCw "4 Person, Verlag oder Schlüsselwort anlegen")
+
+  * [5 Literaturliste als Menü-Punkt anlegen](https://www.youtube.com/watch?v=aRtPEX4-rL8&list=PLz4tlIoBD0NY_LWyk_TBbkKZ_SwxlIGq8&index=5)<br>
+Die angelegten Literatureinträge können durch das Anlegen von Menüpunkten veröffentlicht werden. In diesem Video wird exemplarisch ein Menüpunkt angelegt und das dadurch erzielte Ergebnis präsentiert.<br>
+[![5 Literaturliste als Menü-Punkt anlegen](http://img.youtube.com/vi/aRtPEX4-rL8/0.jpg)](http://www.youtube.com/watch?v=aRtPEX4-rL8 "5 Literaturliste als Menü-Punkt anlegen")
+
+  * 6 Literaturdaten importieren
 Um dem Administrator auch das veröffentlichen der Bibliografie zu ermöglichen, gibt es die Möglichkeit des Imports. Die biblio- graphischen Angaben können aus einer
 
 ADMIN-DOKUMENTATION 25
