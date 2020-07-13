@@ -1,3 +1,3 @@
-# [ Admin Doku](https://github.com/RobertStrobel/PubDB/wiki/Admin-Dokumetation)
+# [ Admin Doku](https://github.com/RobertStrobel/PubDB/wiki/Admin-Dokumentation)
 <br>
 [ test](https://github.com/RobertStrobel/PubDB/wiki/test)
