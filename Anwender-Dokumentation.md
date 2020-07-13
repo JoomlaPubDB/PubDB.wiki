@@ -28,13 +28,14 @@ Einzelne Personen, Verlage oder Schlüsselwörter können auch unabhängig vonei
 Die angelegten Literatureinträge können durch das Anlegen von Menüpunkten veröffentlicht werden. In diesem Video wird exemplarisch ein Menüpunkt angelegt und das dadurch erzielte Ergebnis präsentiert.<br>
 [![5 Literaturliste als Menü-Punkt anlegen](http://img.youtube.com/vi/aRtPEX4-rL8/0.jpg)](http://www.youtube.com/watch?v=aRtPEX4-rL8 "5 Literaturliste als Menü-Punkt anlegen")
 
-  * 6 Literaturdaten importieren
-Um dem Administrator auch das veröffentlichen der Bibliografie zu ermöglichen, gibt es die Möglichkeit des Imports. Die biblio- graphischen Angaben können aus einer
+  * [6 Literaturdaten importieren](https://www.youtube.com/watch?v=vh8hi9uwj0U&list=PLz4tlIoBD0NY_LWyk_TBbkKZ_SwxlIGq8&index=6)<br>
+Um dem Administrator auch das veröffentlichen der Bibliografie zu ermöglichen, gibt es die Möglichkeit des Imports. Die biblio- graphischen Angaben können aus einer Literaturdatenverwaltungssoftware als .bib-File exportiert werden. Diese Datei kann anschließend importiert werden und die Inhalte sind sofort verfügbar. Dadurch kann sehr schnell eine bestehende, umfangreiche Bibliografie veröffentlicht werden.<br>
+[![6 Literaturdaten importieren](http://img.youtube.com/vi/vh8hi9uwj0U/0.jpg)](http://www.youtube.com/watch?v=vh8hi9uwj0U "6 Literaturdaten importieren")
 
-ADMIN-DOKUMENTATION 25
- Literaturdatenverwaltungssoftware als .bib-File exportiert wer- den. Diese Datei kann anschließend importiert werden und die Inhalte sind sofort verfügbar. Dadurch kann sehr schnell eine be- stehende, umfangreiche Bibliografie veröffentlicht werden.
-o 7 Menü-Eintrag Literaturliste konfigurieren, Export
-Die Anzeige einer Literaturliste kann im Backend unter dem an- gelegten Menüpunkt konfiguriert werden. Hier können einzelne Elemente gewählt und Filter gesetzt werden. Die Literaturanga- ben können dem Website-Besucher auch gruppiert präsentiert werden. Des Weiteren wird hier definiert was dem Besucher für Funktionen zur Verfügung gestellt werden. Dem Besucher kann die Auswahl verschiedener Zitierstile und der Export der Litera- turliste ermöglicht werden. Zur übersichtlichen Gestaltung kann eine Paginierung und das einblenden verschiedener Filter erfol- gen.
+  * [7 Menü-Eintrag Literaturliste konfigurieren, Export](https://www.youtube.com/watch?v=zBVUnR79vZE&list=PLz4tlIoBD0NY_LWyk_TBbkKZ_SwxlIGq8&index=7)<br>
+Die Anzeige einer Literaturliste kann im Backend unter dem angelegten Menüpunkt konfiguriert werden. Hier können einzelne Elemente gewählt und Filter gesetzt werden. Die Literaturangaben können dem Website-Besucher auch gruppiert präsentiert werden. Des Weiteren wird hier definiert was dem Besucher für Funktionen zur Verfügung gestellt werden. Dem Besucher kann die Auswahl verschiedener Zitierstile und der Export der Literaturliste ermöglicht werden. Zur übersichtlichen Gestaltung kann eine Paginierung und das einblenden verschiedener Filter erfolgen.<br>
+[![7 Menü-Eintrag Literaturliste konfigurieren, Export](http://img.youtube.com/vi/zBVUnR79vZE/0.jpg)](http://www.youtube.com/watch?v=zBVUnR79vZE "7 Menü-Eintrag Literaturliste konfigurieren, Export")
+
 o 8 Modul anlegen und in Beitrag einbinden
 Die eben unter Punkt „7 Menü-Eintrag Literaturliste konfigurie- ren, Export“ beschriebenen Konfigurationsmöglichkeiten zur Veröffentlichung stehen dem Administrator auch beim Anlegen von Modulen zur Verfügung. Dadurch lassen sich thematisch un- terschiedlich zusammengesetzte Listen erstellen und als Modul in Beiträge einbinden.
 o 9 Zitierstil erstellen
