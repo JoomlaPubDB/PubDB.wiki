@@ -7,6 +7,11 @@ Hilfreiche Tipps / in der Entwicklung aufgefallene Besonderheiten:
 
 Hauptsächlich bearbeitete Dateien:
 * [PubdbBibTexExporter](PubdbBibTexExporter)
+* [PubdbBibTexImporter](PubdbBibTexImporter)
+* [PubdbControllerImporter](PubdbControllerImporter)
+* [PubdbControllerPublicationlists](PubdbControllerPublicationlists)
+* [PubdbModelPublicationlists](PubdbModelPublicationlists)
+* [ModPubdbHelper](ModPubdbHelper)
 
 Der Einstieg in die PHP Doku ist hier:
 [PHP Klassen Dokumentation](PHP-Doku)
