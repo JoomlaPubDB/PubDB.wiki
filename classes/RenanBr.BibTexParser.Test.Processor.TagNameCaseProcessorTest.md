@@ -1,7 +1,7 @@
 # [PubDB](../home.md)
 
 # Class: \RenanBr\BibTexParser\Test\Processor\TagNameCaseProcessorTest
-### Namespace: [\RenanBr\BibTexParser\Test\Processor](../namespaces/RenanBr.BibTexParser.Test.Processor.md)
+### Namespace: [\RenanBr\BibTexParser\Test\Processor](../namespaces/RenanBr.BibTexParser.Test.Processor)
 ---
 ---
 ### Constants
@@ -10,11 +10,11 @@
 ### Properties
 ---
 ### Methods
-* [public testLower()](../classes/RenanBr.BibTexParser.Test.Processor.TagNameCaseProcessorTest.md#method_testLower)
-* [public testUpper()](../classes/RenanBr.BibTexParser.Test.Processor.TagNameCaseProcessorTest.md#method_testUpper)
+* [public testLower()](../RenanBr.BibTexParser.Test.Processor.TagNameCaseProcessorTest.md#method_testLower)
+* [public testUpper()](../RenanBr.BibTexParser.Test.Processor.TagNameCaseProcessorTest.md#method_testUpper)
 ---
 ### Details
-* File: [administrator/helpers/vendor/renanbr/bibtex-parser/tests/Processor/TagNameCaseProcessorTest.php](../files/administrator.helpers.vendor.renanbr.bibtex-parser.tests.Processor.TagNameCaseProcessorTest.md)
+* File: [administrator/helpers/vendor/renanbr/bibtex-parser/tests/Processor/TagNameCaseProcessorTest.php](../files/administrator.helpers.vendor.renanbr.bibtex-parser.tests.Processor.TagNameCaseProcessorTest)
 * Package: Default
 * Class Hierarchy: 
   * [\PHPUnit\Framework\TestCase]()
@@ -35,7 +35,7 @@ public testLower()
 ```
 
 **Details:**
-* Inherited From: [\RenanBr\BibTexParser\Test\Processor\TagNameCaseProcessorTest](../classes/RenanBr.BibTexParser.Test.Processor.TagNameCaseProcessorTest.md)
+* Inherited From: [\RenanBr\BibTexParser\Test\Processor\TagNameCaseProcessorTest](../RenanBr.BibTexParser.Test.Processor.TagNameCaseProcessorTest)
 
 
 
@@ -48,7 +48,7 @@ public testUpper()
 ```
 
 **Details:**
-* Inherited From: [\RenanBr\BibTexParser\Test\Processor\TagNameCaseProcessorTest](../classes/RenanBr.BibTexParser.Test.Processor.TagNameCaseProcessorTest.md)
+* Inherited From: [\RenanBr\BibTexParser\Test\Processor\TagNameCaseProcessorTest](../RenanBr.BibTexParser.Test.Processor.TagNameCaseProcessorTest)
 
 
 

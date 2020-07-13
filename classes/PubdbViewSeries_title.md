@@ -1,7 +1,7 @@
 # [PubDB](../home.md)
 
 # Class: \PubdbViewSeries_title
-### Namespace: [\](../namespaces/default.md)
+### Namespace: [\](../namespaces/default)
 ---
 **Summary:**
 
@@ -12,16 +12,16 @@ View to edit
 * No constants found
 ---
 ### Properties
-* [protected $state](../classes/PubdbViewSeries_title.md#property_state)
-* [protected $item](../classes/PubdbViewSeries_title.md#property_item)
-* [protected $form](../classes/PubdbViewSeries_title.md#property_form)
+* [protected $state](../PubdbViewSeries_title.md#property_state)
+* [protected $item](../PubdbViewSeries_title.md#property_item)
+* [protected $form](../PubdbViewSeries_title.md#property_form)
 ---
 ### Methods
-* [public display()](../classes/PubdbViewSeries_title.md#method_display)
-* [protected addToolbar()](../classes/PubdbViewSeries_title.md#method_addToolbar)
+* [public display()](../PubdbViewSeries_title.md#method_display)
+* [protected addToolbar()](../PubdbViewSeries_title.md#method_addToolbar)
 ---
 ### Details
-* File: [administrator/views/series_title/view.html.php](../files/administrator.views.series_title.view.html.md)
+* File: [administrator/views/series_title/view.html.php](../files/administrator.views.series_title.view.html)
 * Package: Com_Pubdb
 * Class Hierarchy: 
   * [\Joomla\CMS\MVC\View\HtmlView]()
@@ -72,7 +72,7 @@ public display(string  $tpl = null) : void
 Display the view
 
 **Details:**
-* Inherited From: [\PubdbViewSeries_title](../classes/PubdbViewSeries_title.md)
+* Inherited From: [\PubdbViewSeries_title](../PubdbViewSeries_title)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -97,7 +97,7 @@ protected addToolbar() : void
 Add the page title and toolbar.
 
 **Details:**
-* Inherited From: [\PubdbViewSeries_title](../classes/PubdbViewSeries_title.md)
+* Inherited From: [\PubdbViewSeries_title](../PubdbViewSeries_title)
 ##### Throws:
 | Type | Description |
 | ---- | ----------- |

@@ -1,7 +1,7 @@
 # [PubDB](../home.md)
 
 # Class: \PubdbModelCitationstyle
-### Namespace: [\](../namespaces/default.md)
+### Namespace: [\](../namespaces/default)
 ---
 **Summary:**
 
@@ -12,20 +12,20 @@ Pubdb model.
 * No constants found
 ---
 ### Properties
-* [public $typeAlias](../classes/PubdbModelCitationstyle.md#property_typeAlias)
-* [protected $text_prefix](../classes/PubdbModelCitationstyle.md#property_text_prefix)
-* [protected $item](../classes/PubdbModelCitationstyle.md#property_item)
+* [public $typeAlias](../PubdbModelCitationstyle.md#property_typeAlias)
+* [protected $text_prefix](../PubdbModelCitationstyle.md#property_text_prefix)
+* [protected $item](../PubdbModelCitationstyle.md#property_item)
 ---
 ### Methods
-* [public getTable()](../classes/PubdbModelCitationstyle.md#method_getTable)
-* [public getForm()](../classes/PubdbModelCitationstyle.md#method_getForm)
-* [public getItem()](../classes/PubdbModelCitationstyle.md#method_getItem)
-* [public duplicate()](../classes/PubdbModelCitationstyle.md#method_duplicate)
-* [protected loadFormData()](../classes/PubdbModelCitationstyle.md#method_loadFormData)
-* [protected prepareTable()](../classes/PubdbModelCitationstyle.md#method_prepareTable)
+* [public getTable()](../PubdbModelCitationstyle.md#method_getTable)
+* [public getForm()](../PubdbModelCitationstyle.md#method_getForm)
+* [public getItem()](../PubdbModelCitationstyle.md#method_getItem)
+* [public duplicate()](../PubdbModelCitationstyle.md#method_duplicate)
+* [protected loadFormData()](../PubdbModelCitationstyle.md#method_loadFormData)
+* [protected prepareTable()](../PubdbModelCitationstyle.md#method_prepareTable)
 ---
 ### Details
-* File: [administrator/models/citationstyle.php](../files/administrator.models.citationstyle.md)
+* File: [administrator/models/citationstyle.php](../files/administrator.models.citationstyle)
 * Package: Com_Pubdb
 * Class Hierarchy: 
   * [\Joomla\CMS\MVC\Model\AdminModel]()
@@ -88,7 +88,7 @@ public getTable(string  $type = &#039;Citationstyle&#039;, string  $prefix = &#0
 Returns a reference to the a Table object, always creating it.
 
 **Details:**
-* Inherited From: [\PubdbModelCitationstyle](../classes/PubdbModelCitationstyle.md)
+* Inherited From: [\PubdbModelCitationstyle](../PubdbModelCitationstyle)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -115,7 +115,7 @@ public getForm(array  $data = array(), boolean  $loadData = true) : \JForm
 Method to get the record form.
 
 **Details:**
-* Inherited From: [\PubdbModelCitationstyle](../classes/PubdbModelCitationstyle.md)
+* Inherited From: [\PubdbModelCitationstyle](../PubdbModelCitationstyle)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -145,7 +145,7 @@ public getItem(integer  $pk = null) : mixed
 Method to get a single record.
 
 **Details:**
-* Inherited From: [\PubdbModelCitationstyle](../classes/PubdbModelCitationstyle.md)
+* Inherited From: [\PubdbModelCitationstyle](../PubdbModelCitationstyle)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -170,7 +170,7 @@ public duplicate(  $pks) : boolean
 Method to duplicate an Citationstyle
 
 **Details:**
-* Inherited From: [\PubdbModelCitationstyle](../classes/PubdbModelCitationstyle.md)
+* Inherited From: [\PubdbModelCitationstyle](../PubdbModelCitationstyle)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -195,7 +195,7 @@ protected loadFormData() : mixed
 Method to get the data that should be injected in the form.
 
 **Details:**
-* Inherited From: [\PubdbModelCitationstyle](../classes/PubdbModelCitationstyle.md)
+* Inherited From: [\PubdbModelCitationstyle](../PubdbModelCitationstyle)
 ##### Throws:
 | Type | Description |
 | ---- | ----------- |
@@ -220,7 +220,7 @@ protected prepareTable(\JTable  $table) : void
 Prepare and sanitise the table prior to saving.
 
 **Details:**
-* Inherited From: [\PubdbModelCitationstyle](../classes/PubdbModelCitationstyle.md)
+* Inherited From: [\PubdbModelCitationstyle](../PubdbModelCitationstyle)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |

@@ -1,7 +1,7 @@
 # [PubDB](../home.md)
 
 # Class: \PubdbModelReferencetypes
-### Namespace: [\](../namespaces/default.md)
+### Namespace: [\](../namespaces/default)
 ---
 **Summary:**
 
@@ -14,14 +14,14 @@ Methods supporting a list of Pubdb records.
 ### Properties
 ---
 ### Methods
-* [public __construct()](../classes/PubdbModelReferencetypes.md#method___construct)
-* [public getItems()](../classes/PubdbModelReferencetypes.md#method_getItems)
-* [protected populateState()](../classes/PubdbModelReferencetypes.md#method_populateState)
-* [protected getStoreId()](../classes/PubdbModelReferencetypes.md#method_getStoreId)
-* [protected getListQuery()](../classes/PubdbModelReferencetypes.md#method_getListQuery)
+* [public __construct()](../PubdbModelReferencetypes.md#method___construct)
+* [public getItems()](../PubdbModelReferencetypes.md#method_getItems)
+* [protected populateState()](../PubdbModelReferencetypes.md#method_populateState)
+* [protected getStoreId()](../PubdbModelReferencetypes.md#method_getStoreId)
+* [protected getListQuery()](../PubdbModelReferencetypes.md#method_getListQuery)
 ---
 ### Details
-* File: [administrator/models/referencetypes.php](../files/administrator.models.referencetypes.md)
+* File: [administrator/models/referencetypes.php](../files/administrator.models.referencetypes)
 * Package: Com_Pubdb
 * Class Hierarchy: 
   * [\Joomla\CMS\MVC\Model\ListModel]()
@@ -46,7 +46,7 @@ public __construct(array  $config = array())
 Constructor.
 
 **Details:**
-* Inherited From: [\PubdbModelReferencetypes](../classes/PubdbModelReferencetypes.md)
+* Inherited From: [\PubdbModelReferencetypes](../PubdbModelReferencetypes)
 * See Also:
  * [\JController]()
 ##### Parameters:
@@ -73,7 +73,7 @@ public getItems() : mixed
 Get an array of data items
 
 **Details:**
-* Inherited From: [\PubdbModelReferencetypes](../classes/PubdbModelReferencetypes.md)
+* Inherited From: [\PubdbModelReferencetypes](../PubdbModelReferencetypes)
 
 **Returns:** mixed - Array of data items on success, false on failure.
 
@@ -94,7 +94,7 @@ Method to auto-populate the model state.
 Note. Calling getState in this method will result in recursion.
 
 **Details:**
-* Inherited From: [\PubdbModelReferencetypes](../classes/PubdbModelReferencetypes.md)
+* Inherited From: [\PubdbModelReferencetypes](../PubdbModelReferencetypes)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -126,7 +126,7 @@ different modules that might need different sets of data or different
 ordering requirements.
 
 **Details:**
-* Inherited From: [\PubdbModelReferencetypes](../classes/PubdbModelReferencetypes.md)
+* Inherited From: [\PubdbModelReferencetypes](../PubdbModelReferencetypes)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -151,7 +151,7 @@ protected getListQuery() : \JDatabaseQuery
 Build an SQL query to load the list data.
 
 **Details:**
-* Inherited From: [\PubdbModelReferencetypes](../classes/PubdbModelReferencetypes.md)
+* Inherited From: [\PubdbModelReferencetypes](../PubdbModelReferencetypes)
 
 **Returns:** \JDatabaseQuery
 

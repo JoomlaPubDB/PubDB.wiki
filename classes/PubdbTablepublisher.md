@@ -1,7 +1,7 @@
 # [PubDB](../home.md)
 
 # Class: \PubdbTablepublisher
-### Namespace: [\](../namespaces/default.md)
+### Namespace: [\](../namespaces/default)
 ---
 **Summary:**
 
@@ -14,18 +14,18 @@ publisher Table class
 ### Properties
 ---
 ### Methods
-* [public __construct()](../classes/PubdbTablepublisher.md#method___construct)
-* [public bind()](../classes/PubdbTablepublisher.md#method_bind)
-* [public check()](../classes/PubdbTablepublisher.md#method_check)
-* [public publish()](../classes/PubdbTablepublisher.md#method_publish)
-* [public delete()](../classes/PubdbTablepublisher.md#method_delete)
-* [protected _getAssetName()](../classes/PubdbTablepublisher.md#method__getAssetName)
-* [protected _getAssetParentId()](../classes/PubdbTablepublisher.md#method__getAssetParentId)
-* [private isUnique()](../classes/PubdbTablepublisher.md#method_isUnique)
-* [private JAccessRulestoArray()](../classes/PubdbTablepublisher.md#method_JAccessRulestoArray)
+* [public __construct()](../PubdbTablepublisher.md#method___construct)
+* [public bind()](../PubdbTablepublisher.md#method_bind)
+* [public check()](../PubdbTablepublisher.md#method_check)
+* [public publish()](../PubdbTablepublisher.md#method_publish)
+* [public delete()](../PubdbTablepublisher.md#method_delete)
+* [protected _getAssetName()](../PubdbTablepublisher.md#method__getAssetName)
+* [protected _getAssetParentId()](../PubdbTablepublisher.md#method__getAssetParentId)
+* [private isUnique()](../PubdbTablepublisher.md#method_isUnique)
+* [private JAccessRulestoArray()](../PubdbTablepublisher.md#method_JAccessRulestoArray)
 ---
 ### Details
-* File: [administrator/tables/publisher.php](../files/administrator.tables.publisher.md)
+* File: [administrator/tables/publisher.php](../files/administrator.tables.publisher)
 * Package: Com_Pubdb
 * Class Hierarchy: 
   * [\Joomla\CMS\Table\Table]()
@@ -50,7 +50,7 @@ public __construct(  $db)
 Constructor
 
 **Details:**
-* Inherited From: [\PubdbTablepublisher](../classes/PubdbTablepublisher.md)
+* Inherited From: [\PubdbTablepublisher](../PubdbTablepublisher)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -71,7 +71,7 @@ public bind(array  $array, mixed  $ignore = &#039;&#039;) : null&amp;#124;string
 Overloaded bind function to pre-process the params.
 
 **Details:**
-* Inherited From: [\PubdbTablepublisher](../classes/PubdbTablepublisher.md)
+* Inherited From: [\PubdbTablepublisher](../PubdbTablepublisher)
 * See Also:
  * [\JTable:bind]()
 ##### Parameters:
@@ -103,7 +103,7 @@ public check() : boolean
 Overloaded check function
 
 **Details:**
-* Inherited From: [\PubdbTablepublisher](../classes/PubdbTablepublisher.md)
+* Inherited From: [\PubdbTablepublisher](../PubdbTablepublisher)
 
 **Returns:** boolean
 
@@ -122,7 +122,7 @@ table.  The method respects checked out rows by other users and will attempt
 to checkin rows that it can after adjustments are made.
 
 **Details:**
-* Inherited From: [\PubdbTablepublisher](../classes/PubdbTablepublisher.md)
+* Inherited From: [\PubdbTablepublisher](../PubdbTablepublisher)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -154,7 +154,7 @@ public delete(mixed  $pk = null) : boolean
 Delete a record by id
 
 **Details:**
-* Inherited From: [\PubdbTablepublisher](../classes/PubdbTablepublisher.md)
+* Inherited From: [\PubdbTablepublisher](../PubdbTablepublisher)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -175,7 +175,7 @@ protected _getAssetName() : string
 Define a namespaced asset name for inclusion in the #__assets table
 
 **Details:**
-* Inherited From: [\PubdbTablepublisher](../classes/PubdbTablepublisher.md)
+* Inherited From: [\PubdbTablepublisher](../PubdbTablepublisher)
 * See Also:
  * [\Joomla\CMS\Table\Table::_getAssetName]()
 
@@ -194,7 +194,7 @@ protected _getAssetParentId(\JTable  $table = null, integer  $id = null) : mixed
 Returns the parent asset's id. If you have a tree structure, retrieve the parent's id using the external key field
 
 **Details:**
-* Inherited From: [\PubdbTablepublisher](../classes/PubdbTablepublisher.md)
+* Inherited From: [\PubdbTablepublisher](../PubdbTablepublisher)
 * See Also:
  * [\Joomla\CMS\Table\Table::_getAssetParentId]()
 ##### Parameters:
@@ -218,7 +218,7 @@ private isUnique(string  $field) : boolean
 Check if a field is unique
 
 **Details:**
-* Inherited From: [\PubdbTablepublisher](../classes/PubdbTablepublisher.md)
+* Inherited From: [\PubdbTablepublisher](../PubdbTablepublisher)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -239,7 +239,7 @@ private JAccessRulestoArray(array  $jaccessrules) : array
 This function convert an array of JAccessRule objects into an rules array.
 
 **Details:**
-* Inherited From: [\PubdbTablepublisher](../classes/PubdbTablepublisher.md)
+* Inherited From: [\PubdbTablepublisher](../PubdbTablepublisher)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |

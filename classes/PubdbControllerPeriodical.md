@@ -1,7 +1,7 @@
 # [PubDB](../home.md)
 
 # Class: \PubdbControllerPeriodical
-### Namespace: [\](../namespaces/default.md)
+### Namespace: [\](../namespaces/default)
 ---
 **Summary:**
 
@@ -14,10 +14,10 @@ Periodical controller class.
 ### Properties
 ---
 ### Methods
-* [public __construct()](../classes/PubdbControllerPeriodical.md#method___construct)
+* [public __construct()](../PubdbControllerPeriodical.md#method___construct)
 ---
 ### Details
-* File: [administrator/controllers/periodical.php](../files/administrator.controllers.periodical.md)
+* File: [administrator/controllers/periodical.php](../files/administrator.controllers.periodical)
 * Package: Com_Pubdb
 * Class Hierarchy: 
   * [\Joomla\CMS\MVC\Controller\FormController]()
@@ -42,7 +42,7 @@ public __construct()
 Constructor
 
 **Details:**
-* Inherited From: [\PubdbControllerPeriodical](../classes/PubdbControllerPeriodical.md)
+* Inherited From: [\PubdbControllerPeriodical](../PubdbControllerPeriodical)
 ##### Throws:
 | Type | Description |
 | ---- | ----------- |

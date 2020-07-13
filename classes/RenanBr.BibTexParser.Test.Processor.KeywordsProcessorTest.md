@@ -1,7 +1,7 @@
 # [PubDB](../home.md)
 
 # Class: \RenanBr\BibTexParser\Test\Processor\KeywordsProcessorTest
-### Namespace: [\RenanBr\BibTexParser\Test\Processor](../namespaces/RenanBr.BibTexParser.Test.Processor.md)
+### Namespace: [\RenanBr\BibTexParser\Test\Processor](../namespaces/RenanBr.BibTexParser.Test.Processor)
 ---
 ---
 ### Constants
@@ -10,13 +10,13 @@
 ### Properties
 ---
 ### Methods
-* [public testCommaAsSeparator()](../classes/RenanBr.BibTexParser.Test.Processor.KeywordsProcessorTest.md#method_testCommaAsSeparator)
-* [public testSemicolonAsSeparator()](../classes/RenanBr.BibTexParser.Test.Processor.KeywordsProcessorTest.md#method_testSemicolonAsSeparator)
-* [public testCommaAsTagContent()](../classes/RenanBr.BibTexParser.Test.Processor.KeywordsProcessorTest.md#method_testCommaAsTagContent)
-* [public testThroughListener()](../classes/RenanBr.BibTexParser.Test.Processor.KeywordsProcessorTest.md#method_testThroughListener)
+* [public testCommaAsSeparator()](../RenanBr.BibTexParser.Test.Processor.KeywordsProcessorTest.md#method_testCommaAsSeparator)
+* [public testSemicolonAsSeparator()](../RenanBr.BibTexParser.Test.Processor.KeywordsProcessorTest.md#method_testSemicolonAsSeparator)
+* [public testCommaAsTagContent()](../RenanBr.BibTexParser.Test.Processor.KeywordsProcessorTest.md#method_testCommaAsTagContent)
+* [public testThroughListener()](../RenanBr.BibTexParser.Test.Processor.KeywordsProcessorTest.md#method_testThroughListener)
 ---
 ### Details
-* File: [administrator/helpers/vendor/renanbr/bibtex-parser/tests/Processor/KeywordsProcessorTest.php](../files/administrator.helpers.vendor.renanbr.bibtex-parser.tests.Processor.KeywordsProcessorTest.md)
+* File: [administrator/helpers/vendor/renanbr/bibtex-parser/tests/Processor/KeywordsProcessorTest.php](../files/administrator.helpers.vendor.renanbr.bibtex-parser.tests.Processor.KeywordsProcessorTest)
 * Package: Default
 * Class Hierarchy: 
   * [\PHPUnit\Framework\TestCase]()
@@ -37,7 +37,7 @@ public testCommaAsSeparator()
 ```
 
 **Details:**
-* Inherited From: [\RenanBr\BibTexParser\Test\Processor\KeywordsProcessorTest](../classes/RenanBr.BibTexParser.Test.Processor.KeywordsProcessorTest.md)
+* Inherited From: [\RenanBr\BibTexParser\Test\Processor\KeywordsProcessorTest](../RenanBr.BibTexParser.Test.Processor.KeywordsProcessorTest)
 
 
 
@@ -50,7 +50,7 @@ public testSemicolonAsSeparator()
 ```
 
 **Details:**
-* Inherited From: [\RenanBr\BibTexParser\Test\Processor\KeywordsProcessorTest](../classes/RenanBr.BibTexParser.Test.Processor.KeywordsProcessorTest.md)
+* Inherited From: [\RenanBr\BibTexParser\Test\Processor\KeywordsProcessorTest](../RenanBr.BibTexParser.Test.Processor.KeywordsProcessorTest)
 
 
 
@@ -63,7 +63,7 @@ public testCommaAsTagContent()
 ```
 
 **Details:**
-* Inherited From: [\RenanBr\BibTexParser\Test\Processor\KeywordsProcessorTest](../classes/RenanBr.BibTexParser.Test.Processor.KeywordsProcessorTest.md)
+* Inherited From: [\RenanBr\BibTexParser\Test\Processor\KeywordsProcessorTest](../RenanBr.BibTexParser.Test.Processor.KeywordsProcessorTest)
 * See Also:
  * [https://github.com/retorquere/zotero-better-bibtex/issues/361]()
 
@@ -78,7 +78,7 @@ public testThroughListener()
 ```
 
 **Details:**
-* Inherited From: [\RenanBr\BibTexParser\Test\Processor\KeywordsProcessorTest](../classes/RenanBr.BibTexParser.Test.Processor.KeywordsProcessorTest.md)
+* Inherited From: [\RenanBr\BibTexParser\Test\Processor\KeywordsProcessorTest](../RenanBr.BibTexParser.Test.Processor.KeywordsProcessorTest)
 
 
 

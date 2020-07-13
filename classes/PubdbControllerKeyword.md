@@ -1,7 +1,7 @@
 # [PubDB](../home.md)
 
 # Class: \PubdbControllerKeyword
-### Namespace: [\](../namespaces/default.md)
+### Namespace: [\](../namespaces/default)
 ---
 **Summary:**
 
@@ -14,10 +14,10 @@ Keyword controller class.
 ### Properties
 ---
 ### Methods
-* [public __construct()](../classes/PubdbControllerKeyword.md#method___construct)
+* [public __construct()](../PubdbControllerKeyword.md#method___construct)
 ---
 ### Details
-* File: [administrator/controllers/keyword.php](../files/administrator.controllers.keyword.md)
+* File: [administrator/controllers/keyword.php](../files/administrator.controllers.keyword)
 * Package: Com_Pubdb
 * Class Hierarchy: 
   * [\Joomla\CMS\MVC\Controller\FormController]()
@@ -42,7 +42,7 @@ public __construct()
 Constructor
 
 **Details:**
-* Inherited From: [\PubdbControllerKeyword](../classes/PubdbControllerKeyword.md)
+* Inherited From: [\PubdbControllerKeyword](../PubdbControllerKeyword)
 ##### Throws:
 | Type | Description |
 | ---- | ----------- |

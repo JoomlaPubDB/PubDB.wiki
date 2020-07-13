@@ -1,7 +1,7 @@
 # [PubDB](../home.md)
 
 # Class: \RenanBr\BibTexParser\Test\Parser\TagNameParsingTest
-### Namespace: [\RenanBr\BibTexParser\Test\Parser](../namespaces/RenanBr.BibTexParser.Test.Parser.md)
+### Namespace: [\RenanBr\BibTexParser\Test\Parser](../namespaces/RenanBr.BibTexParser.Test.Parser)
 ---
 ---
 ### Constants
@@ -10,10 +10,10 @@
 ### Properties
 ---
 ### Methods
-* [public testTagNameWithoutTagContent()](../classes/RenanBr.BibTexParser.Test.Parser.TagNameParsingTest.md#method_testTagNameWithoutTagContent)
+* [public testTagNameWithoutTagContent()](../RenanBr.BibTexParser.Test.Parser.TagNameParsingTest.md#method_testTagNameWithoutTagContent)
 ---
 ### Details
-* File: [administrator/helpers/vendor/renanbr/bibtex-parser/tests/Parser/TagNameParsingTest.php](../files/administrator.helpers.vendor.renanbr.bibtex-parser.tests.Parser.TagNameParsingTest.md)
+* File: [administrator/helpers/vendor/renanbr/bibtex-parser/tests/Parser/TagNameParsingTest.php](../files/administrator.helpers.vendor.renanbr.bibtex-parser.tests.Parser.TagNameParsingTest)
 * Package: Default
 * Class Hierarchy: 
   * [\PHPUnit\Framework\TestCase]()
@@ -34,7 +34,7 @@ public testTagNameWithoutTagContent()
 ```
 
 **Details:**
-* Inherited From: [\RenanBr\BibTexParser\Test\Parser\TagNameParsingTest](../classes/RenanBr.BibTexParser.Test.Parser.TagNameParsingTest.md)
+* Inherited From: [\RenanBr\BibTexParser\Test\Parser\TagNameParsingTest](../RenanBr.BibTexParser.Test.Parser.TagNameParsingTest)
 
 
 

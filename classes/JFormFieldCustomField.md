@@ -1,7 +1,7 @@
 # [PubDB](../home.md)
 
 # Class: \JFormFieldCustomField
-### Namespace: [\](../namespaces/default.md)
+### Namespace: [\](../namespaces/default)
 ---
 **Summary:**
 
@@ -12,13 +12,13 @@ Supports an HTML select list of categories
 * No constants found
 ---
 ### Properties
-* [protected $type](../classes/JFormFieldCustomField.md#property_type)
+* [protected $type](../JFormFieldCustomField.md#property_type)
 ---
 ### Methods
-* [protected getInput()](../classes/JFormFieldCustomField.md#method_getInput)
+* [protected getInput()](../JFormFieldCustomField.md#method_getInput)
 ---
 ### Details
-* File: [administrator/models/fields/custom_field.php](../files/administrator.models.fields.custom_field.md)
+* File: [administrator/models/fields/custom_field.php](../files/administrator.models.fields.custom_field)
 * Package: Com_Pubdb
 * Class Hierarchy: 
   * [\Joomla\CMS\Form\FormField]()
@@ -61,7 +61,7 @@ protected getInput() : string
 Method to get the field input markup.
 
 **Details:**
-* Inherited From: [\JFormFieldCustomField](../classes/JFormFieldCustomField.md)
+* Inherited From: [\JFormFieldCustomField](../JFormFieldCustomField)
 
 **Returns:** string - The field input markup.
 

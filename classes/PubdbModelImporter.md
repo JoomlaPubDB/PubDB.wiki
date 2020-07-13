@@ -1,7 +1,7 @@
 # [PubDB](../home.md)
 
 # Class: \PubdbModelImporter
-### Namespace: [\](../namespaces/default.md)
+### Namespace: [\](../namespaces/default)
 ---
 **Summary:**
 
@@ -14,13 +14,13 @@ Pubdb model.
 ### Properties
 ---
 ### Methods
-* [public __construct()](../classes/PubdbModelImporter.md#method___construct)
-* [public getTable()](../classes/PubdbModelImporter.md#method_getTable)
-* [public getForm()](../classes/PubdbModelImporter.md#method_getForm)
-* [protected loadFormData()](../classes/PubdbModelImporter.md#method_loadFormData)
+* [public __construct()](../PubdbModelImporter.md#method___construct)
+* [public getTable()](../PubdbModelImporter.md#method_getTable)
+* [public getForm()](../PubdbModelImporter.md#method_getForm)
+* [protected loadFormData()](../PubdbModelImporter.md#method_loadFormData)
 ---
 ### Details
-* File: [administrator/models/importer.php](../files/administrator.models.importer.md)
+* File: [administrator/models/importer.php](../files/administrator.models.importer)
 * Package: Com_Pubdb
 * Class Hierarchy: 
   * [\Joomla\CMS\MVC\Model\AdminModel]()
@@ -41,7 +41,7 @@ public __construct(  $config = array())
 ```
 
 **Details:**
-* Inherited From: [\PubdbModelImporter](../classes/PubdbModelImporter.md)
+* Inherited From: [\PubdbModelImporter](../PubdbModelImporter)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -62,7 +62,7 @@ public getTable(string  $type = &#039;Block&#039;, string  $prefix = &#039;Pubdb
 Returns a reference to the a Table object, always creating it.
 
 **Details:**
-* Inherited From: [\PubdbModelImporter](../classes/PubdbModelImporter.md)
+* Inherited From: [\PubdbModelImporter](../PubdbModelImporter)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -89,7 +89,7 @@ public getForm(array  $data = array(), boolean  $loadData = true) : \JForm
 Method to get the record form.
 
 **Details:**
-* Inherited From: [\PubdbModelImporter](../classes/PubdbModelImporter.md)
+* Inherited From: [\PubdbModelImporter](../PubdbModelImporter)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -119,7 +119,7 @@ protected loadFormData() : mixed
 Method to get the data that should be injected in the form.
 
 **Details:**
-* Inherited From: [\PubdbModelImporter](../classes/PubdbModelImporter.md)
+* Inherited From: [\PubdbModelImporter](../PubdbModelImporter)
 ##### Throws:
 | Type | Description |
 | ---- | ----------- |

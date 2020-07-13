@@ -1,20 +1,20 @@
 # [PubDB](../home.md)
 
 # Namespace: \RenanBr\BibTexParser\Test\Parser
-## Parent: [\RenanBr\BibTexParser\Test](../namespaces/RenanBr.BibTexParser.Test.md)
+## Parent: [\RenanBr\BibTexParser\Test](../namespaces/RenanBr.BibTexParser.Test)
 ### Classes
 | Name | Summary |
 | ---- | ------- |
-| [\RenanBr\BibTexParser\Test\Parser\BasicTest](../classes/RenanBr.BibTexParser.Test.Parser.BasicTest.md) |  |
-| [\RenanBr\BibTexParser\Test\Parser\CitationKeyTest](../classes/RenanBr.BibTexParser.Test.Parser.CitationKeyTest.md) |  |
-| [\RenanBr\BibTexParser\Test\Parser\CommentTest](../classes/RenanBr.BibTexParser.Test.Parser.CommentTest.md) |  |
-| [\RenanBr\BibTexParser\Test\Parser\InvalidFilesTest](../classes/RenanBr.BibTexParser.Test.Parser.InvalidFilesTest.md) |  |
-| [\RenanBr\BibTexParser\Test\Parser\MultipleEntriesTest](../classes/RenanBr.BibTexParser.Test.Parser.MultipleEntriesTest.md) |  |
-| [\RenanBr\BibTexParser\Test\Parser\StringParsingTest](../classes/RenanBr.BibTexParser.Test.Parser.StringParsingTest.md) |  |
-| [\RenanBr\BibTexParser\Test\Parser\TagNameParsingTest](../classes/RenanBr.BibTexParser.Test.Parser.TagNameParsingTest.md) |  |
-| [\RenanBr\BibTexParser\Test\Parser\TagParsingTest](../classes/RenanBr.BibTexParser.Test.Parser.TagParsingTest.md) |  |
-| [\RenanBr\BibTexParser\Test\Parser\TrailingCommaTest](../classes/RenanBr.BibTexParser.Test.Parser.TrailingCommaTest.md) |  |
-| [\RenanBr\BibTexParser\Test\Parser\ValueParsingTest](../classes/RenanBr.BibTexParser.Test.Parser.ValueParsingTest.md) |  |
+| [\RenanBr\BibTexParser\Test\Parser\BasicTest](../RenanBr.BibTexParser.Test.Parser.BasicTest) |  |
+| [\RenanBr\BibTexParser\Test\Parser\CitationKeyTest](../RenanBr.BibTexParser.Test.Parser.CitationKeyTest) |  |
+| [\RenanBr\BibTexParser\Test\Parser\CommentTest](../RenanBr.BibTexParser.Test.Parser.CommentTest) |  |
+| [\RenanBr\BibTexParser\Test\Parser\InvalidFilesTest](../RenanBr.BibTexParser.Test.Parser.InvalidFilesTest) |  |
+| [\RenanBr\BibTexParser\Test\Parser\MultipleEntriesTest](../RenanBr.BibTexParser.Test.Parser.MultipleEntriesTest) |  |
+| [\RenanBr\BibTexParser\Test\Parser\StringParsingTest](../RenanBr.BibTexParser.Test.Parser.StringParsingTest) |  |
+| [\RenanBr\BibTexParser\Test\Parser\TagNameParsingTest](../RenanBr.BibTexParser.Test.Parser.TagNameParsingTest) |  |
+| [\RenanBr\BibTexParser\Test\Parser\TagParsingTest](../RenanBr.BibTexParser.Test.Parser.TagParsingTest) |  |
+| [\RenanBr\BibTexParser\Test\Parser\TrailingCommaTest](../RenanBr.BibTexParser.Test.Parser.TrailingCommaTest) |  |
+| [\RenanBr\BibTexParser\Test\Parser\ValueParsingTest](../RenanBr.BibTexParser.Test.Parser.ValueParsingTest) |  |
 
 ---
 

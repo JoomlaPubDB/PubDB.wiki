@@ -1,7 +1,7 @@
 # [PubDB](../home.md)
 
 # Class: \PubdbViewReferencetypes
-### Namespace: [\](../namespaces/default.md)
+### Namespace: [\](../namespaces/default)
 ---
 **Summary:**
 
@@ -12,18 +12,18 @@ View class for a list of Pubdb.
 * No constants found
 ---
 ### Properties
-* [protected $items](../classes/PubdbViewReferencetypes.md#property_items)
-* [protected $pagination](../classes/PubdbViewReferencetypes.md#property_pagination)
-* [protected $state](../classes/PubdbViewReferencetypes.md#property_state)
+* [protected $items](../PubdbViewReferencetypes.md#property_items)
+* [protected $pagination](../PubdbViewReferencetypes.md#property_pagination)
+* [protected $state](../PubdbViewReferencetypes.md#property_state)
 ---
 ### Methods
-* [public display()](../classes/PubdbViewReferencetypes.md#method_display)
-* [public getState()](../classes/PubdbViewReferencetypes.md#method_getState)
-* [protected addToolbar()](../classes/PubdbViewReferencetypes.md#method_addToolbar)
-* [protected getSortFields()](../classes/PubdbViewReferencetypes.md#method_getSortFields)
+* [public display()](../PubdbViewReferencetypes.md#method_display)
+* [public getState()](../PubdbViewReferencetypes.md#method_getState)
+* [protected addToolbar()](../PubdbViewReferencetypes.md#method_addToolbar)
+* [protected getSortFields()](../PubdbViewReferencetypes.md#method_getSortFields)
 ---
 ### Details
-* File: [administrator/views/referencetypes/view.html.php](../files/administrator.views.referencetypes.view.html.md)
+* File: [administrator/views/referencetypes/view.html.php](../files/administrator.views.referencetypes.view.html)
 * Package: Com_Pubdb
 * Class Hierarchy: 
   * [\Joomla\CMS\MVC\View\HtmlView]()
@@ -74,7 +74,7 @@ public display(string  $tpl = null) : void
 Display the view
 
 **Details:**
-* Inherited From: [\PubdbViewReferencetypes](../classes/PubdbViewReferencetypes.md)
+* Inherited From: [\PubdbViewReferencetypes](../PubdbViewReferencetypes)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -99,7 +99,7 @@ public getState(mixed  $state) : boolean
 Check if state is set
 
 **Details:**
-* Inherited From: [\PubdbViewReferencetypes](../classes/PubdbViewReferencetypes.md)
+* Inherited From: [\PubdbViewReferencetypes](../PubdbViewReferencetypes)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -120,7 +120,7 @@ protected addToolbar() : void
 Add the page title and toolbar.
 
 **Details:**
-* Inherited From: [\PubdbViewReferencetypes](../classes/PubdbViewReferencetypes.md)
+* Inherited From: [\PubdbViewReferencetypes](../PubdbViewReferencetypes)
 
 **Returns:** void
 
@@ -141,7 +141,7 @@ protected getSortFields() : void
 Method to order fields
 
 **Details:**
-* Inherited From: [\PubdbViewReferencetypes](../classes/PubdbViewReferencetypes.md)
+* Inherited From: [\PubdbViewReferencetypes](../PubdbViewReferencetypes)
 
 **Returns:** void
 

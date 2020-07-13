@@ -1,25 +1,25 @@
 # [PubDB](../home.md)
 
 # Class: \RenanBr\BibTexParser\Test\DummyListener
-### Namespace: [\RenanBr\BibTexParser\Test](../namespaces/RenanBr.BibTexParser.Test.md)
+### Namespace: [\RenanBr\BibTexParser\Test](../namespaces/RenanBr.BibTexParser.Test)
 ---
 ---
 ### Constants
 * No constants found
 ---
 ### Properties
-* [public $calls](../classes/RenanBr.BibTexParser.Test.DummyListener.md#property_calls)
+* [public $calls](../RenanBr.BibTexParser.Test.DummyListener.md#property_calls)
 ---
 ### Methods
-* [public bibTexUnitFound()](../classes/RenanBr.BibTexParser.Test.DummyListener.md#method_bibTexUnitFound)
+* [public bibTexUnitFound()](../RenanBr.BibTexParser.Test.DummyListener.md#method_bibTexUnitFound)
 ---
 ### Details
-* File: [administrator/helpers/vendor/renanbr/bibtex-parser/tests/DummyListener.php](../files/administrator.helpers.vendor.renanbr.bibtex-parser.tests.DummyListener.md)
+* File: [administrator/helpers/vendor/renanbr/bibtex-parser/tests/DummyListener.php](../files/administrator.helpers.vendor.renanbr.bibtex-parser.tests.DummyListener)
 * Package: Default
 * Class Hierarchy:
   * \RenanBr\BibTexParser\Test\DummyListener
 * Implements:
-  * [\RenanBr\BibTexParser\ListenerInterface](../classes/RenanBr.BibTexParser.ListenerInterface.md)
+  * [\RenanBr\BibTexParser\ListenerInterface](../RenanBr.BibTexParser.ListenerInterface)
 ---
 ## Properties
 <a name="property_calls"></a>
@@ -45,7 +45,7 @@ public bibTexUnitFound(string  $text, string  $type, array  $context)
 Called when an unit is found.
 
 **Details:**
-* Inherited From: [\RenanBr\BibTexParser\Test\DummyListener](../classes/RenanBr.BibTexParser.Test.DummyListener.md)
+* Inherited From: [\RenanBr\BibTexParser\Test\DummyListener](../RenanBr.BibTexParser.Test.DummyListener)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |

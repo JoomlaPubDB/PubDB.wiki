@@ -1,7 +1,7 @@
 # [PubDB](../home.md)
 
 # Class: \JFormFieldSubmit
-### Namespace: [\](../namespaces/default.md)
+### Namespace: [\](../namespaces/default)
 ---
 **Summary:**
 
@@ -12,15 +12,15 @@ Class JFormFieldSubmit
 * No constants found
 ---
 ### Properties
-* [protected $type](../classes/JFormFieldSubmit.md#property_type)
-* [protected $value](../classes/JFormFieldSubmit.md#property_value)
-* [protected $for](../classes/JFormFieldSubmit.md#property_for)
+* [protected $type](../JFormFieldSubmit.md#property_type)
+* [protected $value](../JFormFieldSubmit.md#property_value)
+* [protected $for](../JFormFieldSubmit.md#property_for)
 ---
 ### Methods
-* [public getInput()](../classes/JFormFieldSubmit.md#method_getInput)
+* [public getInput()](../JFormFieldSubmit.md#method_getInput)
 ---
 ### Details
-* File: [site/models/fields/submit.php](../files/site.models.fields.submit.md)
+* File: [site/models/fields/submit.php](../files/site.models.fields.submit)
 * Package: Com_Pubdb
 * Class Hierarchy: 
   * [\Joomla\CMS\Form\FormField]()
@@ -71,7 +71,7 @@ public getInput() : string
 Get a form field markup for the input
 
 **Details:**
-* Inherited From: [\JFormFieldSubmit](../classes/JFormFieldSubmit.md)
+* Inherited From: [\JFormFieldSubmit](../JFormFieldSubmit)
 
 **Returns:** string
 

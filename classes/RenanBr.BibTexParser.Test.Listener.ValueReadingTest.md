@@ -1,7 +1,7 @@
 # [PubDB](../home.md)
 
 # Class: \RenanBr\BibTexParser\Test\Listener\ValueReadingTest
-### Namespace: [\RenanBr\BibTexParser\Test\Listener](../namespaces/RenanBr.BibTexParser.Test.Listener.md)
+### Namespace: [\RenanBr\BibTexParser\Test\Listener](../namespaces/RenanBr.BibTexParser.Test.Listener)
 ---
 ---
 ### Constants
@@ -10,12 +10,12 @@
 ### Properties
 ---
 ### Methods
-* [public testMultipleNature()](../classes/RenanBr.BibTexParser.Test.Listener.ValueReadingTest.md#method_testMultipleNature)
-* [public testValueConcatenation()](../classes/RenanBr.BibTexParser.Test.Listener.ValueReadingTest.md#method_testValueConcatenation)
-* [public testAbbreviation()](../classes/RenanBr.BibTexParser.Test.Listener.ValueReadingTest.md#method_testAbbreviation)
+* [public testMultipleNature()](../RenanBr.BibTexParser.Test.Listener.ValueReadingTest.md#method_testMultipleNature)
+* [public testValueConcatenation()](../RenanBr.BibTexParser.Test.Listener.ValueReadingTest.md#method_testValueConcatenation)
+* [public testAbbreviation()](../RenanBr.BibTexParser.Test.Listener.ValueReadingTest.md#method_testAbbreviation)
 ---
 ### Details
-* File: [administrator/helpers/vendor/renanbr/bibtex-parser/tests/Listener/ValueReadingTest.php](../files/administrator.helpers.vendor.renanbr.bibtex-parser.tests.Listener.ValueReadingTest.md)
+* File: [administrator/helpers/vendor/renanbr/bibtex-parser/tests/Listener/ValueReadingTest.php](../files/administrator.helpers.vendor.renanbr.bibtex-parser.tests.Listener.ValueReadingTest)
 * Package: Default
 * Class Hierarchy: 
   * [\PHPUnit\Framework\TestCase]()
@@ -36,7 +36,7 @@ public testMultipleNature()
 ```
 
 **Details:**
-* Inherited From: [\RenanBr\BibTexParser\Test\Listener\ValueReadingTest](../classes/RenanBr.BibTexParser.Test.Listener.ValueReadingTest.md)
+* Inherited From: [\RenanBr\BibTexParser\Test\Listener\ValueReadingTest](../RenanBr.BibTexParser.Test.Listener.ValueReadingTest)
 
 
 
@@ -49,7 +49,7 @@ public testValueConcatenation()
 ```
 
 **Details:**
-* Inherited From: [\RenanBr\BibTexParser\Test\Listener\ValueReadingTest](../classes/RenanBr.BibTexParser.Test.Listener.ValueReadingTest.md)
+* Inherited From: [\RenanBr\BibTexParser\Test\Listener\ValueReadingTest](../RenanBr.BibTexParser.Test.Listener.ValueReadingTest)
 
 
 
@@ -62,7 +62,7 @@ public testAbbreviation()
 ```
 
 **Details:**
-* Inherited From: [\RenanBr\BibTexParser\Test\Listener\ValueReadingTest](../classes/RenanBr.BibTexParser.Test.Listener.ValueReadingTest.md)
+* Inherited From: [\RenanBr\BibTexParser\Test\Listener\ValueReadingTest](../RenanBr.BibTexParser.Test.Listener.ValueReadingTest)
 
 
 

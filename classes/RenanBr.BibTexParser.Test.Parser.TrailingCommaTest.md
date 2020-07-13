@@ -1,7 +1,7 @@
 # [PubDB](../home.md)
 
 # Class: \RenanBr\BibTexParser\Test\Parser\TrailingCommaTest
-### Namespace: [\RenanBr\BibTexParser\Test\Parser](../namespaces/RenanBr.BibTexParser.Test.Parser.md)
+### Namespace: [\RenanBr\BibTexParser\Test\Parser](../namespaces/RenanBr.BibTexParser.Test.Parser)
 ---
 ---
 ### Constants
@@ -10,10 +10,10 @@
 ### Properties
 ---
 ### Methods
-* [public testTrailingComma()](../classes/RenanBr.BibTexParser.Test.Parser.TrailingCommaTest.md#method_testTrailingComma)
+* [public testTrailingComma()](../RenanBr.BibTexParser.Test.Parser.TrailingCommaTest.md#method_testTrailingComma)
 ---
 ### Details
-* File: [administrator/helpers/vendor/renanbr/bibtex-parser/tests/Parser/TrailingCommaTest.php](../files/administrator.helpers.vendor.renanbr.bibtex-parser.tests.Parser.TrailingCommaTest.md)
+* File: [administrator/helpers/vendor/renanbr/bibtex-parser/tests/Parser/TrailingCommaTest.php](../files/administrator.helpers.vendor.renanbr.bibtex-parser.tests.Parser.TrailingCommaTest)
 * Package: Default
 * Class Hierarchy: 
   * [\PHPUnit\Framework\TestCase]()
@@ -34,7 +34,7 @@ public testTrailingComma()
 ```
 
 **Details:**
-* Inherited From: [\RenanBr\BibTexParser\Test\Parser\TrailingCommaTest](../classes/RenanBr.BibTexParser.Test.Parser.TrailingCommaTest.md)
+* Inherited From: [\RenanBr\BibTexParser\Test\Parser\TrailingCommaTest](../RenanBr.BibTexParser.Test.Parser.TrailingCommaTest)
 
 
 

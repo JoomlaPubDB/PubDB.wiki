@@ -1,7 +1,7 @@
 # [PubDB](../home.md)
 
 # Abstract Class: \JHtmlListhelper
-### Namespace: [\](../namespaces/default.md)
+### Namespace: [\](../namespaces/default)
 ---
 **Summary:**
 
@@ -14,10 +14,10 @@ Pubdb Listhelper.
 ### Properties
 ---
 ### Methods
-* [public toggle()](../classes/JHtmlListhelper.md#method_toggle)
+* [public toggle()](../JHtmlListhelper.md#method_toggle)
 ---
 ### Details
-* File: [administrator/helpers/listhelper.php](../files/administrator.helpers.listhelper.md)
+* File: [administrator/helpers/listhelper.php](../files/administrator.helpers.listhelper)
 * Package: Com_Pubdb
 * Class Hierarchy:
   * \JHtmlListhelper
@@ -37,7 +37,7 @@ Static public toggle(  $value,   $view,   $field,   $i)
 ```
 
 **Details:**
-* Inherited From: [\JHtmlListhelper](../classes/JHtmlListhelper.md)
+* Inherited From: [\JHtmlListhelper](../JHtmlListhelper)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |

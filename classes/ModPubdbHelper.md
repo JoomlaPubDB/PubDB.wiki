@@ -1,7 +1,7 @@
 # [PubDB](../home.md)
 
 # Class: \ModPubdbHelper
-### Namespace: [\](../namespaces/default.md)
+### Namespace: [\](../namespaces/default)
 ---
 **Summary:**
 
@@ -17,21 +17,21 @@ Handles the database queries and publishes the parameter information from the ad
 * No constants found
 ---
 ### Properties
-* [private $params](../classes/ModPubdbHelper.md#property_params)
-* [private $export_ids](../classes/ModPubdbHelper.md#property_export_ids)
+* [private $params](../ModPubdbHelper.md#property_params)
+* [private $export_ids](../ModPubdbHelper.md#property_export_ids)
 ---
 ### Methods
-* [public __construct()](../classes/ModPubdbHelper.md#method___construct)
-* [public getParams()](../classes/ModPubdbHelper.md#method_getParams)
-* [public getItemList()](../classes/ModPubdbHelper.md#method_getItemList)
-* [public getResultFromParams()](../classes/ModPubdbHelper.md#method_getResultFromParams)
-* [public getList()](../classes/ModPubdbHelper.md#method_getList)
-* [public getAuthorsFromItem()](../classes/ModPubdbHelper.md#method_getAuthorsFromItem)
-* [public getState()](../classes/ModPubdbHelper.md#method_getState)
-* [public getCitationStyles()](../classes/ModPubdbHelper.md#method_getCitationStyles)
+* [public __construct()](../ModPubdbHelper.md#method___construct)
+* [public getParams()](../ModPubdbHelper.md#method_getParams)
+* [public getItemList()](../ModPubdbHelper.md#method_getItemList)
+* [public getResultFromParams()](../ModPubdbHelper.md#method_getResultFromParams)
+* [public getList()](../ModPubdbHelper.md#method_getList)
+* [public getAuthorsFromItem()](../ModPubdbHelper.md#method_getAuthorsFromItem)
+* [public getState()](../ModPubdbHelper.md#method_getState)
+* [public getCitationStyles()](../ModPubdbHelper.md#method_getCitationStyles)
 ---
 ### Details
-* File: [modules/mod_pubdb/helper.php](../files/modules.mod_pubdb.helper.md)
+* File: [modules/mod_pubdb/helper.php](../files/modules.mod_pubdb.helper)
 * Package: com_pubdb\mod_pubdb
 * Class Hierarchy:
   * \ModPubdbHelper
@@ -69,7 +69,7 @@ public __construct()
 ```
 
 **Details:**
-* Inherited From: [\ModPubdbHelper](../classes/ModPubdbHelper.md)
+* Inherited From: [\ModPubdbHelper](../ModPubdbHelper)
 
 
 
@@ -82,7 +82,7 @@ public getParams()
 ```
 
 **Details:**
-* Inherited From: [\ModPubdbHelper](../classes/ModPubdbHelper.md)
+* Inherited From: [\ModPubdbHelper](../ModPubdbHelper)
 
 
 
@@ -99,7 +99,7 @@ public getItemList(  $params) : \JDatabaseQuery
 Build an SQL query to load the list data.
 
 **Details:**
-* Inherited From: [\ModPubdbHelper](../classes/ModPubdbHelper.md)
+* Inherited From: [\ModPubdbHelper](../ModPubdbHelper)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -124,7 +124,7 @@ public getResultFromParams(  $menu_item) : mixed
 Query database with Back End menu settings to get a pre filtering
 
 **Details:**
-* Inherited From: [\ModPubdbHelper](../classes/ModPubdbHelper.md)
+* Inherited From: [\ModPubdbHelper](../ModPubdbHelper)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -149,7 +149,7 @@ Static public getList(  $params) : array
 Retrieve component items from the database and create publication list items with citation style
 
 **Details:**
-* Inherited From: [\ModPubdbHelper](../classes/ModPubdbHelper.md)
+* Inherited From: [\ModPubdbHelper](../ModPubdbHelper)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -174,7 +174,7 @@ public getAuthorsFromItem(  $item)
 ```
 
 **Details:**
-* Inherited From: [\ModPubdbHelper](../classes/ModPubdbHelper.md)
+* Inherited From: [\ModPubdbHelper](../ModPubdbHelper)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -195,7 +195,7 @@ public getState(mixed  $state) : boolean
 Check if state is set
 
 **Details:**
-* Inherited From: [\ModPubdbHelper](../classes/ModPubdbHelper.md)
+* Inherited From: [\ModPubdbHelper](../ModPubdbHelper)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -220,7 +220,7 @@ public getCitationStyles() : mixed
 Get list of all citation styles available
 
 **Details:**
-* Inherited From: [\ModPubdbHelper](../classes/ModPubdbHelper.md)
+* Inherited From: [\ModPubdbHelper](../ModPubdbHelper)
 
 **Returns:** mixed - array with citation style id and name
 

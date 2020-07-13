@@ -1,7 +1,7 @@
 # [PubDB](../home.md)
 
 # Class: \PubdbControllerReferencetypes
-### Namespace: [\](../namespaces/default.md)
+### Namespace: [\](../namespaces/default)
 ---
 **Summary:**
 
@@ -14,12 +14,12 @@ Referencetypes list controller class.
 ### Properties
 ---
 ### Methods
-* [public duplicate()](../classes/PubdbControllerReferencetypes.md#method_duplicate)
-* [public getModel()](../classes/PubdbControllerReferencetypes.md#method_getModel)
-* [public saveOrderAjax()](../classes/PubdbControllerReferencetypes.md#method_saveOrderAjax)
+* [public duplicate()](../PubdbControllerReferencetypes.md#method_duplicate)
+* [public getModel()](../PubdbControllerReferencetypes.md#method_getModel)
+* [public saveOrderAjax()](../PubdbControllerReferencetypes.md#method_saveOrderAjax)
 ---
 ### Details
-* File: [administrator/controllers/referencetypes.php](../files/administrator.controllers.referencetypes.md)
+* File: [administrator/controllers/referencetypes.php](../files/administrator.controllers.referencetypes)
 * Package: Com_Pubdb
 * Class Hierarchy: 
   * [\Joomla\CMS\MVC\Controller\AdminController]()
@@ -44,7 +44,7 @@ public duplicate() : void
 Method to clone existing Referencetypes
 
 **Details:**
-* Inherited From: [\PubdbControllerReferencetypes](../classes/PubdbControllerReferencetypes.md)
+* Inherited From: [\PubdbControllerReferencetypes](../PubdbControllerReferencetypes)
 ##### Throws:
 | Type | Description |
 | ---- | ----------- |
@@ -65,7 +65,7 @@ public getModel(string  $name = &#039;referencetype&#039;, string  $prefix = &#0
 Proxy for getModel.
 
 **Details:**
-* Inherited From: [\PubdbControllerReferencetypes](../classes/PubdbControllerReferencetypes.md)
+* Inherited From: [\PubdbControllerReferencetypes](../PubdbControllerReferencetypes)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -92,7 +92,7 @@ public saveOrderAjax() : void
 Method to save the submitted ordering values for records via AJAX.
 
 **Details:**
-* Inherited From: [\PubdbControllerReferencetypes](../classes/PubdbControllerReferencetypes.md)
+* Inherited From: [\PubdbControllerReferencetypes](../PubdbControllerReferencetypes)
 ##### Throws:
 | Type | Description |
 | ---- | ----------- |

@@ -1,7 +1,7 @@
 # [PubDB](../home.md)
 
 # Class: \PubdbModelPublishers
-### Namespace: [\](../namespaces/default.md)
+### Namespace: [\](../namespaces/default)
 ---
 **Summary:**
 
@@ -14,14 +14,14 @@ Methods supporting a list of Pubdb records.
 ### Properties
 ---
 ### Methods
-* [public __construct()](../classes/PubdbModelPublishers.md#method___construct)
-* [public getItems()](../classes/PubdbModelPublishers.md#method_getItems)
-* [protected populateState()](../classes/PubdbModelPublishers.md#method_populateState)
-* [protected getStoreId()](../classes/PubdbModelPublishers.md#method_getStoreId)
-* [protected getListQuery()](../classes/PubdbModelPublishers.md#method_getListQuery)
+* [public __construct()](../PubdbModelPublishers.md#method___construct)
+* [public getItems()](../PubdbModelPublishers.md#method_getItems)
+* [protected populateState()](../PubdbModelPublishers.md#method_populateState)
+* [protected getStoreId()](../PubdbModelPublishers.md#method_getStoreId)
+* [protected getListQuery()](../PubdbModelPublishers.md#method_getListQuery)
 ---
 ### Details
-* File: [administrator/models/publishers.php](../files/administrator.models.publishers.md)
+* File: [administrator/models/publishers.php](../files/administrator.models.publishers)
 * Package: Com_Pubdb
 * Class Hierarchy: 
   * [\Joomla\CMS\MVC\Model\ListModel]()
@@ -46,7 +46,7 @@ public __construct(array  $config = array())
 Constructor.
 
 **Details:**
-* Inherited From: [\PubdbModelPublishers](../classes/PubdbModelPublishers.md)
+* Inherited From: [\PubdbModelPublishers](../PubdbModelPublishers)
 * See Also:
  * [\JController]()
 ##### Parameters:
@@ -73,7 +73,7 @@ public getItems() : mixed
 Get an array of data items
 
 **Details:**
-* Inherited From: [\PubdbModelPublishers](../classes/PubdbModelPublishers.md)
+* Inherited From: [\PubdbModelPublishers](../PubdbModelPublishers)
 
 **Returns:** mixed - Array of data items on success, false on failure.
 
@@ -94,7 +94,7 @@ Method to auto-populate the model state.
 Note. Calling getState in this method will result in recursion.
 
 **Details:**
-* Inherited From: [\PubdbModelPublishers](../classes/PubdbModelPublishers.md)
+* Inherited From: [\PubdbModelPublishers](../PubdbModelPublishers)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -126,7 +126,7 @@ different modules that might need different sets of data or different
 ordering requirements.
 
 **Details:**
-* Inherited From: [\PubdbModelPublishers](../classes/PubdbModelPublishers.md)
+* Inherited From: [\PubdbModelPublishers](../PubdbModelPublishers)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -151,7 +151,7 @@ protected getListQuery() : \JDatabaseQuery
 Build an SQL query to load the list data.
 
 **Details:**
-* Inherited From: [\PubdbModelPublishers](../classes/PubdbModelPublishers.md)
+* Inherited From: [\PubdbModelPublishers](../PubdbModelPublishers)
 
 **Returns:** \JDatabaseQuery
 

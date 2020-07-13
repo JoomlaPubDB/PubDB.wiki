@@ -1,7 +1,7 @@
 # [PubDB](../home.md)
 
 # Class: \RenanBr\BibTexParser\Test\Processor\NamesProcessor\BasicTest
-### Namespace: [\RenanBr\BibTexParser\Test\Processor\NamesProcessor](../namespaces/RenanBr.BibTexParser.Test.Processor.NamesProcessor.md)
+### Namespace: [\RenanBr\BibTexParser\Test\Processor\NamesProcessor](../namespaces/RenanBr.BibTexParser.Test.Processor.NamesProcessor)
 ---
 ---
 ### Constants
@@ -10,14 +10,14 @@
 ### Properties
 ---
 ### Methods
-* [public testSimple()](../classes/RenanBr.BibTexParser.Test.Processor.NamesProcessor.BasicTest.md#method_testSimple)
-* [public testMany()](../classes/RenanBr.BibTexParser.Test.Processor.NamesProcessor.BasicTest.md#method_testMany)
-* [public testLast()](../classes/RenanBr.BibTexParser.Test.Processor.NamesProcessor.BasicTest.md#method_testLast)
-* [public testOrder()](../classes/RenanBr.BibTexParser.Test.Processor.NamesProcessor.BasicTest.md#method_testOrder)
-* [public testVon()](../classes/RenanBr.BibTexParser.Test.Processor.NamesProcessor.BasicTest.md#method_testVon)
+* [public testSimple()](../RenanBr.BibTexParser.Test.Processor.NamesProcessor.BasicTest.md#method_testSimple)
+* [public testMany()](../RenanBr.BibTexParser.Test.Processor.NamesProcessor.BasicTest.md#method_testMany)
+* [public testLast()](../RenanBr.BibTexParser.Test.Processor.NamesProcessor.BasicTest.md#method_testLast)
+* [public testOrder()](../RenanBr.BibTexParser.Test.Processor.NamesProcessor.BasicTest.md#method_testOrder)
+* [public testVon()](../RenanBr.BibTexParser.Test.Processor.NamesProcessor.BasicTest.md#method_testVon)
 ---
 ### Details
-* File: [administrator/helpers/vendor/renanbr/bibtex-parser/tests/Processor/NamesProcessor/BasicTest.php](../files/administrator.helpers.vendor.renanbr.bibtex-parser.tests.Processor.NamesProcessor.BasicTest.md)
+* File: [administrator/helpers/vendor/renanbr/bibtex-parser/tests/Processor/NamesProcessor/BasicTest.php](../files/administrator.helpers.vendor.renanbr.bibtex-parser.tests.Processor.NamesProcessor.BasicTest)
 * Package: Default
 * Class Hierarchy: 
   * [\PHPUnit\Framework\TestCase]()
@@ -38,7 +38,7 @@ public testSimple()
 ```
 
 **Details:**
-* Inherited From: [\RenanBr\BibTexParser\Test\Processor\NamesProcessor\BasicTest](../classes/RenanBr.BibTexParser.Test.Processor.NamesProcessor.BasicTest.md)
+* Inherited From: [\RenanBr\BibTexParser\Test\Processor\NamesProcessor\BasicTest](../RenanBr.BibTexParser.Test.Processor.NamesProcessor.BasicTest)
 
 
 
@@ -51,7 +51,7 @@ public testMany()
 ```
 
 **Details:**
-* Inherited From: [\RenanBr\BibTexParser\Test\Processor\NamesProcessor\BasicTest](../classes/RenanBr.BibTexParser.Test.Processor.NamesProcessor.BasicTest.md)
+* Inherited From: [\RenanBr\BibTexParser\Test\Processor\NamesProcessor\BasicTest](../RenanBr.BibTexParser.Test.Processor.NamesProcessor.BasicTest)
 
 
 
@@ -64,7 +64,7 @@ public testLast()
 ```
 
 **Details:**
-* Inherited From: [\RenanBr\BibTexParser\Test\Processor\NamesProcessor\BasicTest](../classes/RenanBr.BibTexParser.Test.Processor.NamesProcessor.BasicTest.md)
+* Inherited From: [\RenanBr\BibTexParser\Test\Processor\NamesProcessor\BasicTest](../RenanBr.BibTexParser.Test.Processor.NamesProcessor.BasicTest)
 
 
 
@@ -77,7 +77,7 @@ public testOrder()
 ```
 
 **Details:**
-* Inherited From: [\RenanBr\BibTexParser\Test\Processor\NamesProcessor\BasicTest](../classes/RenanBr.BibTexParser.Test.Processor.NamesProcessor.BasicTest.md)
+* Inherited From: [\RenanBr\BibTexParser\Test\Processor\NamesProcessor\BasicTest](../RenanBr.BibTexParser.Test.Processor.NamesProcessor.BasicTest)
 
 
 
@@ -90,7 +90,7 @@ public testVon()
 ```
 
 **Details:**
-* Inherited From: [\RenanBr\BibTexParser\Test\Processor\NamesProcessor\BasicTest](../classes/RenanBr.BibTexParser.Test.Processor.NamesProcessor.BasicTest.md)
+* Inherited From: [\RenanBr\BibTexParser\Test\Processor\NamesProcessor\BasicTest](../RenanBr.BibTexParser.Test.Processor.NamesProcessor.BasicTest)
 
 
 

@@ -1,7 +1,7 @@
 # [PubDB](../home.md)
 
 # Class: \PubdbViewPerson
-### Namespace: [\](../namespaces/default.md)
+### Namespace: [\](../namespaces/default)
 ---
 **Summary:**
 
@@ -12,16 +12,16 @@ View to edit
 * No constants found
 ---
 ### Properties
-* [protected $state](../classes/PubdbViewPerson.md#property_state)
-* [protected $item](../classes/PubdbViewPerson.md#property_item)
-* [protected $form](../classes/PubdbViewPerson.md#property_form)
+* [protected $state](../PubdbViewPerson.md#property_state)
+* [protected $item](../PubdbViewPerson.md#property_item)
+* [protected $form](../PubdbViewPerson.md#property_form)
 ---
 ### Methods
-* [public display()](../classes/PubdbViewPerson.md#method_display)
-* [protected addToolbar()](../classes/PubdbViewPerson.md#method_addToolbar)
+* [public display()](../PubdbViewPerson.md#method_display)
+* [protected addToolbar()](../PubdbViewPerson.md#method_addToolbar)
 ---
 ### Details
-* File: [administrator/views/person/view.html.php](../files/administrator.views.person.view.html.md)
+* File: [administrator/views/person/view.html.php](../files/administrator.views.person.view.html)
 * Package: Com_Pubdb
 * Class Hierarchy: 
   * [\Joomla\CMS\MVC\View\HtmlView]()
@@ -72,7 +72,7 @@ public display(string  $tpl = null) : void
 Display the view
 
 **Details:**
-* Inherited From: [\PubdbViewPerson](../classes/PubdbViewPerson.md)
+* Inherited From: [\PubdbViewPerson](../PubdbViewPerson)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -97,7 +97,7 @@ protected addToolbar() : void
 Add the page title and toolbar.
 
 **Details:**
-* Inherited From: [\PubdbViewPerson](../classes/PubdbViewPerson.md)
+* Inherited From: [\PubdbViewPerson](../PubdbViewPerson)
 ##### Throws:
 | Type | Description |
 | ---- | ----------- |

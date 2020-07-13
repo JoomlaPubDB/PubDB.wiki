@@ -1,7 +1,7 @@
 # [PubDB](../home.md)
 
 # Class: \JFormFieldFileMultiple
-### Namespace: [\](../namespaces/default.md)
+### Namespace: [\](../namespaces/default)
 ---
 **Summary:**
 
@@ -12,13 +12,13 @@ Supports an HTML select list of categories
 * No constants found
 ---
 ### Properties
-* [protected $type](../classes/JFormFieldFileMultiple.md#property_type)
+* [protected $type](../JFormFieldFileMultiple.md#property_type)
 ---
 ### Methods
-* [protected getInput()](../classes/JFormFieldFileMultiple.md#method_getInput)
+* [protected getInput()](../JFormFieldFileMultiple.md#method_getInput)
 ---
 ### Details
-* File: [administrator/models/fields/filemultiple.php](../files/administrator.models.fields.filemultiple.md)
+* File: [administrator/models/fields/filemultiple.php](../files/administrator.models.fields.filemultiple)
 * Package: Com_Pubdb
 * Class Hierarchy: 
   * [\Joomla\CMS\Form\FormField]()
@@ -61,7 +61,7 @@ protected getInput() : string
 Method to get the field input markup.
 
 **Details:**
-* Inherited From: [\JFormFieldFileMultiple](../classes/JFormFieldFileMultiple.md)
+* Inherited From: [\JFormFieldFileMultiple](../JFormFieldFileMultiple)
 
 **Returns:** string - The field input markup.
 

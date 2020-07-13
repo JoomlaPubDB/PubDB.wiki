@@ -1,71 +1,71 @@
 # [PubDB](../home.md)
 
 # Class: \RenanBr\BibTexParser\Parser
-### Namespace: [\RenanBr\BibTexParser](../namespaces/RenanBr.BibTexParser.md)
+### Namespace: [\RenanBr\BibTexParser](../namespaces/RenanBr.BibTexParser)
 ---
 ---
 ### Constants
-* [ TYPE](../classes/RenanBr.BibTexParser.Parser.md#constant_TYPE)
-* [ CITATION_KEY](../classes/RenanBr.BibTexParser.Parser.md#constant_CITATION_KEY)
-* [ TAG_NAME](../classes/RenanBr.BibTexParser.Parser.md#constant_TAG_NAME)
-* [ RAW_TAG_CONTENT](../classes/RenanBr.BibTexParser.Parser.md#constant_RAW_TAG_CONTENT)
-* [ BRACED_TAG_CONTENT](../classes/RenanBr.BibTexParser.Parser.md#constant_BRACED_TAG_CONTENT)
-* [ QUOTED_TAG_CONTENT](../classes/RenanBr.BibTexParser.Parser.md#constant_QUOTED_TAG_CONTENT)
-* [ ENTRY](../classes/RenanBr.BibTexParser.Parser.md#constant_ENTRY)
-* [ NONE](../classes/RenanBr.BibTexParser.Parser.md#constant_NONE)
-* [ COMMENT](../classes/RenanBr.BibTexParser.Parser.md#constant_COMMENT)
-* [ FIRST_TAG_NAME](../classes/RenanBr.BibTexParser.Parser.md#constant_FIRST_TAG_NAME)
-* [ POST_TYPE](../classes/RenanBr.BibTexParser.Parser.md#constant_POST_TYPE)
-* [ POST_TAG_NAME](../classes/RenanBr.BibTexParser.Parser.md#constant_POST_TAG_NAME)
-* [ PRE_TAG_CONTENT](../classes/RenanBr.BibTexParser.Parser.md#constant_PRE_TAG_CONTENT)
+* [ TYPE](../RenanBr.BibTexParser.Parser.md#constant_TYPE)
+* [ CITATION_KEY](../RenanBr.BibTexParser.Parser.md#constant_CITATION_KEY)
+* [ TAG_NAME](../RenanBr.BibTexParser.Parser.md#constant_TAG_NAME)
+* [ RAW_TAG_CONTENT](../RenanBr.BibTexParser.Parser.md#constant_RAW_TAG_CONTENT)
+* [ BRACED_TAG_CONTENT](../RenanBr.BibTexParser.Parser.md#constant_BRACED_TAG_CONTENT)
+* [ QUOTED_TAG_CONTENT](../RenanBr.BibTexParser.Parser.md#constant_QUOTED_TAG_CONTENT)
+* [ ENTRY](../RenanBr.BibTexParser.Parser.md#constant_ENTRY)
+* [ NONE](../RenanBr.BibTexParser.Parser.md#constant_NONE)
+* [ COMMENT](../RenanBr.BibTexParser.Parser.md#constant_COMMENT)
+* [ FIRST_TAG_NAME](../RenanBr.BibTexParser.Parser.md#constant_FIRST_TAG_NAME)
+* [ POST_TYPE](../RenanBr.BibTexParser.Parser.md#constant_POST_TYPE)
+* [ POST_TAG_NAME](../RenanBr.BibTexParser.Parser.md#constant_POST_TAG_NAME)
+* [ PRE_TAG_CONTENT](../RenanBr.BibTexParser.Parser.md#constant_PRE_TAG_CONTENT)
 ---
 ### Properties
-* [private $state](../classes/RenanBr.BibTexParser.Parser.md#property_state)
-* [private $buffer](../classes/RenanBr.BibTexParser.Parser.md#property_buffer)
-* [private $bufferOffset](../classes/RenanBr.BibTexParser.Parser.md#property_bufferOffset)
-* [private $firstTagSnapshot](../classes/RenanBr.BibTexParser.Parser.md#property_firstTagSnapshot)
-* [private $originalEntryBuffer](../classes/RenanBr.BibTexParser.Parser.md#property_originalEntryBuffer)
-* [private $originalEntryOffset](../classes/RenanBr.BibTexParser.Parser.md#property_originalEntryOffset)
-* [private $skipOriginalEntryReading](../classes/RenanBr.BibTexParser.Parser.md#property_skipOriginalEntryReading)
-* [private $line](../classes/RenanBr.BibTexParser.Parser.md#property_line)
-* [private $column](../classes/RenanBr.BibTexParser.Parser.md#property_column)
-* [private $offset](../classes/RenanBr.BibTexParser.Parser.md#property_offset)
-* [private $isTagContentEscaped](../classes/RenanBr.BibTexParser.Parser.md#property_isTagContentEscaped)
-* [private $mayConcatenateTagContent](../classes/RenanBr.BibTexParser.Parser.md#property_mayConcatenateTagContent)
-* [private $tagContentDelimiter](../classes/RenanBr.BibTexParser.Parser.md#property_tagContentDelimiter)
-* [private $braceLevel](../classes/RenanBr.BibTexParser.Parser.md#property_braceLevel)
-* [private $listeners](../classes/RenanBr.BibTexParser.Parser.md#property_listeners)
+* [private $state](../RenanBr.BibTexParser.Parser.md#property_state)
+* [private $buffer](../RenanBr.BibTexParser.Parser.md#property_buffer)
+* [private $bufferOffset](../RenanBr.BibTexParser.Parser.md#property_bufferOffset)
+* [private $firstTagSnapshot](../RenanBr.BibTexParser.Parser.md#property_firstTagSnapshot)
+* [private $originalEntryBuffer](../RenanBr.BibTexParser.Parser.md#property_originalEntryBuffer)
+* [private $originalEntryOffset](../RenanBr.BibTexParser.Parser.md#property_originalEntryOffset)
+* [private $skipOriginalEntryReading](../RenanBr.BibTexParser.Parser.md#property_skipOriginalEntryReading)
+* [private $line](../RenanBr.BibTexParser.Parser.md#property_line)
+* [private $column](../RenanBr.BibTexParser.Parser.md#property_column)
+* [private $offset](../RenanBr.BibTexParser.Parser.md#property_offset)
+* [private $isTagContentEscaped](../RenanBr.BibTexParser.Parser.md#property_isTagContentEscaped)
+* [private $mayConcatenateTagContent](../RenanBr.BibTexParser.Parser.md#property_mayConcatenateTagContent)
+* [private $tagContentDelimiter](../RenanBr.BibTexParser.Parser.md#property_tagContentDelimiter)
+* [private $braceLevel](../RenanBr.BibTexParser.Parser.md#property_braceLevel)
+* [private $listeners](../RenanBr.BibTexParser.Parser.md#property_listeners)
 ---
 ### Methods
-* [public addListener()](../classes/RenanBr.BibTexParser.Parser.md#method_addListener)
-* [public parseFile()](../classes/RenanBr.BibTexParser.Parser.md#method_parseFile)
-* [public parseString()](../classes/RenanBr.BibTexParser.Parser.md#method_parseString)
-* [private parse()](../classes/RenanBr.BibTexParser.Parser.md#method_parse)
-* [private reset()](../classes/RenanBr.BibTexParser.Parser.md#method_reset)
-* [private read()](../classes/RenanBr.BibTexParser.Parser.md#method_read)
-* [private readNone()](../classes/RenanBr.BibTexParser.Parser.md#method_readNone)
-* [private readComment()](../classes/RenanBr.BibTexParser.Parser.md#method_readComment)
-* [private readType()](../classes/RenanBr.BibTexParser.Parser.md#method_readType)
-* [private readPostType()](../classes/RenanBr.BibTexParser.Parser.md#method_readPostType)
-* [private readTagName()](../classes/RenanBr.BibTexParser.Parser.md#method_readTagName)
-* [private readPostTagName()](../classes/RenanBr.BibTexParser.Parser.md#method_readPostTagName)
-* [private readPreTagContent()](../classes/RenanBr.BibTexParser.Parser.md#method_readPreTagContent)
-* [private readRawTagContent()](../classes/RenanBr.BibTexParser.Parser.md#method_readRawTagContent)
-* [private readDelimitedTagContent()](../classes/RenanBr.BibTexParser.Parser.md#method_readDelimitedTagContent)
-* [private readOriginalEntry()](../classes/RenanBr.BibTexParser.Parser.md#method_readOriginalEntry)
-* [private triggerListeners()](../classes/RenanBr.BibTexParser.Parser.md#method_triggerListeners)
-* [private triggerListenersWithCurrentBuffer()](../classes/RenanBr.BibTexParser.Parser.md#method_triggerListenersWithCurrentBuffer)
-* [private triggerListenersWithFirstTagSnapshotAs()](../classes/RenanBr.BibTexParser.Parser.md#method_triggerListenersWithFirstTagSnapshotAs)
-* [private appendToBuffer()](../classes/RenanBr.BibTexParser.Parser.md#method_appendToBuffer)
-* [private takeBufferSnapshot()](../classes/RenanBr.BibTexParser.Parser.md#method_takeBufferSnapshot)
-* [private throwExceptionAccordingToConcatenationAvailability()](../classes/RenanBr.BibTexParser.Parser.md#method_throwExceptionAccordingToConcatenationAvailability)
-* [private throwExceptionIfBufferIsEmpty()](../classes/RenanBr.BibTexParser.Parser.md#method_throwExceptionIfBufferIsEmpty)
-* [private throwExceptionIfReadingEntry()](../classes/RenanBr.BibTexParser.Parser.md#method_throwExceptionIfReadingEntry)
-* [private isEntryState()](../classes/RenanBr.BibTexParser.Parser.md#method_isEntryState)
-* [private isWhitespace()](../classes/RenanBr.BibTexParser.Parser.md#method_isWhitespace)
+* [public addListener()](../RenanBr.BibTexParser.Parser.md#method_addListener)
+* [public parseFile()](../RenanBr.BibTexParser.Parser.md#method_parseFile)
+* [public parseString()](../RenanBr.BibTexParser.Parser.md#method_parseString)
+* [private parse()](../RenanBr.BibTexParser.Parser.md#method_parse)
+* [private reset()](../RenanBr.BibTexParser.Parser.md#method_reset)
+* [private read()](../RenanBr.BibTexParser.Parser.md#method_read)
+* [private readNone()](../RenanBr.BibTexParser.Parser.md#method_readNone)
+* [private readComment()](../RenanBr.BibTexParser.Parser.md#method_readComment)
+* [private readType()](../RenanBr.BibTexParser.Parser.md#method_readType)
+* [private readPostType()](../RenanBr.BibTexParser.Parser.md#method_readPostType)
+* [private readTagName()](../RenanBr.BibTexParser.Parser.md#method_readTagName)
+* [private readPostTagName()](../RenanBr.BibTexParser.Parser.md#method_readPostTagName)
+* [private readPreTagContent()](../RenanBr.BibTexParser.Parser.md#method_readPreTagContent)
+* [private readRawTagContent()](../RenanBr.BibTexParser.Parser.md#method_readRawTagContent)
+* [private readDelimitedTagContent()](../RenanBr.BibTexParser.Parser.md#method_readDelimitedTagContent)
+* [private readOriginalEntry()](../RenanBr.BibTexParser.Parser.md#method_readOriginalEntry)
+* [private triggerListeners()](../RenanBr.BibTexParser.Parser.md#method_triggerListeners)
+* [private triggerListenersWithCurrentBuffer()](../RenanBr.BibTexParser.Parser.md#method_triggerListenersWithCurrentBuffer)
+* [private triggerListenersWithFirstTagSnapshotAs()](../RenanBr.BibTexParser.Parser.md#method_triggerListenersWithFirstTagSnapshotAs)
+* [private appendToBuffer()](../RenanBr.BibTexParser.Parser.md#method_appendToBuffer)
+* [private takeBufferSnapshot()](../RenanBr.BibTexParser.Parser.md#method_takeBufferSnapshot)
+* [private throwExceptionAccordingToConcatenationAvailability()](../RenanBr.BibTexParser.Parser.md#method_throwExceptionAccordingToConcatenationAvailability)
+* [private throwExceptionIfBufferIsEmpty()](../RenanBr.BibTexParser.Parser.md#method_throwExceptionIfBufferIsEmpty)
+* [private throwExceptionIfReadingEntry()](../RenanBr.BibTexParser.Parser.md#method_throwExceptionIfReadingEntry)
+* [private isEntryState()](../RenanBr.BibTexParser.Parser.md#method_isEntryState)
+* [private isWhitespace()](../RenanBr.BibTexParser.Parser.md#method_isWhitespace)
 ---
 ### Details
-* File: [administrator/helpers/vendor/renanbr/bibtex-parser/src/Parser.php](../files/administrator.helpers.vendor.renanbr.bibtex-parser.src.Parser.md)
+* File: [administrator/helpers/vendor/renanbr/bibtex-parser/src/Parser.php](../files/administrator.helpers.vendor.renanbr.bibtex-parser.src.Parser)
 * Package: Default
 * Class Hierarchy:
   * \RenanBr\BibTexParser\Parser
@@ -305,7 +305,7 @@ PRE_TAG_CONTENT = 'pre_tag_content'
 <a name="property_listeners"></a>
 #### private $listeners : array&lt;mixed,\RenanBr\BibTexParser\ListenerInterface&gt;
 ---
-**Type:** array&lt;mixed,<a href="../classes/RenanBr.BibTexParser.ListenerInterface.html">\RenanBr\BibTexParser\ListenerInterface</a>&gt;
+**Type:** array&lt;mixed,<a href="../RenanBr.BibTexParser.ListenerInterface.html">\RenanBr\BibTexParser\ListenerInterface</a>&gt;
 
 **Details:**
 
@@ -321,11 +321,11 @@ public addListener(\RenanBr\BibTexParser\ListenerInterface  $listener)
 ```
 
 **Details:**
-* Inherited From: [\RenanBr\BibTexParser\Parser](../classes/RenanBr.BibTexParser.Parser.md)
+* Inherited From: [\RenanBr\BibTexParser\Parser](../RenanBr.BibTexParser.Parser)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
-| <code><a href="../classes/RenanBr.BibTexParser.ListenerInterface.html">\RenanBr\BibTexParser\ListenerInterface</a></code> | $listener  |  |
+| <code><a href="../RenanBr.BibTexParser.ListenerInterface.html">\RenanBr\BibTexParser\ListenerInterface</a></code> | $listener  |  |
 
 
 
@@ -338,7 +338,7 @@ public parseFile(string  $file)
 ```
 
 **Details:**
-* Inherited From: [\RenanBr\BibTexParser\Parser](../classes/RenanBr.BibTexParser.Parser.md)
+* Inherited From: [\RenanBr\BibTexParser\Parser](../RenanBr.BibTexParser.Parser)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -360,7 +360,7 @@ public parseString(string  $string)
 ```
 
 **Details:**
-* Inherited From: [\RenanBr\BibTexParser\Parser](../classes/RenanBr.BibTexParser.Parser.md)
+* Inherited From: [\RenanBr\BibTexParser\Parser](../RenanBr.BibTexParser.Parser)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -381,7 +381,7 @@ private parse(string  $text)
 ```
 
 **Details:**
-* Inherited From: [\RenanBr\BibTexParser\Parser](../classes/RenanBr.BibTexParser.Parser.md)
+* Inherited From: [\RenanBr\BibTexParser\Parser](../RenanBr.BibTexParser.Parser)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -398,7 +398,7 @@ private reset()
 ```
 
 **Details:**
-* Inherited From: [\RenanBr\BibTexParser\Parser](../classes/RenanBr.BibTexParser.Parser.md)
+* Inherited From: [\RenanBr\BibTexParser\Parser](../RenanBr.BibTexParser.Parser)
 
 
 
@@ -411,7 +411,7 @@ private read(string  $char)
 ```
 
 **Details:**
-* Inherited From: [\RenanBr\BibTexParser\Parser](../classes/RenanBr.BibTexParser.Parser.md)
+* Inherited From: [\RenanBr\BibTexParser\Parser](../RenanBr.BibTexParser.Parser)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -428,7 +428,7 @@ private readNone(string  $char)
 ```
 
 **Details:**
-* Inherited From: [\RenanBr\BibTexParser\Parser](../classes/RenanBr.BibTexParser.Parser.md)
+* Inherited From: [\RenanBr\BibTexParser\Parser](../RenanBr.BibTexParser.Parser)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -445,7 +445,7 @@ private readComment(string  $char)
 ```
 
 **Details:**
-* Inherited From: [\RenanBr\BibTexParser\Parser](../classes/RenanBr.BibTexParser.Parser.md)
+* Inherited From: [\RenanBr\BibTexParser\Parser](../RenanBr.BibTexParser.Parser)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -462,7 +462,7 @@ private readType(string  $char)
 ```
 
 **Details:**
-* Inherited From: [\RenanBr\BibTexParser\Parser](../classes/RenanBr.BibTexParser.Parser.md)
+* Inherited From: [\RenanBr\BibTexParser\Parser](../RenanBr.BibTexParser.Parser)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -479,7 +479,7 @@ private readPostType(string  $char)
 ```
 
 **Details:**
-* Inherited From: [\RenanBr\BibTexParser\Parser](../classes/RenanBr.BibTexParser.Parser.md)
+* Inherited From: [\RenanBr\BibTexParser\Parser](../RenanBr.BibTexParser.Parser)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -496,7 +496,7 @@ private readTagName(string  $char)
 ```
 
 **Details:**
-* Inherited From: [\RenanBr\BibTexParser\Parser](../classes/RenanBr.BibTexParser.Parser.md)
+* Inherited From: [\RenanBr\BibTexParser\Parser](../RenanBr.BibTexParser.Parser)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -513,7 +513,7 @@ private readPostTagName(string  $char)
 ```
 
 **Details:**
-* Inherited From: [\RenanBr\BibTexParser\Parser](../classes/RenanBr.BibTexParser.Parser.md)
+* Inherited From: [\RenanBr\BibTexParser\Parser](../RenanBr.BibTexParser.Parser)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -530,7 +530,7 @@ private readPreTagContent(string  $char)
 ```
 
 **Details:**
-* Inherited From: [\RenanBr\BibTexParser\Parser](../classes/RenanBr.BibTexParser.Parser.md)
+* Inherited From: [\RenanBr\BibTexParser\Parser](../RenanBr.BibTexParser.Parser)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -547,7 +547,7 @@ private readRawTagContent(string  $char)
 ```
 
 **Details:**
-* Inherited From: [\RenanBr\BibTexParser\Parser](../classes/RenanBr.BibTexParser.Parser.md)
+* Inherited From: [\RenanBr\BibTexParser\Parser](../RenanBr.BibTexParser.Parser)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -564,7 +564,7 @@ private readDelimitedTagContent(string  $char)
 ```
 
 **Details:**
-* Inherited From: [\RenanBr\BibTexParser\Parser](../classes/RenanBr.BibTexParser.Parser.md)
+* Inherited From: [\RenanBr\BibTexParser\Parser](../RenanBr.BibTexParser.Parser)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -581,7 +581,7 @@ private readOriginalEntry(string  $char, string  $previousState)
 ```
 
 **Details:**
-* Inherited From: [\RenanBr\BibTexParser\Parser](../classes/RenanBr.BibTexParser.Parser.md)
+* Inherited From: [\RenanBr\BibTexParser\Parser](../RenanBr.BibTexParser.Parser)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -599,7 +599,7 @@ private triggerListeners(string  $text, string  $type, array  $context)
 ```
 
 **Details:**
-* Inherited From: [\RenanBr\BibTexParser\Parser](../classes/RenanBr.BibTexParser.Parser.md)
+* Inherited From: [\RenanBr\BibTexParser\Parser](../RenanBr.BibTexParser.Parser)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -618,7 +618,7 @@ private triggerListenersWithCurrentBuffer()
 ```
 
 **Details:**
-* Inherited From: [\RenanBr\BibTexParser\Parser](../classes/RenanBr.BibTexParser.Parser.md)
+* Inherited From: [\RenanBr\BibTexParser\Parser](../RenanBr.BibTexParser.Parser)
 
 
 
@@ -631,7 +631,7 @@ private triggerListenersWithFirstTagSnapshotAs(string  $type)
 ```
 
 **Details:**
-* Inherited From: [\RenanBr\BibTexParser\Parser](../classes/RenanBr.BibTexParser.Parser.md)
+* Inherited From: [\RenanBr\BibTexParser\Parser](../RenanBr.BibTexParser.Parser)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -648,7 +648,7 @@ private appendToBuffer(string  $char)
 ```
 
 **Details:**
-* Inherited From: [\RenanBr\BibTexParser\Parser](../classes/RenanBr.BibTexParser.Parser.md)
+* Inherited From: [\RenanBr\BibTexParser\Parser](../RenanBr.BibTexParser.Parser)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -665,7 +665,7 @@ private takeBufferSnapshot() : array
 ```
 
 **Details:**
-* Inherited From: [\RenanBr\BibTexParser\Parser](../classes/RenanBr.BibTexParser.Parser.md)
+* Inherited From: [\RenanBr\BibTexParser\Parser](../RenanBr.BibTexParser.Parser)
 
 **Returns:** array
 
@@ -678,7 +678,7 @@ private throwExceptionAccordingToConcatenationAvailability(string  $char, boolea
 ```
 
 **Details:**
-* Inherited From: [\RenanBr\BibTexParser\Parser](../classes/RenanBr.BibTexParser.Parser.md)
+* Inherited From: [\RenanBr\BibTexParser\Parser](../RenanBr.BibTexParser.Parser)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -696,7 +696,7 @@ private throwExceptionIfBufferIsEmpty(string  $char)
 ```
 
 **Details:**
-* Inherited From: [\RenanBr\BibTexParser\Parser](../classes/RenanBr.BibTexParser.Parser.md)
+* Inherited From: [\RenanBr\BibTexParser\Parser](../RenanBr.BibTexParser.Parser)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -713,7 +713,7 @@ private throwExceptionIfReadingEntry(string  $char)
 ```
 
 **Details:**
-* Inherited From: [\RenanBr\BibTexParser\Parser](../classes/RenanBr.BibTexParser.Parser.md)
+* Inherited From: [\RenanBr\BibTexParser\Parser](../RenanBr.BibTexParser.Parser)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -730,7 +730,7 @@ private isEntryState(string  $state) : boolean
 ```
 
 **Details:**
-* Inherited From: [\RenanBr\BibTexParser\Parser](../classes/RenanBr.BibTexParser.Parser.md)
+* Inherited From: [\RenanBr\BibTexParser\Parser](../RenanBr.BibTexParser.Parser)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -747,7 +747,7 @@ private isWhitespace(string  $char) : boolean
 ```
 
 **Details:**
-* Inherited From: [\RenanBr\BibTexParser\Parser](../classes/RenanBr.BibTexParser.Parser.md)
+* Inherited From: [\RenanBr\BibTexParser\Parser](../RenanBr.BibTexParser.Parser)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |

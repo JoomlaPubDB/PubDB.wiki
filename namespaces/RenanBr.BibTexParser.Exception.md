@@ -1,16 +1,16 @@
 # [PubDB](../home.md)
 
 # Namespace: \RenanBr\BibTexParser\Exception
-## Parent: [\RenanBr\BibTexParser](../namespaces/RenanBr.BibTexParser.md)
+## Parent: [\RenanBr\BibTexParser](../namespaces/RenanBr.BibTexParser)
 ### Interfaces
 | Name | Summary |
 | ---- | ------- |
-| [\RenanBr\BibTexParser\Exception\ExceptionInterface](../classes/RenanBr.BibTexParser.Exception.ExceptionInterface.md) | Interface for package exceptions. |
+| [\RenanBr\BibTexParser\Exception\ExceptionInterface](../RenanBr.BibTexParser.Exception.ExceptionInterface) | Interface for package exceptions. |
 ### Classes
 | Name | Summary |
 | ---- | ------- |
-| [\RenanBr\BibTexParser\Exception\ParserException](../classes/RenanBr.BibTexParser.Exception.ParserException.md) |  |
-| [\RenanBr\BibTexParser\Exception\ProcessorException](../classes/RenanBr.BibTexParser.Exception.ProcessorException.md) |  |
+| [\RenanBr\BibTexParser\Exception\ParserException](../RenanBr.BibTexParser.Exception.ParserException) |  |
+| [\RenanBr\BibTexParser\Exception\ProcessorException](../RenanBr.BibTexParser.Exception.ProcessorException) |  |
 
 ---
 

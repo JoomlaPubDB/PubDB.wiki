@@ -1,7 +1,7 @@
 # [PubDB](../home.md)
 
 # Class: \PubdbControllerSeries_titles
-### Namespace: [\](../namespaces/default.md)
+### Namespace: [\](../namespaces/default)
 ---
 **Summary:**
 
@@ -14,12 +14,12 @@ Series_titles list controller class.
 ### Properties
 ---
 ### Methods
-* [public duplicate()](../classes/PubdbControllerSeries_titles.md#method_duplicate)
-* [public getModel()](../classes/PubdbControllerSeries_titles.md#method_getModel)
-* [public saveOrderAjax()](../classes/PubdbControllerSeries_titles.md#method_saveOrderAjax)
+* [public duplicate()](../PubdbControllerSeries_titles.md#method_duplicate)
+* [public getModel()](../PubdbControllerSeries_titles.md#method_getModel)
+* [public saveOrderAjax()](../PubdbControllerSeries_titles.md#method_saveOrderAjax)
 ---
 ### Details
-* File: [administrator/controllers/series_titles.php](../files/administrator.controllers.series_titles.md)
+* File: [administrator/controllers/series_titles.php](../files/administrator.controllers.series_titles)
 * Package: Com_Pubdb
 * Class Hierarchy: 
   * [\Joomla\CMS\MVC\Controller\AdminController]()
@@ -44,7 +44,7 @@ public duplicate() : void
 Method to clone existing Series_titles
 
 **Details:**
-* Inherited From: [\PubdbControllerSeries_titles](../classes/PubdbControllerSeries_titles.md)
+* Inherited From: [\PubdbControllerSeries_titles](../PubdbControllerSeries_titles)
 ##### Throws:
 | Type | Description |
 | ---- | ----------- |
@@ -65,7 +65,7 @@ public getModel(string  $name = &#039;series_title&#039;, string  $prefix = &#03
 Proxy for getModel.
 
 **Details:**
-* Inherited From: [\PubdbControllerSeries_titles](../classes/PubdbControllerSeries_titles.md)
+* Inherited From: [\PubdbControllerSeries_titles](../PubdbControllerSeries_titles)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -92,7 +92,7 @@ public saveOrderAjax() : void
 Method to save the submitted ordering values for records via AJAX.
 
 **Details:**
-* Inherited From: [\PubdbControllerSeries_titles](../classes/PubdbControllerSeries_titles.md)
+* Inherited From: [\PubdbControllerSeries_titles](../PubdbControllerSeries_titles)
 ##### Throws:
 | Type | Description |
 | ---- | ----------- |

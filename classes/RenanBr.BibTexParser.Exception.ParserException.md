@@ -1,7 +1,7 @@
 # [PubDB](../home.md)
 
 # Class: \RenanBr\BibTexParser\Exception\ParserException
-### Namespace: [\RenanBr\BibTexParser\Exception](../namespaces/RenanBr.BibTexParser.Exception.md)
+### Namespace: [\RenanBr\BibTexParser\Exception](../namespaces/RenanBr.BibTexParser.Exception)
 ---
 ---
 ### Constants
@@ -10,16 +10,16 @@
 ### Properties
 ---
 ### Methods
-* [public unexpectedCharacter()](../classes/RenanBr.BibTexParser.Exception.ParserException.md#method_unexpectedCharacter)
+* [public unexpectedCharacter()](../RenanBr.BibTexParser.Exception.ParserException.md#method_unexpectedCharacter)
 ---
 ### Details
-* File: [administrator/helpers/vendor/renanbr/bibtex-parser/src/Exception/ParserException.php](../files/administrator.helpers.vendor.renanbr.bibtex-parser.src.Exception.ParserException.md)
+* File: [administrator/helpers/vendor/renanbr/bibtex-parser/src/Exception/ParserException.php](../files/administrator.helpers.vendor.renanbr.bibtex-parser.src.Exception.ParserException)
 * Package: Default
 * Class Hierarchy: 
   * [\Exception]()
   * \RenanBr\BibTexParser\Exception\ParserException
 * Implements:
-  * [\RenanBr\BibTexParser\Exception\ExceptionInterface](../classes/RenanBr.BibTexParser.Exception.ExceptionInterface.md)
+  * [\RenanBr\BibTexParser\Exception\ExceptionInterface](../RenanBr.BibTexParser.Exception.ExceptionInterface)
 
 ---
 ## Methods
@@ -31,7 +31,7 @@ Static public unexpectedCharacter(string  $character, integer  $line, integer  $
 ```
 
 **Details:**
-* Inherited From: [\RenanBr\BibTexParser\Exception\ParserException](../classes/RenanBr.BibTexParser.Exception.ParserException.md)
+* Inherited From: [\RenanBr\BibTexParser\Exception\ParserException](../RenanBr.BibTexParser.Exception.ParserException)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |

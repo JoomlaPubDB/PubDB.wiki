@@ -1,7 +1,7 @@
 # [PubDB](../home.md)
 
 # Class: \PubdbControllerKeywords
-### Namespace: [\](../namespaces/default.md)
+### Namespace: [\](../namespaces/default)
 ---
 **Summary:**
 
@@ -14,12 +14,12 @@ Keywords list controller class.
 ### Properties
 ---
 ### Methods
-* [public duplicate()](../classes/PubdbControllerKeywords.md#method_duplicate)
-* [public getModel()](../classes/PubdbControllerKeywords.md#method_getModel)
-* [public saveOrderAjax()](../classes/PubdbControllerKeywords.md#method_saveOrderAjax)
+* [public duplicate()](../PubdbControllerKeywords.md#method_duplicate)
+* [public getModel()](../PubdbControllerKeywords.md#method_getModel)
+* [public saveOrderAjax()](../PubdbControllerKeywords.md#method_saveOrderAjax)
 ---
 ### Details
-* File: [administrator/controllers/keywords.php](../files/administrator.controllers.keywords.md)
+* File: [administrator/controllers/keywords.php](../files/administrator.controllers.keywords)
 * Package: Com_Pubdb
 * Class Hierarchy: 
   * [\Joomla\CMS\MVC\Controller\AdminController]()
@@ -44,7 +44,7 @@ public duplicate() : void
 Method to clone existing Keywords
 
 **Details:**
-* Inherited From: [\PubdbControllerKeywords](../classes/PubdbControllerKeywords.md)
+* Inherited From: [\PubdbControllerKeywords](../PubdbControllerKeywords)
 ##### Throws:
 | Type | Description |
 | ---- | ----------- |
@@ -65,7 +65,7 @@ public getModel(string  $name = &#039;keyword&#039;, string  $prefix = &#039;Pub
 Proxy for getModel.
 
 **Details:**
-* Inherited From: [\PubdbControllerKeywords](../classes/PubdbControllerKeywords.md)
+* Inherited From: [\PubdbControllerKeywords](../PubdbControllerKeywords)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -92,7 +92,7 @@ public saveOrderAjax() : void
 Method to save the submitted ordering values for records via AJAX.
 
 **Details:**
-* Inherited From: [\PubdbControllerKeywords](../classes/PubdbControllerKeywords.md)
+* Inherited From: [\PubdbControllerKeywords](../PubdbControllerKeywords)
 ##### Throws:
 | Type | Description |
 | ---- | ----------- |

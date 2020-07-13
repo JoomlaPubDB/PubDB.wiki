@@ -1,7 +1,7 @@
 # [PubDB](../home.md)
 
 # Class: \Composer\Autoload\ClassLoader
-### Namespace: [\Composer\Autoload](../namespaces/Composer.Autoload.md)
+### Namespace: [\Composer\Autoload](../namespaces/Composer.Autoload)
 ---
 **Summary:**
 
@@ -34,42 +34,42 @@ This class is loosely based on the Symfony UniversalClassLoader.
 * No constants found
 ---
 ### Properties
-* [private $prefixLengthsPsr4](../classes/Composer.Autoload.ClassLoader.md#property_prefixLengthsPsr4)
-* [private $prefixDirsPsr4](../classes/Composer.Autoload.ClassLoader.md#property_prefixDirsPsr4)
-* [private $fallbackDirsPsr4](../classes/Composer.Autoload.ClassLoader.md#property_fallbackDirsPsr4)
-* [private $prefixesPsr0](../classes/Composer.Autoload.ClassLoader.md#property_prefixesPsr0)
-* [private $fallbackDirsPsr0](../classes/Composer.Autoload.ClassLoader.md#property_fallbackDirsPsr0)
-* [private $useIncludePath](../classes/Composer.Autoload.ClassLoader.md#property_useIncludePath)
-* [private $classMap](../classes/Composer.Autoload.ClassLoader.md#property_classMap)
-* [private $classMapAuthoritative](../classes/Composer.Autoload.ClassLoader.md#property_classMapAuthoritative)
-* [private $missingClasses](../classes/Composer.Autoload.ClassLoader.md#property_missingClasses)
-* [private $apcuPrefix](../classes/Composer.Autoload.ClassLoader.md#property_apcuPrefix)
+* [private $prefixLengthsPsr4](../Composer.Autoload.ClassLoader.md#property_prefixLengthsPsr4)
+* [private $prefixDirsPsr4](../Composer.Autoload.ClassLoader.md#property_prefixDirsPsr4)
+* [private $fallbackDirsPsr4](../Composer.Autoload.ClassLoader.md#property_fallbackDirsPsr4)
+* [private $prefixesPsr0](../Composer.Autoload.ClassLoader.md#property_prefixesPsr0)
+* [private $fallbackDirsPsr0](../Composer.Autoload.ClassLoader.md#property_fallbackDirsPsr0)
+* [private $useIncludePath](../Composer.Autoload.ClassLoader.md#property_useIncludePath)
+* [private $classMap](../Composer.Autoload.ClassLoader.md#property_classMap)
+* [private $classMapAuthoritative](../Composer.Autoload.ClassLoader.md#property_classMapAuthoritative)
+* [private $missingClasses](../Composer.Autoload.ClassLoader.md#property_missingClasses)
+* [private $apcuPrefix](../Composer.Autoload.ClassLoader.md#property_apcuPrefix)
 ---
 ### Methods
-* [public getPrefixes()](../classes/Composer.Autoload.ClassLoader.md#method_getPrefixes)
-* [public getPrefixesPsr4()](../classes/Composer.Autoload.ClassLoader.md#method_getPrefixesPsr4)
-* [public getFallbackDirs()](../classes/Composer.Autoload.ClassLoader.md#method_getFallbackDirs)
-* [public getFallbackDirsPsr4()](../classes/Composer.Autoload.ClassLoader.md#method_getFallbackDirsPsr4)
-* [public getClassMap()](../classes/Composer.Autoload.ClassLoader.md#method_getClassMap)
-* [public addClassMap()](../classes/Composer.Autoload.ClassLoader.md#method_addClassMap)
-* [public add()](../classes/Composer.Autoload.ClassLoader.md#method_add)
-* [public addPsr4()](../classes/Composer.Autoload.ClassLoader.md#method_addPsr4)
-* [public set()](../classes/Composer.Autoload.ClassLoader.md#method_set)
-* [public setPsr4()](../classes/Composer.Autoload.ClassLoader.md#method_setPsr4)
-* [public setUseIncludePath()](../classes/Composer.Autoload.ClassLoader.md#method_setUseIncludePath)
-* [public getUseIncludePath()](../classes/Composer.Autoload.ClassLoader.md#method_getUseIncludePath)
-* [public setClassMapAuthoritative()](../classes/Composer.Autoload.ClassLoader.md#method_setClassMapAuthoritative)
-* [public isClassMapAuthoritative()](../classes/Composer.Autoload.ClassLoader.md#method_isClassMapAuthoritative)
-* [public setApcuPrefix()](../classes/Composer.Autoload.ClassLoader.md#method_setApcuPrefix)
-* [public getApcuPrefix()](../classes/Composer.Autoload.ClassLoader.md#method_getApcuPrefix)
-* [public register()](../classes/Composer.Autoload.ClassLoader.md#method_register)
-* [public unregister()](../classes/Composer.Autoload.ClassLoader.md#method_unregister)
-* [public loadClass()](../classes/Composer.Autoload.ClassLoader.md#method_loadClass)
-* [public findFile()](../classes/Composer.Autoload.ClassLoader.md#method_findFile)
-* [private findFileWithExtension()](../classes/Composer.Autoload.ClassLoader.md#method_findFileWithExtension)
+* [public getPrefixes()](../Composer.Autoload.ClassLoader.md#method_getPrefixes)
+* [public getPrefixesPsr4()](../Composer.Autoload.ClassLoader.md#method_getPrefixesPsr4)
+* [public getFallbackDirs()](../Composer.Autoload.ClassLoader.md#method_getFallbackDirs)
+* [public getFallbackDirsPsr4()](../Composer.Autoload.ClassLoader.md#method_getFallbackDirsPsr4)
+* [public getClassMap()](../Composer.Autoload.ClassLoader.md#method_getClassMap)
+* [public addClassMap()](../Composer.Autoload.ClassLoader.md#method_addClassMap)
+* [public add()](../Composer.Autoload.ClassLoader.md#method_add)
+* [public addPsr4()](../Composer.Autoload.ClassLoader.md#method_addPsr4)
+* [public set()](../Composer.Autoload.ClassLoader.md#method_set)
+* [public setPsr4()](../Composer.Autoload.ClassLoader.md#method_setPsr4)
+* [public setUseIncludePath()](../Composer.Autoload.ClassLoader.md#method_setUseIncludePath)
+* [public getUseIncludePath()](../Composer.Autoload.ClassLoader.md#method_getUseIncludePath)
+* [public setClassMapAuthoritative()](../Composer.Autoload.ClassLoader.md#method_setClassMapAuthoritative)
+* [public isClassMapAuthoritative()](../Composer.Autoload.ClassLoader.md#method_isClassMapAuthoritative)
+* [public setApcuPrefix()](../Composer.Autoload.ClassLoader.md#method_setApcuPrefix)
+* [public getApcuPrefix()](../Composer.Autoload.ClassLoader.md#method_getApcuPrefix)
+* [public register()](../Composer.Autoload.ClassLoader.md#method_register)
+* [public unregister()](../Composer.Autoload.ClassLoader.md#method_unregister)
+* [public loadClass()](../Composer.Autoload.ClassLoader.md#method_loadClass)
+* [public findFile()](../Composer.Autoload.ClassLoader.md#method_findFile)
+* [private findFileWithExtension()](../Composer.Autoload.ClassLoader.md#method_findFileWithExtension)
 ---
 ### Details
-* File: [administrator/helpers/vendor/composer/ClassLoader.php](../files/administrator.helpers.vendor.composer.ClassLoader.md)
+* File: [administrator/helpers/vendor/composer/ClassLoader.php](../files/administrator.helpers.vendor.composer.ClassLoader)
 * Package: Default
 * Class Hierarchy:
   * \Composer\Autoload\ClassLoader
@@ -175,7 +175,7 @@ public getPrefixes()
 ```
 
 **Details:**
-* Inherited From: [\Composer\Autoload\ClassLoader](../classes/Composer.Autoload.ClassLoader.md)
+* Inherited From: [\Composer\Autoload\ClassLoader](../Composer.Autoload.ClassLoader)
 
 
 
@@ -188,7 +188,7 @@ public getPrefixesPsr4()
 ```
 
 **Details:**
-* Inherited From: [\Composer\Autoload\ClassLoader](../classes/Composer.Autoload.ClassLoader.md)
+* Inherited From: [\Composer\Autoload\ClassLoader](../Composer.Autoload.ClassLoader)
 
 
 
@@ -201,7 +201,7 @@ public getFallbackDirs()
 ```
 
 **Details:**
-* Inherited From: [\Composer\Autoload\ClassLoader](../classes/Composer.Autoload.ClassLoader.md)
+* Inherited From: [\Composer\Autoload\ClassLoader](../Composer.Autoload.ClassLoader)
 
 
 
@@ -214,7 +214,7 @@ public getFallbackDirsPsr4()
 ```
 
 **Details:**
-* Inherited From: [\Composer\Autoload\ClassLoader](../classes/Composer.Autoload.ClassLoader.md)
+* Inherited From: [\Composer\Autoload\ClassLoader](../Composer.Autoload.ClassLoader)
 
 
 
@@ -227,7 +227,7 @@ public getClassMap()
 ```
 
 **Details:**
-* Inherited From: [\Composer\Autoload\ClassLoader](../classes/Composer.Autoload.ClassLoader.md)
+* Inherited From: [\Composer\Autoload\ClassLoader](../Composer.Autoload.ClassLoader)
 
 
 
@@ -240,7 +240,7 @@ public addClassMap(array  $classMap)
 ```
 
 **Details:**
-* Inherited From: [\Composer\Autoload\ClassLoader](../classes/Composer.Autoload.ClassLoader.md)
+* Inherited From: [\Composer\Autoload\ClassLoader](../Composer.Autoload.ClassLoader)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -262,7 +262,7 @@ Registers a set of PSR-0 directories for a given prefix, either
 appending or prepending to the ones previously set for this prefix.
 
 **Details:**
-* Inherited From: [\Composer\Autoload\ClassLoader](../classes/Composer.Autoload.ClassLoader.md)
+* Inherited From: [\Composer\Autoload\ClassLoader](../Composer.Autoload.ClassLoader)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -286,7 +286,7 @@ Registers a set of PSR-4 directories for a given namespace, either
 appending or prepending to the ones previously set for this namespace.
 
 **Details:**
-* Inherited From: [\Composer\Autoload\ClassLoader](../classes/Composer.Autoload.ClassLoader.md)
+* Inherited From: [\Composer\Autoload\ClassLoader](../Composer.Autoload.ClassLoader)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -314,7 +314,7 @@ Registers a set of PSR-0 directories for a given prefix,
 replacing any others previously set for this prefix.
 
 **Details:**
-* Inherited From: [\Composer\Autoload\ClassLoader](../classes/Composer.Autoload.ClassLoader.md)
+* Inherited From: [\Composer\Autoload\ClassLoader](../Composer.Autoload.ClassLoader)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -337,7 +337,7 @@ Registers a set of PSR-4 directories for a given namespace,
 replacing any others previously set for this namespace.
 
 **Details:**
-* Inherited From: [\Composer\Autoload\ClassLoader](../classes/Composer.Autoload.ClassLoader.md)
+* Inherited From: [\Composer\Autoload\ClassLoader](../Composer.Autoload.ClassLoader)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -363,7 +363,7 @@ public setUseIncludePath(boolean  $useIncludePath)
 Turns on searching the include path for class files.
 
 **Details:**
-* Inherited From: [\Composer\Autoload\ClassLoader](../classes/Composer.Autoload.ClassLoader.md)
+* Inherited From: [\Composer\Autoload\ClassLoader](../Composer.Autoload.ClassLoader)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -385,7 +385,7 @@ Can be used to check if the autoloader uses the include path to check
 for classes.
 
 **Details:**
-* Inherited From: [\Composer\Autoload\ClassLoader](../classes/Composer.Autoload.ClassLoader.md)
+* Inherited From: [\Composer\Autoload\ClassLoader](../Composer.Autoload.ClassLoader)
 
 **Returns:** boolean
 
@@ -403,7 +403,7 @@ Turns off searching the prefix and fallback directories for classes
 that have not been registered with the class map.
 
 **Details:**
-* Inherited From: [\Composer\Autoload\ClassLoader](../classes/Composer.Autoload.ClassLoader.md)
+* Inherited From: [\Composer\Autoload\ClassLoader](../Composer.Autoload.ClassLoader)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -424,7 +424,7 @@ public isClassMapAuthoritative() : boolean
 Should class lookup fail if not found in the current class map?
 
 **Details:**
-* Inherited From: [\Composer\Autoload\ClassLoader](../classes/Composer.Autoload.ClassLoader.md)
+* Inherited From: [\Composer\Autoload\ClassLoader](../Composer.Autoload.ClassLoader)
 
 **Returns:** boolean
 
@@ -441,7 +441,7 @@ public setApcuPrefix(string&amp;#124;null  $apcuPrefix)
 APCu prefix to use to cache found/not-found classes, if the extension is enabled.
 
 **Details:**
-* Inherited From: [\Composer\Autoload\ClassLoader](../classes/Composer.Autoload.ClassLoader.md)
+* Inherited From: [\Composer\Autoload\ClassLoader](../Composer.Autoload.ClassLoader)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -462,7 +462,7 @@ public getApcuPrefix() : string&amp;#124;null
 The APCu prefix in use, or null if APCu caching is not enabled.
 
 **Details:**
-* Inherited From: [\Composer\Autoload\ClassLoader](../classes/Composer.Autoload.ClassLoader.md)
+* Inherited From: [\Composer\Autoload\ClassLoader](../Composer.Autoload.ClassLoader)
 
 **Returns:** string&#124;null
 
@@ -479,7 +479,7 @@ public register(boolean  $prepend = false)
 Registers this instance as an autoloader.
 
 **Details:**
-* Inherited From: [\Composer\Autoload\ClassLoader](../classes/Composer.Autoload.ClassLoader.md)
+* Inherited From: [\Composer\Autoload\ClassLoader](../Composer.Autoload.ClassLoader)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -500,7 +500,7 @@ public unregister()
 Unregisters this instance as an autoloader.
 
 **Details:**
-* Inherited From: [\Composer\Autoload\ClassLoader](../classes/Composer.Autoload.ClassLoader.md)
+* Inherited From: [\Composer\Autoload\ClassLoader](../Composer.Autoload.ClassLoader)
 
 
 
@@ -517,7 +517,7 @@ public loadClass(string  $class) : boolean&amp;#124;null
 Loads the given class or interface.
 
 **Details:**
-* Inherited From: [\Composer\Autoload\ClassLoader](../classes/Composer.Autoload.ClassLoader.md)
+* Inherited From: [\Composer\Autoload\ClassLoader](../Composer.Autoload.ClassLoader)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -538,7 +538,7 @@ public findFile(string  $class) : string&amp;#124;false
 Finds the path to the file where the class is defined.
 
 **Details:**
-* Inherited From: [\Composer\Autoload\ClassLoader](../classes/Composer.Autoload.ClassLoader.md)
+* Inherited From: [\Composer\Autoload\ClassLoader](../Composer.Autoload.ClassLoader)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -555,7 +555,7 @@ private findFileWithExtension(  $class,   $ext)
 ```
 
 **Details:**
-* Inherited From: [\Composer\Autoload\ClassLoader](../classes/Composer.Autoload.ClassLoader.md)
+* Inherited From: [\Composer\Autoload\ClassLoader](../Composer.Autoload.ClassLoader)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |

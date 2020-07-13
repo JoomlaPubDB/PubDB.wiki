@@ -1,7 +1,7 @@
 # [PubDB](../home.md)
 
 # Class: \PubdbModelPeriodicals
-### Namespace: [\](../namespaces/default.md)
+### Namespace: [\](../namespaces/default)
 ---
 **Summary:**
 
@@ -14,14 +14,14 @@ Methods supporting a list of Pubdb records.
 ### Properties
 ---
 ### Methods
-* [public __construct()](../classes/PubdbModelPeriodicals.md#method___construct)
-* [public getItems()](../classes/PubdbModelPeriodicals.md#method_getItems)
-* [protected populateState()](../classes/PubdbModelPeriodicals.md#method_populateState)
-* [protected getStoreId()](../classes/PubdbModelPeriodicals.md#method_getStoreId)
-* [protected getListQuery()](../classes/PubdbModelPeriodicals.md#method_getListQuery)
+* [public __construct()](../PubdbModelPeriodicals.md#method___construct)
+* [public getItems()](../PubdbModelPeriodicals.md#method_getItems)
+* [protected populateState()](../PubdbModelPeriodicals.md#method_populateState)
+* [protected getStoreId()](../PubdbModelPeriodicals.md#method_getStoreId)
+* [protected getListQuery()](../PubdbModelPeriodicals.md#method_getListQuery)
 ---
 ### Details
-* File: [administrator/models/periodicals.php](../files/administrator.models.periodicals.md)
+* File: [administrator/models/periodicals.php](../files/administrator.models.periodicals)
 * Package: Com_Pubdb
 * Class Hierarchy: 
   * [\Joomla\CMS\MVC\Model\ListModel]()
@@ -46,7 +46,7 @@ public __construct(array  $config = array())
 Constructor.
 
 **Details:**
-* Inherited From: [\PubdbModelPeriodicals](../classes/PubdbModelPeriodicals.md)
+* Inherited From: [\PubdbModelPeriodicals](../PubdbModelPeriodicals)
 * See Also:
  * [\JController]()
 ##### Parameters:
@@ -73,7 +73,7 @@ public getItems() : mixed
 Get an array of data items
 
 **Details:**
-* Inherited From: [\PubdbModelPeriodicals](../classes/PubdbModelPeriodicals.md)
+* Inherited From: [\PubdbModelPeriodicals](../PubdbModelPeriodicals)
 
 **Returns:** mixed - Array of data items on success, false on failure.
 
@@ -94,7 +94,7 @@ Method to auto-populate the model state.
 Note. Calling getState in this method will result in recursion.
 
 **Details:**
-* Inherited From: [\PubdbModelPeriodicals](../classes/PubdbModelPeriodicals.md)
+* Inherited From: [\PubdbModelPeriodicals](../PubdbModelPeriodicals)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -126,7 +126,7 @@ different modules that might need different sets of data or different
 ordering requirements.
 
 **Details:**
-* Inherited From: [\PubdbModelPeriodicals](../classes/PubdbModelPeriodicals.md)
+* Inherited From: [\PubdbModelPeriodicals](../PubdbModelPeriodicals)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -151,7 +151,7 @@ protected getListQuery() : \JDatabaseQuery
 Build an SQL query to load the list data.
 
 **Details:**
-* Inherited From: [\PubdbModelPeriodicals](../classes/PubdbModelPeriodicals.md)
+* Inherited From: [\PubdbModelPeriodicals](../PubdbModelPeriodicals)
 
 **Returns:** \JDatabaseQuery
 

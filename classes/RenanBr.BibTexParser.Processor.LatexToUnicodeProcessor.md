@@ -1,7 +1,7 @@
 # [PubDB](../home.md)
 
 # Class: \RenanBr\BibTexParser\Processor\LatexToUnicodeProcessor
-### Namespace: [\RenanBr\BibTexParser\Processor](../namespaces/RenanBr.BibTexParser.Processor.md)
+### Namespace: [\RenanBr\BibTexParser\Processor](../namespaces/RenanBr.BibTexParser.Processor)
 ---
 **Summary:**
 
@@ -12,23 +12,23 @@ Translates LaTeX texts to unicode.
 * No constants found
 ---
 ### Properties
-* [private $tagCoverageList](../classes/RenanBr.BibTexParser.Processor.TagCoverageTrait.md#property_tagCoverageList)
-* [private $tagCoverageStrategy](../classes/RenanBr.BibTexParser.Processor.TagCoverageTrait.md#property_tagCoverageStrategy)
-* [private $pandoc](../classes/RenanBr.BibTexParser.Processor.LatexToUnicodeProcessor.md#property_pandoc)
+* [private $tagCoverageList](../RenanBr.BibTexParser.Processor.TagCoverageTrait.md#property_tagCoverageList)
+* [private $tagCoverageStrategy](../RenanBr.BibTexParser.Processor.TagCoverageTrait.md#property_tagCoverageStrategy)
+* [private $pandoc](../RenanBr.BibTexParser.Processor.LatexToUnicodeProcessor.md#property_pandoc)
 ---
 ### Methods
-* [public setTagCoverage()](../classes/RenanBr.BibTexParser.Processor.TagCoverageTrait.md#method_setTagCoverage)
-* [public __invoke()](../classes/RenanBr.BibTexParser.Processor.LatexToUnicodeProcessor.md#method___invoke)
-* [protected getCoveredTags()](../classes/RenanBr.BibTexParser.Processor.TagCoverageTrait.md#method_getCoveredTags)
-* [private decode()](../classes/RenanBr.BibTexParser.Processor.LatexToUnicodeProcessor.md#method_decode)
+* [public setTagCoverage()](../RenanBr.BibTexParser.Processor.TagCoverageTrait.md#method_setTagCoverage)
+* [public __invoke()](../RenanBr.BibTexParser.Processor.LatexToUnicodeProcessor.md#method___invoke)
+* [protected getCoveredTags()](../RenanBr.BibTexParser.Processor.TagCoverageTrait.md#method_getCoveredTags)
+* [private decode()](../RenanBr.BibTexParser.Processor.LatexToUnicodeProcessor.md#method_decode)
 ---
 ### Details
-* File: [administrator/helpers/vendor/renanbr/bibtex-parser/src/Processor/LatexToUnicodeProcessor.php](../files/administrator.helpers.vendor.renanbr.bibtex-parser.src.Processor.LatexToUnicodeProcessor.md)
+* File: [administrator/helpers/vendor/renanbr/bibtex-parser/src/Processor/LatexToUnicodeProcessor.php](../files/administrator.helpers.vendor.renanbr.bibtex-parser.src.Processor.LatexToUnicodeProcessor)
 * Package: Default
 * Class Hierarchy:
   * \RenanBr\BibTexParser\Processor\LatexToUnicodeProcessor
 * Uses Traits:
-  * [\RenanBr\BibTexParser\Processor\TagCoverageTrait](../classes/RenanBr.BibTexParser.Processor.TagCoverageTrait.md)
+  * [\RenanBr\BibTexParser\Processor\TagCoverageTrait](../RenanBr.BibTexParser.Processor.TagCoverageTrait)
 ---
 ## Properties
 <a name="property_tagCoverageList"></a>
@@ -37,7 +37,7 @@ Translates LaTeX texts to unicode.
 **Type:** array
 
 **Details:**
-* Inherited From: [\RenanBr\BibTexParser\Processor\TagCoverageTrait](../classes/RenanBr.BibTexParser.Processor.TagCoverageTrait.md)
+* Inherited From: [\RenanBr\BibTexParser\Processor\TagCoverageTrait](../RenanBr.BibTexParser.Processor.TagCoverageTrait)
 
 
 <a name="property_tagCoverageStrategy"></a>
@@ -46,7 +46,7 @@ Translates LaTeX texts to unicode.
 **Type:** string
 
 **Details:**
-* Inherited From: [\RenanBr\BibTexParser\Processor\TagCoverageTrait](../classes/RenanBr.BibTexParser.Processor.TagCoverageTrait.md)
+* Inherited From: [\RenanBr\BibTexParser\Processor\TagCoverageTrait](../RenanBr.BibTexParser.Processor.TagCoverageTrait)
 
 
 <a name="property_pandoc"></a>
@@ -68,7 +68,7 @@ public setTagCoverage(array  $tags, string  $strategy = null)
 ```
 
 **Details:**
-* Inherited From: [\RenanBr\BibTexParser\Processor\TagCoverageTrait](../classes/RenanBr.BibTexParser.Processor.TagCoverageTrait.md)
+* Inherited From: [\RenanBr\BibTexParser\Processor\TagCoverageTrait](../RenanBr.BibTexParser.Processor.TagCoverageTrait)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -86,7 +86,7 @@ public __invoke(array  $entry) : array
 ```
 
 **Details:**
-* Inherited From: [\RenanBr\BibTexParser\Processor\LatexToUnicodeProcessor](../classes/RenanBr.BibTexParser.Processor.LatexToUnicodeProcessor.md)
+* Inherited From: [\RenanBr\BibTexParser\Processor\LatexToUnicodeProcessor](../RenanBr.BibTexParser.Processor.LatexToUnicodeProcessor)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -111,7 +111,7 @@ Calculates which tags are covered.
 The search performed internally is case-insensitive.
 
 **Details:**
-* Inherited From: [\RenanBr\BibTexParser\Processor\TagCoverageTrait](../classes/RenanBr.BibTexParser.Processor.TagCoverageTrait.md)
+* Inherited From: [\RenanBr\BibTexParser\Processor\TagCoverageTrait](../RenanBr.BibTexParser.Processor.TagCoverageTrait)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -128,7 +128,7 @@ private decode(mixed  $text) : string
 ```
 
 **Details:**
-* Inherited From: [\RenanBr\BibTexParser\Processor\LatexToUnicodeProcessor](../classes/RenanBr.BibTexParser.Processor.LatexToUnicodeProcessor.md)
+* Inherited From: [\RenanBr\BibTexParser\Processor\LatexToUnicodeProcessor](../RenanBr.BibTexParser.Processor.LatexToUnicodeProcessor)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |

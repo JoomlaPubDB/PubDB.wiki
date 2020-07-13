@@ -1,7 +1,7 @@
 # [PubDB](../home.md)
 
 # Class: \RenanBr\BibTexParser\Test\Parser\StringParsingTest
-### Namespace: [\RenanBr\BibTexParser\Test\Parser](../namespaces/RenanBr.BibTexParser.Test.Parser.md)
+### Namespace: [\RenanBr\BibTexParser\Test\Parser](../namespaces/RenanBr.BibTexParser.Test.Parser)
 ---
 ---
 ### Constants
@@ -10,11 +10,11 @@
 ### Properties
 ---
 ### Methods
-* [public testStringParserAndFileParserMustWorkIdentically()](../classes/RenanBr.BibTexParser.Test.Parser.StringParsingTest.md#method_testStringParserAndFileParserMustWorkIdentically)
-* [public validFileProvider()](../classes/RenanBr.BibTexParser.Test.Parser.StringParsingTest.md#method_validFileProvider)
+* [public testStringParserAndFileParserMustWorkIdentically()](../RenanBr.BibTexParser.Test.Parser.StringParsingTest.md#method_testStringParserAndFileParserMustWorkIdentically)
+* [public validFileProvider()](../RenanBr.BibTexParser.Test.Parser.StringParsingTest.md#method_validFileProvider)
 ---
 ### Details
-* File: [administrator/helpers/vendor/renanbr/bibtex-parser/tests/Parser/StringParsingTest.php](../files/administrator.helpers.vendor.renanbr.bibtex-parser.tests.Parser.StringParsingTest.md)
+* File: [administrator/helpers/vendor/renanbr/bibtex-parser/tests/Parser/StringParsingTest.php](../files/administrator.helpers.vendor.renanbr.bibtex-parser.tests.Parser.StringParsingTest)
 * Package: Default
 * Class Hierarchy: 
   * [\PHPUnit\Framework\TestCase]()
@@ -35,7 +35,7 @@ public testStringParserAndFileParserMustWorkIdentically(  $file)
 ```
 
 **Details:**
-* Inherited From: [\RenanBr\BibTexParser\Test\Parser\StringParsingTest](../classes/RenanBr.BibTexParser.Test.Parser.StringParsingTest.md)
+* Inherited From: [\RenanBr\BibTexParser\Test\Parser\StringParsingTest](../RenanBr.BibTexParser.Test.Parser.StringParsingTest)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -56,7 +56,7 @@ public validFileProvider()
 ```
 
 **Details:**
-* Inherited From: [\RenanBr\BibTexParser\Test\Parser\StringParsingTest](../classes/RenanBr.BibTexParser.Test.Parser.StringParsingTest.md)
+* Inherited From: [\RenanBr\BibTexParser\Test\Parser\StringParsingTest](../RenanBr.BibTexParser.Test.Parser.StringParsingTest)
 
 
 

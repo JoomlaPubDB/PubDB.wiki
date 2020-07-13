@@ -1,7 +1,7 @@
 # [PubDB](../home.md)
 
 # Class: \RenanBr\BibTexParser\Processor\TagNameCaseProcessor
-### Namespace: [\RenanBr\BibTexParser\Processor](../namespaces/RenanBr.BibTexParser.Processor.md)
+### Namespace: [\RenanBr\BibTexParser\Processor](../namespaces/RenanBr.BibTexParser.Processor)
 ---
 **Summary:**
 
@@ -12,14 +12,14 @@ Change the case of all tag names.
 * No constants found
 ---
 ### Properties
-* [private $case](../classes/RenanBr.BibTexParser.Processor.TagNameCaseProcessor.md#property_case)
+* [private $case](../RenanBr.BibTexParser.Processor.TagNameCaseProcessor.md#property_case)
 ---
 ### Methods
-* [public __construct()](../classes/RenanBr.BibTexParser.Processor.TagNameCaseProcessor.md#method___construct)
-* [public __invoke()](../classes/RenanBr.BibTexParser.Processor.TagNameCaseProcessor.md#method___invoke)
+* [public __construct()](../RenanBr.BibTexParser.Processor.TagNameCaseProcessor.md#method___construct)
+* [public __invoke()](../RenanBr.BibTexParser.Processor.TagNameCaseProcessor.md#method___invoke)
 ---
 ### Details
-* File: [administrator/helpers/vendor/renanbr/bibtex-parser/src/Processor/TagNameCaseProcessor.php](../files/administrator.helpers.vendor.renanbr.bibtex-parser.src.Processor.TagNameCaseProcessor.md)
+* File: [administrator/helpers/vendor/renanbr/bibtex-parser/src/Processor/TagNameCaseProcessor.php](../files/administrator.helpers.vendor.renanbr.bibtex-parser.src.Processor.TagNameCaseProcessor)
 * Package: Default
 * Class Hierarchy:
   * \RenanBr\BibTexParser\Processor\TagNameCaseProcessor
@@ -44,7 +44,7 @@ public __construct(integer  $case)
 ```
 
 **Details:**
-* Inherited From: [\RenanBr\BibTexParser\Processor\TagNameCaseProcessor](../classes/RenanBr.BibTexParser.Processor.TagNameCaseProcessor.md)
+* Inherited From: [\RenanBr\BibTexParser\Processor\TagNameCaseProcessor](../RenanBr.BibTexParser.Processor.TagNameCaseProcessor)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -61,7 +61,7 @@ public __invoke(array  $entry) : array
 ```
 
 **Details:**
-* Inherited From: [\RenanBr\BibTexParser\Processor\TagNameCaseProcessor](../classes/RenanBr.BibTexParser.Processor.TagNameCaseProcessor.md)
+* Inherited From: [\RenanBr\BibTexParser\Processor\TagNameCaseProcessor](../RenanBr.BibTexParser.Processor.TagNameCaseProcessor)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |

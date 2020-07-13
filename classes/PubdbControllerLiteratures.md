@@ -1,7 +1,7 @@
 # [PubDB](../home.md)
 
 # Class: \PubdbControllerLiteratures
-### Namespace: [\](../namespaces/default.md)
+### Namespace: [\](../namespaces/default)
 ---
 **Summary:**
 
@@ -14,12 +14,12 @@ Literatures list controller class.
 ### Properties
 ---
 ### Methods
-* [public duplicate()](../classes/PubdbControllerLiteratures.md#method_duplicate)
-* [public getModel()](../classes/PubdbControllerLiteratures.md#method_getModel)
-* [public saveOrderAjax()](../classes/PubdbControllerLiteratures.md#method_saveOrderAjax)
+* [public duplicate()](../PubdbControllerLiteratures.md#method_duplicate)
+* [public getModel()](../PubdbControllerLiteratures.md#method_getModel)
+* [public saveOrderAjax()](../PubdbControllerLiteratures.md#method_saveOrderAjax)
 ---
 ### Details
-* File: [administrator/controllers/literatures.php](../files/administrator.controllers.literatures.md)
+* File: [administrator/controllers/literatures.php](../files/administrator.controllers.literatures)
 * Package: Com_Pubdb
 * Class Hierarchy: 
   * [\Joomla\CMS\MVC\Controller\AdminController]()
@@ -44,7 +44,7 @@ public duplicate() : void
 Method to clone existing Literatures
 
 **Details:**
-* Inherited From: [\PubdbControllerLiteratures](../classes/PubdbControllerLiteratures.md)
+* Inherited From: [\PubdbControllerLiteratures](../PubdbControllerLiteratures)
 ##### Throws:
 | Type | Description |
 | ---- | ----------- |
@@ -65,7 +65,7 @@ public getModel(string  $name = &#039;literature&#039;, string  $prefix = &#039;
 Proxy for getModel.
 
 **Details:**
-* Inherited From: [\PubdbControllerLiteratures](../classes/PubdbControllerLiteratures.md)
+* Inherited From: [\PubdbControllerLiteratures](../PubdbControllerLiteratures)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -92,7 +92,7 @@ public saveOrderAjax() : void
 Method to save the submitted ordering values for records via AJAX.
 
 **Details:**
-* Inherited From: [\PubdbControllerLiteratures](../classes/PubdbControllerLiteratures.md)
+* Inherited From: [\PubdbControllerLiteratures](../PubdbControllerLiteratures)
 ##### Throws:
 | Type | Description |
 | ---- | ----------- |

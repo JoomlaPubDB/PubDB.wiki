@@ -1,7 +1,7 @@
 # [PubDB](../home.md)
 
 # Class: \PubdbController
-### Namespace: [\](../namespaces/default.md)
+### Namespace: [\](../namespaces/default)
 ---
 ---
 ### Constants
@@ -10,10 +10,10 @@
 ### Properties
 ---
 ### Methods
-* [public display()](../classes/PubdbController.md#method_display)
+* [public display()](../PubdbController.md#method_display)
 ---
 ### Details
-* File: [administrator/controller.php](../files/administrator.controller.md)
+* File: [administrator/controller.php](../files/administrator.controller)
 * Package: Com_Pubdb
 * Class Hierarchy: 
   * [\Joomla\CMS\MVC\Controller\BaseController]()
@@ -33,7 +33,7 @@ public display(boolean  $cachable = false, mixed  $urlparams = false) : \JContro
 Method to display a view.
 
 **Details:**
-* Inherited From: [\PubdbController](../classes/PubdbController.md)
+* Inherited From: [\PubdbController](../PubdbController)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |

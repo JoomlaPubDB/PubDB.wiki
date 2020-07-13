@@ -1,7 +1,7 @@
 # [PubDB](../home.md)
 
 # Class: \com_pubdbInstallerScript
-### Namespace: [\](../namespaces/default.md)
+### Namespace: [\](../namespaces/default)
 ---
 **Summary:**
 
@@ -14,32 +14,32 @@ Updates the database structure of the component
 ### Properties
 ---
 ### Methods
-* [public preflight()](../classes/com_pubdbInstallerScript.md#method_preflight)
-* [public install()](../classes/com_pubdbInstallerScript.md#method_install)
-* [public update()](../classes/com_pubdbInstallerScript.md#method_update)
-* [public uninstall()](../classes/com_pubdbInstallerScript.md#method_uninstall)
-* [private installDb()](../classes/com_pubdbInstallerScript.md#method_installDb)
-* [private processTable()](../classes/com_pubdbInstallerScript.md#method_processTable)
-* [private existsTable()](../classes/com_pubdbInstallerScript.md#method_existsTable)
-* [private generateCreateTableStatement()](../classes/com_pubdbInstallerScript.md#method_generateCreateTableStatement)
-* [private generateColumnDeclaration()](../classes/com_pubdbInstallerScript.md#method_generateColumnDeclaration)
-* [private getFieldType()](../classes/com_pubdbInstallerScript.md#method_getFieldType)
-* [private allowsLengthField()](../classes/com_pubdbInstallerScript.md#method_allowsLengthField)
-* [private executeFieldsUpdating()](../classes/com_pubdbInstallerScript.md#method_executeFieldsUpdating)
-* [private processField()](../classes/com_pubdbInstallerScript.md#method_processField)
-* [private addField()](../classes/com_pubdbInstallerScript.md#method_addField)
-* [private existsField()](../classes/com_pubdbInstallerScript.md#method_existsField)
-* [private needsToUpdate()](../classes/com_pubdbInstallerScript.md#method_needsToUpdate)
-* [private generateChangeFieldStatement()](../classes/com_pubdbInstallerScript.md#method_generateChangeFieldStatement)
-* [private generateAddFieldStatement()](../classes/com_pubdbInstallerScript.md#method_generateAddFieldStatement)
-* [private installPlugins()](../classes/com_pubdbInstallerScript.md#method_installPlugins)
-* [private isAlreadyInstalled()](../classes/com_pubdbInstallerScript.md#method_isAlreadyInstalled)
-* [private installModules()](../classes/com_pubdbInstallerScript.md#method_installModules)
-* [private uninstallPlugins()](../classes/com_pubdbInstallerScript.md#method_uninstallPlugins)
-* [private uninstallModules()](../classes/com_pubdbInstallerScript.md#method_uninstallModules)
+* [public preflight()](../com_pubdbInstallerScript.md#method_preflight)
+* [public install()](../com_pubdbInstallerScript.md#method_install)
+* [public update()](../com_pubdbInstallerScript.md#method_update)
+* [public uninstall()](../com_pubdbInstallerScript.md#method_uninstall)
+* [private installDb()](../com_pubdbInstallerScript.md#method_installDb)
+* [private processTable()](../com_pubdbInstallerScript.md#method_processTable)
+* [private existsTable()](../com_pubdbInstallerScript.md#method_existsTable)
+* [private generateCreateTableStatement()](../com_pubdbInstallerScript.md#method_generateCreateTableStatement)
+* [private generateColumnDeclaration()](../com_pubdbInstallerScript.md#method_generateColumnDeclaration)
+* [private getFieldType()](../com_pubdbInstallerScript.md#method_getFieldType)
+* [private allowsLengthField()](../com_pubdbInstallerScript.md#method_allowsLengthField)
+* [private executeFieldsUpdating()](../com_pubdbInstallerScript.md#method_executeFieldsUpdating)
+* [private processField()](../com_pubdbInstallerScript.md#method_processField)
+* [private addField()](../com_pubdbInstallerScript.md#method_addField)
+* [private existsField()](../com_pubdbInstallerScript.md#method_existsField)
+* [private needsToUpdate()](../com_pubdbInstallerScript.md#method_needsToUpdate)
+* [private generateChangeFieldStatement()](../com_pubdbInstallerScript.md#method_generateChangeFieldStatement)
+* [private generateAddFieldStatement()](../com_pubdbInstallerScript.md#method_generateAddFieldStatement)
+* [private installPlugins()](../com_pubdbInstallerScript.md#method_installPlugins)
+* [private isAlreadyInstalled()](../com_pubdbInstallerScript.md#method_isAlreadyInstalled)
+* [private installModules()](../com_pubdbInstallerScript.md#method_installModules)
+* [private uninstallPlugins()](../com_pubdbInstallerScript.md#method_uninstallPlugins)
+* [private uninstallModules()](../com_pubdbInstallerScript.md#method_uninstallModules)
 ---
 ### Details
-* File: [script.php](../files/script.md)
+* File: [script.php](../files/script)
 * Package: Com_Pubdb
 * Class Hierarchy:
   * \com_pubdbInstallerScript
@@ -65,7 +65,7 @@ public preflight(string  $type, mixed  $parent) : boolean
 Method called before install/update the component. Note: This method won't be called during uninstall process.
 
 **Details:**
-* Inherited From: [\com_pubdbInstallerScript](../classes/com_pubdbInstallerScript.md)
+* Inherited From: [\com_pubdbInstallerScript](../com_pubdbInstallerScript)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -91,7 +91,7 @@ public install(mixed  $parent) : void
 Method to install the component
 
 **Details:**
-* Inherited From: [\com_pubdbInstallerScript](../classes/com_pubdbInstallerScript.md)
+* Inherited From: [\com_pubdbInstallerScript](../com_pubdbInstallerScript)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -116,7 +116,7 @@ public update(mixed  $parent) : void
 Method to update the component
 
 **Details:**
-* Inherited From: [\com_pubdbInstallerScript](../classes/com_pubdbInstallerScript.md)
+* Inherited From: [\com_pubdbInstallerScript](../com_pubdbInstallerScript)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -137,7 +137,7 @@ public uninstall(mixed  $parent) : void
 Method to uninstall the component
 
 **Details:**
-* Inherited From: [\com_pubdbInstallerScript](../classes/com_pubdbInstallerScript.md)
+* Inherited From: [\com_pubdbInstallerScript](../com_pubdbInstallerScript)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -158,7 +158,7 @@ private installDb(mixed  $parent) : void
 Method to update the DB of the component
 
 **Details:**
-* Inherited From: [\com_pubdbInstallerScript](../classes/com_pubdbInstallerScript.md)
+* Inherited From: [\com_pubdbInstallerScript](../com_pubdbInstallerScript)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -187,7 +187,7 @@ private processTable(\JApplicationCms  $app, \SimpleXMLElement  $table) : void
 Process a table
 
 **Details:**
-* Inherited From: [\com_pubdbInstallerScript](../classes/com_pubdbInstallerScript.md)
+* Inherited From: [\com_pubdbInstallerScript](../com_pubdbInstallerScript)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -213,7 +213,7 @@ private existsTable(string  $table_name) : boolean
 Checks if a certain exists on the current database
 
 **Details:**
-* Inherited From: [\com_pubdbInstallerScript](../classes/com_pubdbInstallerScript.md)
+* Inherited From: [\com_pubdbInstallerScript](../com_pubdbInstallerScript)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -234,7 +234,7 @@ private generateCreateTableStatement(\SimpleXMLElement  $table) : string
 Generates a 'CREATE TABLE' statement for the tables passed by argument.
 
 **Details:**
-* Inherited From: [\com_pubdbInstallerScript](../classes/com_pubdbInstallerScript.md)
+* Inherited From: [\com_pubdbInstallerScript](../com_pubdbInstallerScript)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -255,7 +255,7 @@ private generateColumnDeclaration(\SimpleXMLElement  $field) : string
 Generate a column declaration
 
 **Details:**
-* Inherited From: [\com_pubdbInstallerScript](../classes/com_pubdbInstallerScript.md)
+* Inherited From: [\com_pubdbInstallerScript](../com_pubdbInstallerScript)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -276,7 +276,7 @@ private getFieldType(\SimpleXMLElement  $field) : mixed
 Generates SQL field type of a field.
 
 **Details:**
-* Inherited From: [\com_pubdbInstallerScript](../classes/com_pubdbInstallerScript.md)
+* Inherited From: [\com_pubdbInstallerScript](../com_pubdbInstallerScript)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -297,7 +297,7 @@ private allowsLengthField(string  $field_type) : boolean
 Check if a SQL type allows length values.
 
 **Details:**
-* Inherited From: [\com_pubdbInstallerScript](../classes/com_pubdbInstallerScript.md)
+* Inherited From: [\com_pubdbInstallerScript](../com_pubdbInstallerScript)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -318,7 +318,7 @@ private executeFieldsUpdating(\JApplicationCms  $app, \SimpleXMLElement  $table)
 Updates all the fields related to a table.
 
 **Details:**
-* Inherited From: [\com_pubdbInstallerScript](../classes/com_pubdbInstallerScript.md)
+* Inherited From: [\com_pubdbInstallerScript](../com_pubdbInstallerScript)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -340,7 +340,7 @@ private processField(\JApplicationCms  $app, string  $table_name, \SimpleXMLElem
 Process a certain field.
 
 **Details:**
-* Inherited From: [\com_pubdbInstallerScript](../classes/com_pubdbInstallerScript.md)
+* Inherited From: [\com_pubdbInstallerScript](../com_pubdbInstallerScript)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -363,7 +363,7 @@ private addField(string  $table_name, \SimpleXMLElement  $field) : mixed
 Add a field if it does not exists or modify it if it does.
 
 **Details:**
-* Inherited From: [\com_pubdbInstallerScript](../classes/com_pubdbInstallerScript.md)
+* Inherited From: [\com_pubdbInstallerScript](../com_pubdbInstallerScript)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -385,7 +385,7 @@ private existsField(string  $table_name, string  $field_name) : boolean
 Checks if a field exists on a table
 
 **Details:**
-* Inherited From: [\com_pubdbInstallerScript](../classes/com_pubdbInstallerScript.md)
+* Inherited From: [\com_pubdbInstallerScript](../com_pubdbInstallerScript)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -407,7 +407,7 @@ private needsToUpdate(string  $table_name, \SimpleXMLElement  $field) : boolean
 Check if a field needs to be updated.
 
 **Details:**
-* Inherited From: [\com_pubdbInstallerScript](../classes/com_pubdbInstallerScript.md)
+* Inherited From: [\com_pubdbInstallerScript](../com_pubdbInstallerScript)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -429,7 +429,7 @@ private generateChangeFieldStatement(string  $table_name, \SimpleXMLElement  $fi
 Generates an change column statement
 
 **Details:**
-* Inherited From: [\com_pubdbInstallerScript](../classes/com_pubdbInstallerScript.md)
+* Inherited From: [\com_pubdbInstallerScript](../com_pubdbInstallerScript)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -451,7 +451,7 @@ private generateAddFieldStatement(string  $table_name, \SimpleXMLElement  $field
 Generates an add column statement
 
 **Details:**
-* Inherited From: [\com_pubdbInstallerScript](../classes/com_pubdbInstallerScript.md)
+* Inherited From: [\com_pubdbInstallerScript](../com_pubdbInstallerScript)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -473,7 +473,7 @@ private installPlugins(mixed  $parent) : void
 Installs plugins for this component
 
 **Details:**
-* Inherited From: [\com_pubdbInstallerScript](../classes/com_pubdbInstallerScript.md)
+* Inherited From: [\com_pubdbInstallerScript](../com_pubdbInstallerScript)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -494,7 +494,7 @@ private isAlreadyInstalled(string  $type, string  $name, mixed  $folder = null) 
 Check if an extension is already installed in the system
 
 **Details:**
-* Inherited From: [\com_pubdbInstallerScript](../classes/com_pubdbInstallerScript.md)
+* Inherited From: [\com_pubdbInstallerScript](../com_pubdbInstallerScript)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -517,7 +517,7 @@ private installModules(mixed  $parent) : void
 Installs plugins for this component
 
 **Details:**
-* Inherited From: [\com_pubdbInstallerScript](../classes/com_pubdbInstallerScript.md)
+* Inherited From: [\com_pubdbInstallerScript](../com_pubdbInstallerScript)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -538,7 +538,7 @@ private uninstallPlugins(mixed  $parent) : void
 Uninstalls plugins
 
 **Details:**
-* Inherited From: [\com_pubdbInstallerScript](../classes/com_pubdbInstallerScript.md)
+* Inherited From: [\com_pubdbInstallerScript](../com_pubdbInstallerScript)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -559,7 +559,7 @@ private uninstallModules(mixed  $parent) : void
 Uninstalls plugins
 
 **Details:**
-* Inherited From: [\com_pubdbInstallerScript](../classes/com_pubdbInstallerScript.md)
+* Inherited From: [\com_pubdbInstallerScript](../com_pubdbInstallerScript)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |

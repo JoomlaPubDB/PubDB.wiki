@@ -1,7 +1,7 @@
 # [PubDB](../home.md)
 
 # Class: \PubdbTableperiodical
-### Namespace: [\](../namespaces/default.md)
+### Namespace: [\](../namespaces/default)
 ---
 **Summary:**
 
@@ -14,18 +14,18 @@ periodical Table class
 ### Properties
 ---
 ### Methods
-* [public __construct()](../classes/PubdbTableperiodical.md#method___construct)
-* [public bind()](../classes/PubdbTableperiodical.md#method_bind)
-* [public check()](../classes/PubdbTableperiodical.md#method_check)
-* [public publish()](../classes/PubdbTableperiodical.md#method_publish)
-* [public delete()](../classes/PubdbTableperiodical.md#method_delete)
-* [protected _getAssetName()](../classes/PubdbTableperiodical.md#method__getAssetName)
-* [protected _getAssetParentId()](../classes/PubdbTableperiodical.md#method__getAssetParentId)
-* [private isUnique()](../classes/PubdbTableperiodical.md#method_isUnique)
-* [private JAccessRulestoArray()](../classes/PubdbTableperiodical.md#method_JAccessRulestoArray)
+* [public __construct()](../PubdbTableperiodical.md#method___construct)
+* [public bind()](../PubdbTableperiodical.md#method_bind)
+* [public check()](../PubdbTableperiodical.md#method_check)
+* [public publish()](../PubdbTableperiodical.md#method_publish)
+* [public delete()](../PubdbTableperiodical.md#method_delete)
+* [protected _getAssetName()](../PubdbTableperiodical.md#method__getAssetName)
+* [protected _getAssetParentId()](../PubdbTableperiodical.md#method__getAssetParentId)
+* [private isUnique()](../PubdbTableperiodical.md#method_isUnique)
+* [private JAccessRulestoArray()](../PubdbTableperiodical.md#method_JAccessRulestoArray)
 ---
 ### Details
-* File: [administrator/tables/periodical.php](../files/administrator.tables.periodical.md)
+* File: [administrator/tables/periodical.php](../files/administrator.tables.periodical)
 * Package: Com_Pubdb
 * Class Hierarchy: 
   * [\Joomla\CMS\Table\Table]()
@@ -50,7 +50,7 @@ public __construct(  $db)
 Constructor
 
 **Details:**
-* Inherited From: [\PubdbTableperiodical](../classes/PubdbTableperiodical.md)
+* Inherited From: [\PubdbTableperiodical](../PubdbTableperiodical)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -71,7 +71,7 @@ public bind(array  $array, mixed  $ignore = &#039;&#039;) : null&amp;#124;string
 Overloaded bind function to pre-process the params.
 
 **Details:**
-* Inherited From: [\PubdbTableperiodical](../classes/PubdbTableperiodical.md)
+* Inherited From: [\PubdbTableperiodical](../PubdbTableperiodical)
 * See Also:
  * [\JTable:bind]()
 ##### Parameters:
@@ -103,7 +103,7 @@ public check() : boolean
 Overloaded check function
 
 **Details:**
-* Inherited From: [\PubdbTableperiodical](../classes/PubdbTableperiodical.md)
+* Inherited From: [\PubdbTableperiodical](../PubdbTableperiodical)
 
 **Returns:** boolean
 
@@ -122,7 +122,7 @@ table.  The method respects checked out rows by other users and will attempt
 to checkin rows that it can after adjustments are made.
 
 **Details:**
-* Inherited From: [\PubdbTableperiodical](../classes/PubdbTableperiodical.md)
+* Inherited From: [\PubdbTableperiodical](../PubdbTableperiodical)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -154,7 +154,7 @@ public delete(mixed  $pk = null) : boolean
 Delete a record by id
 
 **Details:**
-* Inherited From: [\PubdbTableperiodical](../classes/PubdbTableperiodical.md)
+* Inherited From: [\PubdbTableperiodical](../PubdbTableperiodical)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -175,7 +175,7 @@ protected _getAssetName() : string
 Define a namespaced asset name for inclusion in the #__assets table
 
 **Details:**
-* Inherited From: [\PubdbTableperiodical](../classes/PubdbTableperiodical.md)
+* Inherited From: [\PubdbTableperiodical](../PubdbTableperiodical)
 * See Also:
  * [\Joomla\CMS\Table\Table::_getAssetName]()
 
@@ -194,7 +194,7 @@ protected _getAssetParentId(\JTable  $table = null, integer  $id = null) : mixed
 Returns the parent asset's id. If you have a tree structure, retrieve the parent's id using the external key field
 
 **Details:**
-* Inherited From: [\PubdbTableperiodical](../classes/PubdbTableperiodical.md)
+* Inherited From: [\PubdbTableperiodical](../PubdbTableperiodical)
 * See Also:
  * [\Joomla\CMS\Table\Table::_getAssetParentId]()
 ##### Parameters:
@@ -218,7 +218,7 @@ private isUnique(string  $field) : boolean
 Check if a field is unique
 
 **Details:**
-* Inherited From: [\PubdbTableperiodical](../classes/PubdbTableperiodical.md)
+* Inherited From: [\PubdbTableperiodical](../PubdbTableperiodical)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -239,7 +239,7 @@ private JAccessRulestoArray(array  $jaccessrules) : array
 This function convert an array of JAccessRule objects into an rules array.
 
 **Details:**
-* Inherited From: [\PubdbTableperiodical](../classes/PubdbTableperiodical.md)
+* Inherited From: [\PubdbTableperiodical](../PubdbTableperiodical)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |

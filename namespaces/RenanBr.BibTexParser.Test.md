@@ -1,15 +1,15 @@
 # [PubDB](../home.md)
 
 # Namespace: \RenanBr\BibTexParser\Test
-## Parent: [\RenanBr\BibTexParser](../namespaces/RenanBr.BibTexParser.md)
+## Parent: [\RenanBr\BibTexParser](../namespaces/RenanBr.BibTexParser)
 ### Namespaces
-* [\RenanBr\BibTexParser\Test\Listener](../namespaces/RenanBr.BibTexParser.Test.Listener.md)
-* [\RenanBr\BibTexParser\Test\Parser](../namespaces/RenanBr.BibTexParser.Test.Parser.md)
-* [\RenanBr\BibTexParser\Test\Processor](../namespaces/RenanBr.BibTexParser.Test.Processor.md)
+* [\RenanBr\BibTexParser\Test\Listener](../namespaces/RenanBr.BibTexParser.Test.Listener)
+* [\RenanBr\BibTexParser\Test\Parser](../namespaces/RenanBr.BibTexParser.Test.Parser)
+* [\RenanBr\BibTexParser\Test\Processor](../namespaces/RenanBr.BibTexParser.Test.Processor)
 ### Classes
 | Name | Summary |
 | ---- | ------- |
-| [\RenanBr\BibTexParser\Test\DummyListener](../classes/RenanBr.BibTexParser.Test.DummyListener.md) |  |
+| [\RenanBr\BibTexParser\Test\DummyListener](../RenanBr.BibTexParser.Test.DummyListener) |  |
 
 ---
 

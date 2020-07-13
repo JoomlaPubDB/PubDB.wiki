@@ -1,7 +1,7 @@
 # [PubDB](../home.md)
 
 # Class: \PubdbModelPeriodical
-### Namespace: [\](../namespaces/default.md)
+### Namespace: [\](../namespaces/default)
 ---
 **Summary:**
 
@@ -12,20 +12,20 @@ Pubdb model.
 * No constants found
 ---
 ### Properties
-* [public $typeAlias](../classes/PubdbModelPeriodical.md#property_typeAlias)
-* [protected $text_prefix](../classes/PubdbModelPeriodical.md#property_text_prefix)
-* [protected $item](../classes/PubdbModelPeriodical.md#property_item)
+* [public $typeAlias](../PubdbModelPeriodical.md#property_typeAlias)
+* [protected $text_prefix](../PubdbModelPeriodical.md#property_text_prefix)
+* [protected $item](../PubdbModelPeriodical.md#property_item)
 ---
 ### Methods
-* [public getTable()](../classes/PubdbModelPeriodical.md#method_getTable)
-* [public getForm()](../classes/PubdbModelPeriodical.md#method_getForm)
-* [public getItem()](../classes/PubdbModelPeriodical.md#method_getItem)
-* [public duplicate()](../classes/PubdbModelPeriodical.md#method_duplicate)
-* [protected loadFormData()](../classes/PubdbModelPeriodical.md#method_loadFormData)
-* [protected prepareTable()](../classes/PubdbModelPeriodical.md#method_prepareTable)
+* [public getTable()](../PubdbModelPeriodical.md#method_getTable)
+* [public getForm()](../PubdbModelPeriodical.md#method_getForm)
+* [public getItem()](../PubdbModelPeriodical.md#method_getItem)
+* [public duplicate()](../PubdbModelPeriodical.md#method_duplicate)
+* [protected loadFormData()](../PubdbModelPeriodical.md#method_loadFormData)
+* [protected prepareTable()](../PubdbModelPeriodical.md#method_prepareTable)
 ---
 ### Details
-* File: [administrator/models/periodical.php](../files/administrator.models.periodical.md)
+* File: [administrator/models/periodical.php](../files/administrator.models.periodical)
 * Package: Com_Pubdb
 * Class Hierarchy: 
   * [\Joomla\CMS\MVC\Model\AdminModel]()
@@ -88,7 +88,7 @@ public getTable(string  $type = &#039;Periodical&#039;, string  $prefix = &#039;
 Returns a reference to the a Table object, always creating it.
 
 **Details:**
-* Inherited From: [\PubdbModelPeriodical](../classes/PubdbModelPeriodical.md)
+* Inherited From: [\PubdbModelPeriodical](../PubdbModelPeriodical)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -115,7 +115,7 @@ public getForm(array  $data = array(), boolean  $loadData = true) : \JForm
 Method to get the record form.
 
 **Details:**
-* Inherited From: [\PubdbModelPeriodical](../classes/PubdbModelPeriodical.md)
+* Inherited From: [\PubdbModelPeriodical](../PubdbModelPeriodical)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -145,7 +145,7 @@ public getItem(integer  $pk = null) : mixed
 Method to get a single record.
 
 **Details:**
-* Inherited From: [\PubdbModelPeriodical](../classes/PubdbModelPeriodical.md)
+* Inherited From: [\PubdbModelPeriodical](../PubdbModelPeriodical)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -170,7 +170,7 @@ public duplicate(  $pks) : boolean
 Method to duplicate an Periodical
 
 **Details:**
-* Inherited From: [\PubdbModelPeriodical](../classes/PubdbModelPeriodical.md)
+* Inherited From: [\PubdbModelPeriodical](../PubdbModelPeriodical)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -195,7 +195,7 @@ protected loadFormData() : mixed
 Method to get the data that should be injected in the form.
 
 **Details:**
-* Inherited From: [\PubdbModelPeriodical](../classes/PubdbModelPeriodical.md)
+* Inherited From: [\PubdbModelPeriodical](../PubdbModelPeriodical)
 ##### Throws:
 | Type | Description |
 | ---- | ----------- |
@@ -220,7 +220,7 @@ protected prepareTable(\JTable  $table) : void
 Prepare and sanitise the table prior to saving.
 
 **Details:**
-* Inherited From: [\PubdbModelPeriodical](../classes/PubdbModelPeriodical.md)
+* Inherited From: [\PubdbModelPeriodical](../PubdbModelPeriodical)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |

@@ -1,7 +1,7 @@
 # [PubDB](../home.md)
 
 # Interface: ExceptionInterface
-### Namespace: [\RenanBr\BibTexParser\Exception](../namespaces/RenanBr.BibTexParser.Exception.md)
+### Namespace: [\RenanBr\BibTexParser\Exception](../namespaces/RenanBr.BibTexParser.Exception)
 ---
 **Summary:**
 
@@ -15,7 +15,7 @@ Interface for package exceptions.
 
 ---
 ### Details
-* File: [administrator/helpers/vendor/renanbr/bibtex-parser/src/Exception/ExceptionInterface.php](../files/administrator.helpers.vendor.renanbr.bibtex-parser.src.Exception.ExceptionInterface.md)
+* File: [administrator/helpers/vendor/renanbr/bibtex-parser/src/Exception/ExceptionInterface.php](../files/administrator.helpers.vendor.renanbr.bibtex-parser.src.Exception.ExceptionInterface)
 * Package: \Default
 
 

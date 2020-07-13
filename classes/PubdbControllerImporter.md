@@ -1,7 +1,7 @@
 # [PubDB](../home.md)
 
 # Class: \PubdbControllerImporter
-### Namespace: [\](../namespaces/default.md)
+### Namespace: [\](../namespaces/default)
 ---
 **Summary:**
 
@@ -14,11 +14,11 @@ Importer controller class.
 ### Properties
 ---
 ### Methods
-* [public import()](../classes/PubdbControllerImporter.md#method_import)
-* [public export()](../classes/PubdbControllerImporter.md#method_export)
+* [public import()](../PubdbControllerImporter.md#method_import)
+* [public export()](../PubdbControllerImporter.md#method_export)
 ---
 ### Details
-* File: [administrator/controllers/importer.php](../files/administrator.controllers.importer.md)
+* File: [administrator/controllers/importer.php](../files/administrator.controllers.importer)
 * Package: Com_Pubdb
 * Class Hierarchy: 
   * [\JControllerAdmin]()
@@ -43,7 +43,7 @@ public import()
 Importer Task to import files to literature
 
 **Details:**
-* Inherited From: [\PubdbControllerImporter](../classes/PubdbControllerImporter.md)
+* Inherited From: [\PubdbControllerImporter](../PubdbControllerImporter)
 ##### Throws:
 | Type | Description |
 | ---- | ----------- |
@@ -68,7 +68,7 @@ public export()
 Export Task to export literatures to file download
 
 **Details:**
-* Inherited From: [\PubdbControllerImporter](../classes/PubdbControllerImporter.md)
+* Inherited From: [\PubdbControllerImporter](../PubdbControllerImporter)
 ##### Throws:
 | Type | Description |
 | ---- | ----------- |

@@ -1,7 +1,7 @@
 # [PubDB](../home.md)
 
 # Class: \PubdbViewKeyword
-### Namespace: [\](../namespaces/default.md)
+### Namespace: [\](../namespaces/default)
 ---
 **Summary:**
 
@@ -12,16 +12,16 @@ View to edit
 * No constants found
 ---
 ### Properties
-* [protected $state](../classes/PubdbViewKeyword.md#property_state)
-* [protected $item](../classes/PubdbViewKeyword.md#property_item)
-* [protected $form](../classes/PubdbViewKeyword.md#property_form)
+* [protected $state](../PubdbViewKeyword.md#property_state)
+* [protected $item](../PubdbViewKeyword.md#property_item)
+* [protected $form](../PubdbViewKeyword.md#property_form)
 ---
 ### Methods
-* [public display()](../classes/PubdbViewKeyword.md#method_display)
-* [protected addToolbar()](../classes/PubdbViewKeyword.md#method_addToolbar)
+* [public display()](../PubdbViewKeyword.md#method_display)
+* [protected addToolbar()](../PubdbViewKeyword.md#method_addToolbar)
 ---
 ### Details
-* File: [administrator/views/keyword/view.html.php](../files/administrator.views.keyword.view.html.md)
+* File: [administrator/views/keyword/view.html.php](../files/administrator.views.keyword.view.html)
 * Package: Com_Pubdb
 * Class Hierarchy: 
   * [\Joomla\CMS\MVC\View\HtmlView]()
@@ -72,7 +72,7 @@ public display(string  $tpl = null) : void
 Display the view
 
 **Details:**
-* Inherited From: [\PubdbViewKeyword](../classes/PubdbViewKeyword.md)
+* Inherited From: [\PubdbViewKeyword](../PubdbViewKeyword)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -97,7 +97,7 @@ protected addToolbar() : void
 Add the page title and toolbar.
 
 **Details:**
-* Inherited From: [\PubdbViewKeyword](../classes/PubdbViewKeyword.md)
+* Inherited From: [\PubdbViewKeyword](../PubdbViewKeyword)
 ##### Throws:
 | Type | Description |
 | ---- | ----------- |

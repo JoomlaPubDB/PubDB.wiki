@@ -1,7 +1,7 @@
 # [PubDB](../home.md)
 
 # Class: \PubdbControllerReferencetype
-### Namespace: [\](../namespaces/default.md)
+### Namespace: [\](../namespaces/default)
 ---
 **Summary:**
 
@@ -14,10 +14,10 @@ Referencetype controller class.
 ### Properties
 ---
 ### Methods
-* [public __construct()](../classes/PubdbControllerReferencetype.md#method___construct)
+* [public __construct()](../PubdbControllerReferencetype.md#method___construct)
 ---
 ### Details
-* File: [administrator/controllers/referencetype.php](../files/administrator.controllers.referencetype.md)
+* File: [administrator/controllers/referencetype.php](../files/administrator.controllers.referencetype)
 * Package: Com_Pubdb
 * Class Hierarchy: 
   * [\Joomla\CMS\MVC\Controller\FormController]()
@@ -42,7 +42,7 @@ public __construct()
 Constructor
 
 **Details:**
-* Inherited From: [\PubdbControllerReferencetype](../classes/PubdbControllerReferencetype.md)
+* Inherited From: [\PubdbControllerReferencetype](../PubdbControllerReferencetype)
 ##### Throws:
 | Type | Description |
 | ---- | ----------- |

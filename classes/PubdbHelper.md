@@ -1,7 +1,7 @@
 # [PubDB](../home.md)
 
 # Class: \PubdbHelper
-### Namespace: [\](../namespaces/default.md)
+### Namespace: [\](../namespaces/default)
 ---
 **Summary:**
 
@@ -14,12 +14,12 @@ Pubdb helper.
 ### Properties
 ---
 ### Methods
-* [public addSubmenu()](../classes/PubdbHelper.md#method_addSubmenu)
-* [public getFiles()](../classes/PubdbHelper.md#method_getFiles)
-* [public getActions()](../classes/PubdbHelper.md#method_getActions)
+* [public addSubmenu()](../PubdbHelper.md#method_addSubmenu)
+* [public getFiles()](../PubdbHelper.md#method_getFiles)
+* [public getActions()](../PubdbHelper.md#method_getActions)
 ---
 ### Details
-* File: [administrator/helpers/PubdbHelper.php](../files/administrator.helpers.PubdbHelper.md)
+* File: [administrator/helpers/PubdbHelper.php](../files/administrator.helpers.PubdbHelper)
 * Package: Com_Pubdb
 * Class Hierarchy:
   * \PubdbHelper
@@ -43,7 +43,7 @@ Static public addSubmenu(string  $vName = &#039;&#039;) : void
 Configure the Linkbar in the adminstration Back End
 
 **Details:**
-* Inherited From: [\PubdbHelper](../classes/PubdbHelper.md)
+* Inherited From: [\PubdbHelper](../PubdbHelper)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -68,7 +68,7 @@ Static public getFiles(integer  $pk, string  $table, string  $field) : array
 Gets the files attached to an item
 
 **Details:**
-* Inherited From: [\PubdbHelper](../classes/PubdbHelper.md)
+* Inherited From: [\PubdbHelper](../PubdbHelper)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -95,7 +95,7 @@ Static public getActions() : \JObject
 Gets a list of the actions that can be performed.
 
 **Details:**
-* Inherited From: [\PubdbHelper](../classes/PubdbHelper.md)
+* Inherited From: [\PubdbHelper](../PubdbHelper)
 
 **Returns:** \JObject
 

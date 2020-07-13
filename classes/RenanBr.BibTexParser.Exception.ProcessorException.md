@@ -1,7 +1,7 @@
 # [PubDB](../home.md)
 
 # Class: \RenanBr\BibTexParser\Exception\ProcessorException
-### Namespace: [\RenanBr\BibTexParser\Exception](../namespaces/RenanBr.BibTexParser.Exception.md)
+### Namespace: [\RenanBr\BibTexParser\Exception](../namespaces/RenanBr.BibTexParser.Exception)
 ---
 ---
 ### Constants
@@ -12,13 +12,13 @@
 ### Methods
 ---
 ### Details
-* File: [administrator/helpers/vendor/renanbr/bibtex-parser/src/Exception/ProcessorException.php](../files/administrator.helpers.vendor.renanbr.bibtex-parser.src.Exception.ProcessorException.md)
+* File: [administrator/helpers/vendor/renanbr/bibtex-parser/src/Exception/ProcessorException.php](../files/administrator.helpers.vendor.renanbr.bibtex-parser.src.Exception.ProcessorException)
 * Package: Default
 * Class Hierarchy: 
   * [\Exception]()
   * \RenanBr\BibTexParser\Exception\ProcessorException
 * Implements:
-  * [\RenanBr\BibTexParser\Exception\ExceptionInterface](../classes/RenanBr.BibTexParser.Exception.ExceptionInterface.md)
+  * [\RenanBr\BibTexParser\Exception\ExceptionInterface](../RenanBr.BibTexParser.Exception.ExceptionInterface)
 
 
 ---

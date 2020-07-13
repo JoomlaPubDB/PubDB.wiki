@@ -1,7 +1,7 @@
 # [PubDB](../home.md)
 
 # Class: \PubdbControllerBlocks
-### Namespace: [\](../namespaces/default.md)
+### Namespace: [\](../namespaces/default)
 ---
 **Summary:**
 
@@ -14,12 +14,12 @@ Blocks list controller class.
 ### Properties
 ---
 ### Methods
-* [public duplicate()](../classes/PubdbControllerBlocks.md#method_duplicate)
-* [public getModel()](../classes/PubdbControllerBlocks.md#method_getModel)
-* [public saveOrderAjax()](../classes/PubdbControllerBlocks.md#method_saveOrderAjax)
+* [public duplicate()](../PubdbControllerBlocks.md#method_duplicate)
+* [public getModel()](../PubdbControllerBlocks.md#method_getModel)
+* [public saveOrderAjax()](../PubdbControllerBlocks.md#method_saveOrderAjax)
 ---
 ### Details
-* File: [administrator/controllers/blocks.php](../files/administrator.controllers.blocks.md)
+* File: [administrator/controllers/blocks.php](../files/administrator.controllers.blocks)
 * Package: Com_Pubdb
 * Class Hierarchy: 
   * [\Joomla\CMS\MVC\Controller\AdminController]()
@@ -44,7 +44,7 @@ public duplicate() : void
 Method to clone existing Blocks
 
 **Details:**
-* Inherited From: [\PubdbControllerBlocks](../classes/PubdbControllerBlocks.md)
+* Inherited From: [\PubdbControllerBlocks](../PubdbControllerBlocks)
 ##### Throws:
 | Type | Description |
 | ---- | ----------- |
@@ -65,7 +65,7 @@ public getModel(string  $name = &#039;block&#039;, string  $prefix = &#039;Pubdb
 Proxy for getModel.
 
 **Details:**
-* Inherited From: [\PubdbControllerBlocks](../classes/PubdbControllerBlocks.md)
+* Inherited From: [\PubdbControllerBlocks](../PubdbControllerBlocks)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -92,7 +92,7 @@ public saveOrderAjax() : void
 Method to save the submitted ordering values for records via AJAX.
 
 **Details:**
-* Inherited From: [\PubdbControllerBlocks](../classes/PubdbControllerBlocks.md)
+* Inherited From: [\PubdbControllerBlocks](../PubdbControllerBlocks)
 ##### Throws:
 | Type | Description |
 | ---- | ----------- |

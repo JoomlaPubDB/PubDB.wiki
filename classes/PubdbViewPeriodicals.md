@@ -1,7 +1,7 @@
 # [PubDB](../home.md)
 
 # Class: \PubdbViewPeriodicals
-### Namespace: [\](../namespaces/default.md)
+### Namespace: [\](../namespaces/default)
 ---
 **Summary:**
 
@@ -12,18 +12,18 @@ View class for a list of Pubdb.
 * No constants found
 ---
 ### Properties
-* [protected $items](../classes/PubdbViewPeriodicals.md#property_items)
-* [protected $pagination](../classes/PubdbViewPeriodicals.md#property_pagination)
-* [protected $state](../classes/PubdbViewPeriodicals.md#property_state)
+* [protected $items](../PubdbViewPeriodicals.md#property_items)
+* [protected $pagination](../PubdbViewPeriodicals.md#property_pagination)
+* [protected $state](../PubdbViewPeriodicals.md#property_state)
 ---
 ### Methods
-* [public display()](../classes/PubdbViewPeriodicals.md#method_display)
-* [public getState()](../classes/PubdbViewPeriodicals.md#method_getState)
-* [protected addToolbar()](../classes/PubdbViewPeriodicals.md#method_addToolbar)
-* [protected getSortFields()](../classes/PubdbViewPeriodicals.md#method_getSortFields)
+* [public display()](../PubdbViewPeriodicals.md#method_display)
+* [public getState()](../PubdbViewPeriodicals.md#method_getState)
+* [protected addToolbar()](../PubdbViewPeriodicals.md#method_addToolbar)
+* [protected getSortFields()](../PubdbViewPeriodicals.md#method_getSortFields)
 ---
 ### Details
-* File: [administrator/views/periodicals/view.html.php](../files/administrator.views.periodicals.view.html.md)
+* File: [administrator/views/periodicals/view.html.php](../files/administrator.views.periodicals.view.html)
 * Package: Com_Pubdb
 * Class Hierarchy: 
   * [\Joomla\CMS\MVC\View\HtmlView]()
@@ -74,7 +74,7 @@ public display(string  $tpl = null) : void
 Display the view
 
 **Details:**
-* Inherited From: [\PubdbViewPeriodicals](../classes/PubdbViewPeriodicals.md)
+* Inherited From: [\PubdbViewPeriodicals](../PubdbViewPeriodicals)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -99,7 +99,7 @@ public getState(mixed  $state) : boolean
 Check if state is set
 
 **Details:**
-* Inherited From: [\PubdbViewPeriodicals](../classes/PubdbViewPeriodicals.md)
+* Inherited From: [\PubdbViewPeriodicals](../PubdbViewPeriodicals)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -120,7 +120,7 @@ protected addToolbar() : void
 Add the page title and toolbar.
 
 **Details:**
-* Inherited From: [\PubdbViewPeriodicals](../classes/PubdbViewPeriodicals.md)
+* Inherited From: [\PubdbViewPeriodicals](../PubdbViewPeriodicals)
 
 **Returns:** void
 
@@ -141,7 +141,7 @@ protected getSortFields() : void
 Method to order fields
 
 **Details:**
-* Inherited From: [\PubdbViewPeriodicals](../classes/PubdbViewPeriodicals.md)
+* Inherited From: [\PubdbViewPeriodicals](../PubdbViewPeriodicals)
 
 **Returns:** void
 

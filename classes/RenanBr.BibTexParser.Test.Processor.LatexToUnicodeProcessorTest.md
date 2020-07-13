@@ -1,7 +1,7 @@
 # [PubDB](../home.md)
 
 # Class: \RenanBr\BibTexParser\Test\Processor\LatexToUnicodeProcessorTest
-### Namespace: [\RenanBr\BibTexParser\Test\Processor](../namespaces/RenanBr.BibTexParser.Test.Processor.md)
+### Namespace: [\RenanBr\BibTexParser\Test\Processor](../namespaces/RenanBr.BibTexParser.Test.Processor)
 ---
 ---
 ### Constants
@@ -10,12 +10,12 @@
 ### Properties
 ---
 ### Methods
-* [public testTextAsInput()](../classes/RenanBr.BibTexParser.Test.Processor.LatexToUnicodeProcessorTest.md#method_testTextAsInput)
-* [public testArrayAsInput()](../classes/RenanBr.BibTexParser.Test.Processor.LatexToUnicodeProcessorTest.md#method_testArrayAsInput)
-* [public testThroughListener()](../classes/RenanBr.BibTexParser.Test.Processor.LatexToUnicodeProcessorTest.md#method_testThroughListener)
+* [public testTextAsInput()](../RenanBr.BibTexParser.Test.Processor.LatexToUnicodeProcessorTest.md#method_testTextAsInput)
+* [public testArrayAsInput()](../RenanBr.BibTexParser.Test.Processor.LatexToUnicodeProcessorTest.md#method_testArrayAsInput)
+* [public testThroughListener()](../RenanBr.BibTexParser.Test.Processor.LatexToUnicodeProcessorTest.md#method_testThroughListener)
 ---
 ### Details
-* File: [administrator/helpers/vendor/renanbr/bibtex-parser/tests/Processor/LatexToUnicodeProcessorTest.php](../files/administrator.helpers.vendor.renanbr.bibtex-parser.tests.Processor.LatexToUnicodeProcessorTest.md)
+* File: [administrator/helpers/vendor/renanbr/bibtex-parser/tests/Processor/LatexToUnicodeProcessorTest.php](../files/administrator.helpers.vendor.renanbr.bibtex-parser.tests.Processor.LatexToUnicodeProcessorTest)
 * Package: Default
 * Class Hierarchy: 
   * [\PHPUnit\Framework\TestCase]()
@@ -36,7 +36,7 @@ public testTextAsInput()
 ```
 
 **Details:**
-* Inherited From: [\RenanBr\BibTexParser\Test\Processor\LatexToUnicodeProcessorTest](../classes/RenanBr.BibTexParser.Test.Processor.LatexToUnicodeProcessorTest.md)
+* Inherited From: [\RenanBr\BibTexParser\Test\Processor\LatexToUnicodeProcessorTest](../RenanBr.BibTexParser.Test.Processor.LatexToUnicodeProcessorTest)
 
 
 
@@ -49,7 +49,7 @@ public testArrayAsInput()
 ```
 
 **Details:**
-* Inherited From: [\RenanBr\BibTexParser\Test\Processor\LatexToUnicodeProcessorTest](../classes/RenanBr.BibTexParser.Test.Processor.LatexToUnicodeProcessorTest.md)
+* Inherited From: [\RenanBr\BibTexParser\Test\Processor\LatexToUnicodeProcessorTest](../RenanBr.BibTexParser.Test.Processor.LatexToUnicodeProcessorTest)
 
 
 
@@ -62,7 +62,7 @@ public testThroughListener()
 ```
 
 **Details:**
-* Inherited From: [\RenanBr\BibTexParser\Test\Processor\LatexToUnicodeProcessorTest](../classes/RenanBr.BibTexParser.Test.Processor.LatexToUnicodeProcessorTest.md)
+* Inherited From: [\RenanBr\BibTexParser\Test\Processor\LatexToUnicodeProcessorTest](../RenanBr.BibTexParser.Test.Processor.LatexToUnicodeProcessorTest)
 
 
 

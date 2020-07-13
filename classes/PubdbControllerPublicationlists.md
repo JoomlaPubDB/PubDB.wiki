@@ -1,7 +1,7 @@
 # [PubDB](../home.md)
 
 # Class: \PubdbControllerPublicationlists
-### Namespace: [\](../namespaces/default.md)
+### Namespace: [\](../namespaces/default)
 ---
 **Summary:**
 
@@ -14,16 +14,16 @@ Publicationlists list controller class.
 ### Properties
 ---
 ### Methods
-* [public display()](../classes/PubdbController.md#method_display)
-* [public getModel()](../classes/PubdbControllerPublicationlists.md#method_getModel)
-* [public export()](../classes/PubdbControllerPublicationlists.md#method_export)
+* [public display()](../PubdbController.md#method_display)
+* [public getModel()](../PubdbControllerPublicationlists.md#method_getModel)
+* [public export()](../PubdbControllerPublicationlists.md#method_export)
 ---
 ### Details
-* File: [site/controllers/publicationlists.php](../files/site.controllers.publicationlists.md)
+* File: [site/controllers/publicationlists.php](../files/site.controllers.publicationlists)
 * Package: Com_Pubdb
 * Class Hierarchy:  
   * [\Joomla\CMS\MVC\Controller\BaseController]()
-  * [\PubdbController](../classes/PubdbController.md)
+  * [\PubdbController](../PubdbController)
   * \PubdbControllerPublicationlists
 ---
 ### Tags
@@ -45,7 +45,7 @@ public display(boolean  $cachable = false, mixed  $urlparams = false) : \JContro
 Method to display a view.
 
 **Details:**
-* Inherited From: [\PubdbController](../classes/PubdbController.md)
+* Inherited From: [\PubdbController](../PubdbController)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -75,7 +75,7 @@ public getModel(string  $name = &#039;Publicationlists&#039;, string  $prefix = 
 Proxy for getModel.
 
 **Details:**
-* Inherited From: [\PubdbControllerPublicationlists](../classes/PubdbControllerPublicationlists.md)
+* Inherited From: [\PubdbControllerPublicationlists](../PubdbControllerPublicationlists)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -102,7 +102,7 @@ public export()
 Export Task to enable downloading a BibTex file in the publication list site.
 
 **Details:**
-* Inherited From: [\PubdbControllerPublicationlists](../classes/PubdbControllerPublicationlists.md)
+* Inherited From: [\PubdbControllerPublicationlists](../PubdbControllerPublicationlists)
 ##### Throws:
 | Type | Description |
 | ---- | ----------- |

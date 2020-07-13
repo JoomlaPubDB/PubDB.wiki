@@ -1,7 +1,7 @@
 # [PubDB](../home.md)
 
 # Class: \JFormRuleName
-### Namespace: [\](../namespaces/default.md)
+### Namespace: [\](../namespaces/default)
 ---
 **Summary:**
 
@@ -14,10 +14,10 @@ Class JFormRuleDate
 ### Properties
 ---
 ### Methods
-* [public test()](../classes/JFormRuleName.md#method_test)
+* [public test()](../JFormRuleName.md#method_test)
 ---
 ### Details
-* File: [administrator/models/rules/name.php](../files/administrator.models.rules.name.md)
+* File: [administrator/models/rules/name.php](../files/administrator.models.rules.name)
 * Package: Com_Pubdb
 * Class Hierarchy: 
   * [\JFormRule]()
@@ -43,7 +43,7 @@ Server-side validation function for citation style
 Is name set, custom error message
 
 **Details:**
-* Inherited From: [\JFormRuleName](../classes/JFormRuleName.md)
+* Inherited From: [\JFormRuleName](../JFormRuleName)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |

@@ -1,7 +1,7 @@
 # [PubDB](../home.md)
 
 # Class: \RenanBr\BibTexParser\Test\Parser\TagParsingTest
-### Namespace: [\RenanBr\BibTexParser\Test\Parser](../namespaces/RenanBr.BibTexParser.Test.Parser.md)
+### Namespace: [\RenanBr\BibTexParser\Test\Parser](../namespaces/RenanBr.BibTexParser.Test.Parser)
 ---
 ---
 ### Constants
@@ -10,10 +10,10 @@
 ### Properties
 ---
 ### Methods
-* [public testTagNameWithUnderscore()](../classes/RenanBr.BibTexParser.Test.Parser.TagParsingTest.md#method_testTagNameWithUnderscore)
+* [public testTagNameWithUnderscore()](../RenanBr.BibTexParser.Test.Parser.TagParsingTest.md#method_testTagNameWithUnderscore)
 ---
 ### Details
-* File: [administrator/helpers/vendor/renanbr/bibtex-parser/tests/Parser/TagParsingTest.php](../files/administrator.helpers.vendor.renanbr.bibtex-parser.tests.Parser.TagParsingTest.md)
+* File: [administrator/helpers/vendor/renanbr/bibtex-parser/tests/Parser/TagParsingTest.php](../files/administrator.helpers.vendor.renanbr.bibtex-parser.tests.Parser.TagParsingTest)
 * Package: Default
 * Class Hierarchy: 
   * [\PHPUnit\Framework\TestCase]()
@@ -34,7 +34,7 @@ public testTagNameWithUnderscore()
 ```
 
 **Details:**
-* Inherited From: [\RenanBr\BibTexParser\Test\Parser\TagParsingTest](../classes/RenanBr.BibTexParser.Test.Parser.TagParsingTest.md)
+* Inherited From: [\RenanBr\BibTexParser\Test\Parser\TagParsingTest](../RenanBr.BibTexParser.Test.Parser.TagParsingTest)
 
 
 

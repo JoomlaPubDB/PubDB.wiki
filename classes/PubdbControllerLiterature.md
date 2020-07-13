@@ -1,7 +1,7 @@
 # [PubDB](../home.md)
 
 # Class: \PubdbControllerLiterature
-### Namespace: [\](../namespaces/default.md)
+### Namespace: [\](../namespaces/default)
 ---
 **Summary:**
 
@@ -14,16 +14,16 @@ Literature controller class.
 ### Properties
 ---
 ### Methods
-* [public __construct()](../classes/PubdbControllerLiterature.md#method___construct)
-* [public save()](../classes/PubdbControllerLiterature.md#method_save)
-* [private checkForNewPerson()](../classes/PubdbControllerLiterature.md#method_checkForNewPerson)
-* [private checkForNewPublisher()](../classes/PubdbControllerLiterature.md#method_checkForNewPublisher)
-* [private checkForNewKeyword()](../classes/PubdbControllerLiterature.md#method_checkForNewKeyword)
-* [private checkForNewPeriodical()](../classes/PubdbControllerLiterature.md#method_checkForNewPeriodical)
-* [private checkForNewSeriesTitle()](../classes/PubdbControllerLiterature.md#method_checkForNewSeriesTitle)
+* [public __construct()](../PubdbControllerLiterature.md#method___construct)
+* [public save()](../PubdbControllerLiterature.md#method_save)
+* [private checkForNewPerson()](../PubdbControllerLiterature.md#method_checkForNewPerson)
+* [private checkForNewPublisher()](../PubdbControllerLiterature.md#method_checkForNewPublisher)
+* [private checkForNewKeyword()](../PubdbControllerLiterature.md#method_checkForNewKeyword)
+* [private checkForNewPeriodical()](../PubdbControllerLiterature.md#method_checkForNewPeriodical)
+* [private checkForNewSeriesTitle()](../PubdbControllerLiterature.md#method_checkForNewSeriesTitle)
 ---
 ### Details
-* File: [administrator/controllers/literature.php](../files/administrator.controllers.literature.md)
+* File: [administrator/controllers/literature.php](../files/administrator.controllers.literature)
 * Package: Com_Pubdb
 * Class Hierarchy: 
   * [\Joomla\CMS\MVC\Controller\FormController]()
@@ -48,7 +48,7 @@ public __construct()
 Constructor
 
 **Details:**
-* Inherited From: [\PubdbControllerLiterature](../classes/PubdbControllerLiterature.md)
+* Inherited From: [\PubdbControllerLiterature](../PubdbControllerLiterature)
 ##### Throws:
 | Type | Description |
 | ---- | ----------- |
@@ -74,7 +74,7 @@ Create new authors or get the id if they already exist and override / merge with
 Return / call parent save function to use joomla defaults.
 
 **Details:**
-* Inherited From: [\PubdbControllerLiterature](../classes/PubdbControllerLiterature.md)
+* Inherited From: [\PubdbControllerLiterature](../PubdbControllerLiterature)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -93,10 +93,10 @@ Return / call parent save function to use joomla defaults.
 | since | 0.0.7 |  |
 
 <a name="method_checkForNewPerson" class="anchor"></a>
-#### private checkForNewPerson() : mixed
+#### private checkForNewPerson() : integer
 
 ```
-private checkForNewPerson(  $author) : mixed
+private checkForNewPerson(  $person) : integer
 ```
 
 **Summary**
@@ -104,13 +104,13 @@ private checkForNewPerson(  $author) : mixed
 Check if new Person already exists and insert new one. Return person id in both cases.
 
 **Details:**
-* Inherited From: [\PubdbControllerLiterature](../classes/PubdbControllerLiterature.md)
+* Inherited From: [\PubdbControllerLiterature](../PubdbControllerLiterature)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
-| <code></code> | $author  |  |
+| <code></code> | $person  | stdClass person object |
 
-**Returns:** mixed
+**Returns:** integer - id of the person
 
 ##### Tags
 | Tag | Version | Description |
@@ -118,10 +118,10 @@ Check if new Person already exists and insert new one. Return person id in both 
 | since | 0.0.7 |  |
 
 <a name="method_checkForNewPublisher" class="anchor"></a>
-#### private checkForNewPublisher() : mixed
+#### private checkForNewPublisher() : integer
 
 ```
-private checkForNewPublisher(  $publisher) : mixed
+private checkForNewPublisher(  $publisher) : integer
 ```
 
 **Summary**
@@ -129,13 +129,13 @@ private checkForNewPublisher(  $publisher) : mixed
 Check if new Publisher already exists and insert new one. Return publisher id in both cases.
 
 **Details:**
-* Inherited From: [\PubdbControllerLiterature](../classes/PubdbControllerLiterature.md)
+* Inherited From: [\PubdbControllerLiterature](../PubdbControllerLiterature)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
-| <code></code> | $publisher  |  |
+| <code></code> | $publisher  | stdClass publisher object |
 
-**Returns:** mixed
+**Returns:** integer - id of publisher
 
 ##### Tags
 | Tag | Version | Description |
@@ -143,10 +143,10 @@ Check if new Publisher already exists and insert new one. Return publisher id in
 | since | 0.0.7 |  |
 
 <a name="method_checkForNewKeyword" class="anchor"></a>
-#### private checkForNewKeyword() : mixed
+#### private checkForNewKeyword() : integer
 
 ```
-private checkForNewKeyword(  $keyword) : mixed
+private checkForNewKeyword(  $keyword) : integer
 ```
 
 **Summary**
@@ -154,13 +154,13 @@ private checkForNewKeyword(  $keyword) : mixed
 Check if new Keyword already exists and insert new one. Return keyword id in both cases.
 
 **Details:**
-* Inherited From: [\PubdbControllerLiterature](../classes/PubdbControllerLiterature.md)
+* Inherited From: [\PubdbControllerLiterature](../PubdbControllerLiterature)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
-| <code></code> | $keyword  |  |
+| <code></code> | $keyword  | stdClass keyword objects |
 
-**Returns:** mixed
+**Returns:** integer - id of keyword
 
 ##### Tags
 | Tag | Version | Description |
@@ -168,10 +168,10 @@ Check if new Keyword already exists and insert new one. Return keyword id in bot
 | since | 0.0.7 |  |
 
 <a name="method_checkForNewPeriodical" class="anchor"></a>
-#### private checkForNewPeriodical() : mixed
+#### private checkForNewPeriodical() : integer
 
 ```
-private checkForNewPeriodical(  $periodical) : mixed
+private checkForNewPeriodical(  $periodical) : integer
 ```
 
 **Summary**
@@ -179,13 +179,13 @@ private checkForNewPeriodical(  $periodical) : mixed
 Check if new Periodical already exists and insert new one. Return periodical id in both cases.
 
 **Details:**
-* Inherited From: [\PubdbControllerLiterature](../classes/PubdbControllerLiterature.md)
+* Inherited From: [\PubdbControllerLiterature](../PubdbControllerLiterature)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
-| <code></code> | $periodical  |  |
+| <code></code> | $periodical  | stdClass periodical objects |
 
-**Returns:** mixed
+**Returns:** integer - id of keyword
 
 ##### Tags
 | Tag | Version | Description |
@@ -193,10 +193,10 @@ Check if new Periodical already exists and insert new one. Return periodical id 
 | since | 0.0.7 |  |
 
 <a name="method_checkForNewSeriesTitle" class="anchor"></a>
-#### private checkForNewSeriesTitle() : mixed
+#### private checkForNewSeriesTitle() : integer
 
 ```
-private checkForNewSeriesTitle(  $seriesTitle) : mixed
+private checkForNewSeriesTitle(  $seriesTitle) : integer
 ```
 
 **Summary**
@@ -204,13 +204,13 @@ private checkForNewSeriesTitle(  $seriesTitle) : mixed
 Check if new Series Title already exists and insert new one. Return series title id in both cases.
 
 **Details:**
-* Inherited From: [\PubdbControllerLiterature](../classes/PubdbControllerLiterature.md)
+* Inherited From: [\PubdbControllerLiterature](../PubdbControllerLiterature)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
-| <code></code> | $seriesTitle  |  |
+| <code></code> | $seriesTitle  | stdClass series title objects |
 
-**Returns:** mixed
+**Returns:** integer - id of keyword
 
 ##### Tags
 | Tag | Version | Description |

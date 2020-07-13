@@ -1,21 +1,21 @@
 # [PubDB](../home.md)
 
 # Class: \ComposerAutoloaderInit1522c8ab3ccf85b45a5961d4de04b6f2
-### Namespace: [\](../namespaces/default.md)
+### Namespace: [\](../namespaces/default)
 ---
 ---
 ### Constants
 * No constants found
 ---
 ### Properties
-* [private $loader](../classes/ComposerAutoloaderInit1522c8ab3ccf85b45a5961d4de04b6f2.md#property_loader)
+* [private $loader](../ComposerAutoloaderInit1522c8ab3ccf85b45a5961d4de04b6f2.md#property_loader)
 ---
 ### Methods
-* [public loadClassLoader()](../classes/ComposerAutoloaderInit1522c8ab3ccf85b45a5961d4de04b6f2.md#method_loadClassLoader)
-* [public getLoader()](../classes/ComposerAutoloaderInit1522c8ab3ccf85b45a5961d4de04b6f2.md#method_getLoader)
+* [public loadClassLoader()](../ComposerAutoloaderInit1522c8ab3ccf85b45a5961d4de04b6f2.md#method_loadClassLoader)
+* [public getLoader()](../ComposerAutoloaderInit1522c8ab3ccf85b45a5961d4de04b6f2.md#method_getLoader)
 ---
 ### Details
-* File: [administrator/helpers/vendor/composer/autoload_real.php](../files/administrator.helpers.vendor.composer.autoload_real.md)
+* File: [administrator/helpers/vendor/composer/autoload_real.php](../files/administrator.helpers.vendor.composer.autoload_real)
 * Package: Default
 * Class Hierarchy:
   * \ComposerAutoloaderInit1522c8ab3ccf85b45a5961d4de04b6f2
@@ -40,7 +40,7 @@ Static public loadClassLoader(  $class)
 ```
 
 **Details:**
-* Inherited From: [\ComposerAutoloaderInit1522c8ab3ccf85b45a5961d4de04b6f2](../classes/ComposerAutoloaderInit1522c8ab3ccf85b45a5961d4de04b6f2.md)
+* Inherited From: [\ComposerAutoloaderInit1522c8ab3ccf85b45a5961d4de04b6f2](../ComposerAutoloaderInit1522c8ab3ccf85b45a5961d4de04b6f2)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -57,9 +57,9 @@ Static public getLoader() : \Composer\Autoload\ClassLoader
 ```
 
 **Details:**
-* Inherited From: [\ComposerAutoloaderInit1522c8ab3ccf85b45a5961d4de04b6f2](../classes/ComposerAutoloaderInit1522c8ab3ccf85b45a5961d4de04b6f2.md)
+* Inherited From: [\ComposerAutoloaderInit1522c8ab3ccf85b45a5961d4de04b6f2](../ComposerAutoloaderInit1522c8ab3ccf85b45a5961d4de04b6f2)
 
-**Returns:** <a href="../classes/Composer.Autoload.ClassLoader.html">\Composer\Autoload\ClassLoader</a>
+**Returns:** <a href="../Composer.Autoload.ClassLoader.html">\Composer\Autoload\ClassLoader</a>
 
 
 

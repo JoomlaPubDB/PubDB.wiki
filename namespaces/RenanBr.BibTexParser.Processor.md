@@ -1,19 +1,19 @@
 # [PubDB](../home.md)
 
 # Namespace: \RenanBr\BibTexParser\Processor
-## Parent: [\RenanBr\BibTexParser](../namespaces/RenanBr.BibTexParser.md)
+## Parent: [\RenanBr\BibTexParser](../namespaces/RenanBr.BibTexParser)
 ### Traits
 | Name | Summary |
 | ---- | ------- |
-| [\RenanBr\BibTexParser\Processor\TagCoverageTrait](../classes/RenanBr.BibTexParser.Processor.TagCoverageTrait.md) |  |
-| [\RenanBr\BibTexParser\Processor\TagSearchTrait](../classes/RenanBr.BibTexParser.Processor.TagSearchTrait.md) |  |
+| [\RenanBr\BibTexParser\Processor\TagCoverageTrait](../RenanBr.BibTexParser.Processor.TagCoverageTrait) |  |
+| [\RenanBr\BibTexParser\Processor\TagSearchTrait](../RenanBr.BibTexParser.Processor.TagSearchTrait) |  |
 ### Classes
 | Name | Summary |
 | ---- | ------- |
-| [\RenanBr\BibTexParser\Processor\KeywordsProcessor](../classes/RenanBr.BibTexParser.Processor.KeywordsProcessor.md) | Splits tags contents as array. |
-| [\RenanBr\BibTexParser\Processor\LatexToUnicodeProcessor](../classes/RenanBr.BibTexParser.Processor.LatexToUnicodeProcessor.md) | Translates LaTeX texts to unicode. |
-| [\RenanBr\BibTexParser\Processor\NamesProcessor](../classes/RenanBr.BibTexParser.Processor.NamesProcessor.md) | Splits names in four parts: First Von Last Jr. |
-| [\RenanBr\BibTexParser\Processor\TagNameCaseProcessor](../classes/RenanBr.BibTexParser.Processor.TagNameCaseProcessor.md) | Change the case of all tag names. |
+| [\RenanBr\BibTexParser\Processor\KeywordsProcessor](../RenanBr.BibTexParser.Processor.KeywordsProcessor) | Splits tags contents as array. |
+| [\RenanBr\BibTexParser\Processor\LatexToUnicodeProcessor](../RenanBr.BibTexParser.Processor.LatexToUnicodeProcessor) | Translates LaTeX texts to unicode. |
+| [\RenanBr\BibTexParser\Processor\NamesProcessor](../RenanBr.BibTexParser.Processor.NamesProcessor) | Splits names in four parts: First Von Last Jr. |
+| [\RenanBr\BibTexParser\Processor\TagNameCaseProcessor](../RenanBr.BibTexParser.Processor.TagNameCaseProcessor) | Change the case of all tag names. |
 
 ---
 

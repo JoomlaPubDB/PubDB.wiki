@@ -1,7 +1,7 @@
 # [PubDB](../home.md)
 
 # Class: \PubdbModelBlocks
-### Namespace: [\](../namespaces/default.md)
+### Namespace: [\](../namespaces/default)
 ---
 **Summary:**
 
@@ -14,14 +14,14 @@ Methods supporting a list of Pubdb records.
 ### Properties
 ---
 ### Methods
-* [public __construct()](../classes/PubdbModelBlocks.md#method___construct)
-* [public getItems()](../classes/PubdbModelBlocks.md#method_getItems)
-* [protected populateState()](../classes/PubdbModelBlocks.md#method_populateState)
-* [protected getStoreId()](../classes/PubdbModelBlocks.md#method_getStoreId)
-* [protected getListQuery()](../classes/PubdbModelBlocks.md#method_getListQuery)
+* [public __construct()](../PubdbModelBlocks.md#method___construct)
+* [public getItems()](../PubdbModelBlocks.md#method_getItems)
+* [protected populateState()](../PubdbModelBlocks.md#method_populateState)
+* [protected getStoreId()](../PubdbModelBlocks.md#method_getStoreId)
+* [protected getListQuery()](../PubdbModelBlocks.md#method_getListQuery)
 ---
 ### Details
-* File: [administrator/models/blocks.php](../files/administrator.models.blocks.md)
+* File: [administrator/models/blocks.php](../files/administrator.models.blocks)
 * Package: Com_Pubdb
 * Class Hierarchy: 
   * [\Joomla\CMS\MVC\Model\ListModel]()
@@ -46,7 +46,7 @@ public __construct(array  $config = array())
 Constructor.
 
 **Details:**
-* Inherited From: [\PubdbModelBlocks](../classes/PubdbModelBlocks.md)
+* Inherited From: [\PubdbModelBlocks](../PubdbModelBlocks)
 * See Also:
  * [\JController]()
 ##### Parameters:
@@ -73,7 +73,7 @@ public getItems() : mixed
 Get an array of data items
 
 **Details:**
-* Inherited From: [\PubdbModelBlocks](../classes/PubdbModelBlocks.md)
+* Inherited From: [\PubdbModelBlocks](../PubdbModelBlocks)
 
 **Returns:** mixed - Array of data items on success, false on failure.
 
@@ -94,7 +94,7 @@ Method to auto-populate the model state.
 Note. Calling getState in this method will result in recursion.
 
 **Details:**
-* Inherited From: [\PubdbModelBlocks](../classes/PubdbModelBlocks.md)
+* Inherited From: [\PubdbModelBlocks](../PubdbModelBlocks)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -126,7 +126,7 @@ different modules that might need different sets of data or different
 ordering requirements.
 
 **Details:**
-* Inherited From: [\PubdbModelBlocks](../classes/PubdbModelBlocks.md)
+* Inherited From: [\PubdbModelBlocks](../PubdbModelBlocks)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -151,7 +151,7 @@ protected getListQuery() : \JDatabaseQuery
 Build an SQL query to load the list data.
 
 **Details:**
-* Inherited From: [\PubdbModelBlocks](../classes/PubdbModelBlocks.md)
+* Inherited From: [\PubdbModelBlocks](../PubdbModelBlocks)
 
 **Returns:** \JDatabaseQuery
 

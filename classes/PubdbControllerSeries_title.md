@@ -1,7 +1,7 @@
 # [PubDB](../home.md)
 
 # Class: \PubdbControllerSeries_title
-### Namespace: [\](../namespaces/default.md)
+### Namespace: [\](../namespaces/default)
 ---
 **Summary:**
 
@@ -14,10 +14,10 @@ Series_title controller class.
 ### Properties
 ---
 ### Methods
-* [public __construct()](../classes/PubdbControllerSeries_title.md#method___construct)
+* [public __construct()](../PubdbControllerSeries_title.md#method___construct)
 ---
 ### Details
-* File: [administrator/controllers/series_title.php](../files/administrator.controllers.series_title.md)
+* File: [administrator/controllers/series_title.php](../files/administrator.controllers.series_title)
 * Package: Com_Pubdb
 * Class Hierarchy: 
   * [\Joomla\CMS\MVC\Controller\FormController]()
@@ -42,7 +42,7 @@ public __construct()
 Constructor
 
 **Details:**
-* Inherited From: [\PubdbControllerSeries_title](../classes/PubdbControllerSeries_title.md)
+* Inherited From: [\PubdbControllerSeries_title](../PubdbControllerSeries_title)
 ##### Throws:
 | Type | Description |
 | ---- | ----------- |

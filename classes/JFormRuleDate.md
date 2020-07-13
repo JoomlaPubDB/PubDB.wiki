@@ -1,7 +1,7 @@
 # [PubDB](../home.md)
 
 # Class: \JFormRuleDate
-### Namespace: [\](../namespaces/default.md)
+### Namespace: [\](../namespaces/default)
 ---
 **Summary:**
 
@@ -14,10 +14,10 @@ Class JFormRuleDate
 ### Properties
 ---
 ### Methods
-* [public test()](../classes/JFormRuleDate.md#method_test)
+* [public test()](../JFormRuleDate.md#method_test)
 ---
 ### Details
-* File: [administrator/models/rules/date.php](../files/administrator.models.rules.date.md)
+* File: [administrator/models/rules/date.php](../files/administrator.models.rules.date)
 * Package: Com_Pubdb
 * Class Hierarchy: 
   * [\JFormRule]()
@@ -43,7 +43,7 @@ Server-side validation function for access date
 Is date in the past
 
 **Details:**
-* Inherited From: [\JFormRuleDate](../classes/JFormRuleDate.md)
+* Inherited From: [\JFormRuleDate](../JFormRuleDate)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |

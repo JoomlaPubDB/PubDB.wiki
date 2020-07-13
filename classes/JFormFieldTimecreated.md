@@ -1,7 +1,7 @@
 # [PubDB](../home.md)
 
 # Class: \JFormFieldTimecreated
-### Namespace: [\](../namespaces/default.md)
+### Namespace: [\](../namespaces/default)
 ---
 **Summary:**
 
@@ -12,13 +12,13 @@ Supports an HTML select list of categories
 * No constants found
 ---
 ### Properties
-* [protected $type](../classes/JFormFieldTimecreated.md#property_type)
+* [protected $type](../JFormFieldTimecreated.md#property_type)
 ---
 ### Methods
-* [protected getInput()](../classes/JFormFieldTimecreated.md#method_getInput)
+* [protected getInput()](../JFormFieldTimecreated.md#method_getInput)
 ---
 ### Details
-* File: [administrator/models/fields/timecreated.php](../files/administrator.models.fields.timecreated.md)
+* File: [administrator/models/fields/timecreated.php](../files/administrator.models.fields.timecreated)
 * Package: Com_Pubdb
 * Class Hierarchy: 
   * [\Joomla\CMS\Form\FormField]()
@@ -61,7 +61,7 @@ protected getInput() : string
 Method to get the field input markup.
 
 **Details:**
-* Inherited From: [\JFormFieldTimecreated](../classes/JFormFieldTimecreated.md)
+* Inherited From: [\JFormFieldTimecreated](../JFormFieldTimecreated)
 
 **Returns:** string - The field input markup.
 

@@ -1,7 +1,7 @@
 # [PubDB](../home.md)
 
 # Class: \PubdbControllerCitationstyle
-### Namespace: [\](../namespaces/default.md)
+### Namespace: [\](../namespaces/default)
 ---
 **Summary:**
 
@@ -14,10 +14,10 @@ Citationstyle controller class.
 ### Properties
 ---
 ### Methods
-* [public __construct()](../classes/PubdbControllerCitationstyle.md#method___construct)
+* [public __construct()](../PubdbControllerCitationstyle.md#method___construct)
 ---
 ### Details
-* File: [administrator/controllers/citationstyle.php](../files/administrator.controllers.citationstyle.md)
+* File: [administrator/controllers/citationstyle.php](../files/administrator.controllers.citationstyle)
 * Package: Com_Pubdb
 * Class Hierarchy: 
   * [\Joomla\CMS\MVC\Controller\FormController]()
@@ -42,7 +42,7 @@ public __construct()
 Constructor
 
 **Details:**
-* Inherited From: [\PubdbControllerCitationstyle](../classes/PubdbControllerCitationstyle.md)
+* Inherited From: [\PubdbControllerCitationstyle](../PubdbControllerCitationstyle)
 ##### Throws:
 | Type | Description |
 | ---- | ----------- |

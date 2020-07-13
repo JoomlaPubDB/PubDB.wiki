@@ -1,7 +1,7 @@
 # [PubDB](../home.md)
 
 # Class: \PubdbControllerPerson
-### Namespace: [\](../namespaces/default.md)
+### Namespace: [\](../namespaces/default)
 ---
 **Summary:**
 
@@ -14,10 +14,10 @@ Person controller class.
 ### Properties
 ---
 ### Methods
-* [public __construct()](../classes/PubdbControllerPerson.md#method___construct)
+* [public __construct()](../PubdbControllerPerson.md#method___construct)
 ---
 ### Details
-* File: [administrator/controllers/person.php](../files/administrator.controllers.person.md)
+* File: [administrator/controllers/person.php](../files/administrator.controllers.person)
 * Package: Com_Pubdb
 * Class Hierarchy: 
   * [\Joomla\CMS\MVC\Controller\FormController]()
@@ -42,7 +42,7 @@ public __construct()
 Constructor
 
 **Details:**
-* Inherited From: [\PubdbControllerPerson](../classes/PubdbControllerPerson.md)
+* Inherited From: [\PubdbControllerPerson](../PubdbControllerPerson)
 ##### Throws:
 | Type | Description |
 | ---- | ----------- |

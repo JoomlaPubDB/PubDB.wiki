@@ -1,7 +1,7 @@
 # [PubDB](../home.md)
 
 # Class: \RenanBr\BibTexParser\Processor\NamesProcessor
-### Namespace: [\RenanBr\BibTexParser\Processor](../namespaces/RenanBr.BibTexParser.Processor.md)
+### Namespace: [\RenanBr\BibTexParser\Processor](../namespaces/RenanBr.BibTexParser.Processor)
 ---
 **Summary:**
 
@@ -18,24 +18,24 @@ http://www.php.net/license/3_0.txt
 * No constants found
 ---
 ### Properties
-* [private $tagCoverageList](../classes/RenanBr.BibTexParser.Processor.TagCoverageTrait.md#property_tagCoverageList)
-* [private $tagCoverageStrategy](../classes/RenanBr.BibTexParser.Processor.TagCoverageTrait.md#property_tagCoverageStrategy)
+* [private $tagCoverageList](../RenanBr.BibTexParser.Processor.TagCoverageTrait.md#property_tagCoverageList)
+* [private $tagCoverageStrategy](../RenanBr.BibTexParser.Processor.TagCoverageTrait.md#property_tagCoverageStrategy)
 ---
 ### Methods
-* [public setTagCoverage()](../classes/RenanBr.BibTexParser.Processor.TagCoverageTrait.md#method_setTagCoverage)
-* [public __construct()](../classes/RenanBr.BibTexParser.Processor.NamesProcessor.md#method___construct)
-* [public __invoke()](../classes/RenanBr.BibTexParser.Processor.NamesProcessor.md#method___invoke)
-* [protected getCoveredTags()](../classes/RenanBr.BibTexParser.Processor.TagCoverageTrait.md#method_getCoveredTags)
-* [private extractAuthors()](../classes/RenanBr.BibTexParser.Processor.NamesProcessor.md#method_extractAuthors)
-* [private determineCase()](../classes/RenanBr.BibTexParser.Processor.NamesProcessor.md#method_determineCase)
+* [public setTagCoverage()](../RenanBr.BibTexParser.Processor.TagCoverageTrait.md#method_setTagCoverage)
+* [public __construct()](../RenanBr.BibTexParser.Processor.NamesProcessor.md#method___construct)
+* [public __invoke()](../RenanBr.BibTexParser.Processor.NamesProcessor.md#method___invoke)
+* [protected getCoveredTags()](../RenanBr.BibTexParser.Processor.TagCoverageTrait.md#method_getCoveredTags)
+* [private extractAuthors()](../RenanBr.BibTexParser.Processor.NamesProcessor.md#method_extractAuthors)
+* [private determineCase()](../RenanBr.BibTexParser.Processor.NamesProcessor.md#method_determineCase)
 ---
 ### Details
-* File: [administrator/helpers/vendor/renanbr/bibtex-parser/src/Processor/NamesProcessor.php](../files/administrator.helpers.vendor.renanbr.bibtex-parser.src.Processor.NamesProcessor.md)
+* File: [administrator/helpers/vendor/renanbr/bibtex-parser/src/Processor/NamesProcessor.php](../files/administrator.helpers.vendor.renanbr.bibtex-parser.src.Processor.NamesProcessor)
 * Package: Default
 * Class Hierarchy:
   * \RenanBr\BibTexParser\Processor\NamesProcessor
 * Uses Traits:
-  * [\RenanBr\BibTexParser\Processor\TagCoverageTrait](../classes/RenanBr.BibTexParser.Processor.TagCoverageTrait.md)
+  * [\RenanBr\BibTexParser\Processor\TagCoverageTrait](../RenanBr.BibTexParser.Processor.TagCoverageTrait)
 * See Also:
   * [https://github.com/pear/Structures_BibTex]()
 ---
@@ -51,7 +51,7 @@ http://www.php.net/license/3_0.txt
 **Type:** array
 
 **Details:**
-* Inherited From: [\RenanBr\BibTexParser\Processor\TagCoverageTrait](../classes/RenanBr.BibTexParser.Processor.TagCoverageTrait.md)
+* Inherited From: [\RenanBr\BibTexParser\Processor\TagCoverageTrait](../RenanBr.BibTexParser.Processor.TagCoverageTrait)
 
 
 <a name="property_tagCoverageStrategy"></a>
@@ -60,7 +60,7 @@ http://www.php.net/license/3_0.txt
 **Type:** string
 
 **Details:**
-* Inherited From: [\RenanBr\BibTexParser\Processor\TagCoverageTrait](../classes/RenanBr.BibTexParser.Processor.TagCoverageTrait.md)
+* Inherited From: [\RenanBr\BibTexParser\Processor\TagCoverageTrait](../RenanBr.BibTexParser.Processor.TagCoverageTrait)
 
 
 
@@ -74,7 +74,7 @@ public setTagCoverage(array  $tags, string  $strategy = null)
 ```
 
 **Details:**
-* Inherited From: [\RenanBr\BibTexParser\Processor\TagCoverageTrait](../classes/RenanBr.BibTexParser.Processor.TagCoverageTrait.md)
+* Inherited From: [\RenanBr\BibTexParser\Processor\TagCoverageTrait](../RenanBr.BibTexParser.Processor.TagCoverageTrait)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -92,7 +92,7 @@ public __construct()
 ```
 
 **Details:**
-* Inherited From: [\RenanBr\BibTexParser\Processor\NamesProcessor](../classes/RenanBr.BibTexParser.Processor.NamesProcessor.md)
+* Inherited From: [\RenanBr\BibTexParser\Processor\NamesProcessor](../RenanBr.BibTexParser.Processor.NamesProcessor)
 
 
 
@@ -105,7 +105,7 @@ public __invoke(array  $entry) : array
 ```
 
 **Details:**
-* Inherited From: [\RenanBr\BibTexParser\Processor\NamesProcessor](../classes/RenanBr.BibTexParser.Processor.NamesProcessor.md)
+* Inherited From: [\RenanBr\BibTexParser\Processor\NamesProcessor](../RenanBr.BibTexParser.Processor.NamesProcessor)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -130,7 +130,7 @@ Calculates which tags are covered.
 The search performed internally is case-insensitive.
 
 **Details:**
-* Inherited From: [\RenanBr\BibTexParser\Processor\TagCoverageTrait](../classes/RenanBr.BibTexParser.Processor.TagCoverageTrait.md)
+* Inherited From: [\RenanBr\BibTexParser\Processor\TagCoverageTrait](../RenanBr.BibTexParser.Processor.TagCoverageTrait)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -151,7 +151,7 @@ private extractAuthors(string  $entry) : array
 Extracting the authors.
 
 **Details:**
-* Inherited From: [\RenanBr\BibTexParser\Processor\NamesProcessor](../classes/RenanBr.BibTexParser.Processor.NamesProcessor.md)
+* Inherited From: [\RenanBr\BibTexParser\Processor\NamesProcessor](../RenanBr.BibTexParser.Processor.NamesProcessor)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -184,7 +184,7 @@ to get the Case of a word. There are three possible values:
 - Caseless   (return value -1)
 
 **Details:**
-* Inherited From: [\RenanBr\BibTexParser\Processor\NamesProcessor](../classes/RenanBr.BibTexParser.Processor.NamesProcessor.md)
+* Inherited From: [\RenanBr\BibTexParser\Processor\NamesProcessor](../RenanBr.BibTexParser.Processor.NamesProcessor)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |

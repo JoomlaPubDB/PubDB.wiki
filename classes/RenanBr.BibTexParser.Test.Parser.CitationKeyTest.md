@@ -1,7 +1,7 @@
 # [PubDB](../home.md)
 
 # Class: \RenanBr\BibTexParser\Test\Parser\CitationKeyTest
-### Namespace: [\RenanBr\BibTexParser\Test\Parser](../namespaces/RenanBr.BibTexParser.Test.Parser.md)
+### Namespace: [\RenanBr\BibTexParser\Test\Parser](../namespaces/RenanBr.BibTexParser.Test.Parser)
 ---
 ---
 ### Constants
@@ -10,11 +10,11 @@
 ### Properties
 ---
 ### Methods
-* [public testDBLPCitationKey()](../classes/RenanBr.BibTexParser.Test.Parser.CitationKeyTest.md#method_testDBLPCitationKey)
-* [public testACMCitationKey()](../classes/RenanBr.BibTexParser.Test.Parser.CitationKeyTest.md#method_testACMCitationKey)
+* [public testDBLPCitationKey()](../RenanBr.BibTexParser.Test.Parser.CitationKeyTest.md#method_testDBLPCitationKey)
+* [public testACMCitationKey()](../RenanBr.BibTexParser.Test.Parser.CitationKeyTest.md#method_testACMCitationKey)
 ---
 ### Details
-* File: [administrator/helpers/vendor/renanbr/bibtex-parser/tests/Parser/CitationKeyTest.php](../files/administrator.helpers.vendor.renanbr.bibtex-parser.tests.Parser.CitationKeyTest.md)
+* File: [administrator/helpers/vendor/renanbr/bibtex-parser/tests/Parser/CitationKeyTest.php](../files/administrator.helpers.vendor.renanbr.bibtex-parser.tests.Parser.CitationKeyTest)
 * Package: Default
 * Class Hierarchy: 
   * [\PHPUnit\Framework\TestCase]()
@@ -35,7 +35,7 @@ public testDBLPCitationKey()
 ```
 
 **Details:**
-* Inherited From: [\RenanBr\BibTexParser\Test\Parser\CitationKeyTest](../classes/RenanBr.BibTexParser.Test.Parser.CitationKeyTest.md)
+* Inherited From: [\RenanBr\BibTexParser\Test\Parser\CitationKeyTest](../RenanBr.BibTexParser.Test.Parser.CitationKeyTest)
 * See Also:
  * [https://github.com/renanbr/bibtex-parser/issues/44]()
 
@@ -55,7 +55,7 @@ public testACMCitationKey()
 ```
 
 **Details:**
-* Inherited From: [\RenanBr\BibTexParser\Test\Parser\CitationKeyTest](../classes/RenanBr.BibTexParser.Test.Parser.CitationKeyTest.md)
+* Inherited From: [\RenanBr\BibTexParser\Test\Parser\CitationKeyTest](../RenanBr.BibTexParser.Test.Parser.CitationKeyTest)
 * See Also:
  * [https://github.com/renanbr/bibtex-parser/issues/44]()
 

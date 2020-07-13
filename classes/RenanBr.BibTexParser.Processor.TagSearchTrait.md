@@ -1,7 +1,7 @@
 # [PubDB](../home.md)
 
 # Class: \RenanBr\BibTexParser\Processor\TagSearchTrait
-### Namespace: [\RenanBr\BibTexParser\Processor](../namespaces/RenanBr.BibTexParser.Processor.md)
+### Namespace: [\RenanBr\BibTexParser\Processor](../namespaces/RenanBr.BibTexParser.Processor)
 ---
 ---
 ### Constants
@@ -10,10 +10,10 @@
 ### Properties
 ---
 ### Methods
-* [protected tagSearch()](../classes/RenanBr.BibTexParser.Processor.TagSearchTrait.md#method_tagSearch)
+* [protected tagSearch()](../RenanBr.BibTexParser.Processor.TagSearchTrait.md#method_tagSearch)
 ---
 ### Details
-* File: [administrator/helpers/vendor/renanbr/bibtex-parser/src/Processor/TagSearchTrait.php](../files/administrator.helpers.vendor.renanbr.bibtex-parser.src.Processor.TagSearchTrait.md)
+* File: [administrator/helpers/vendor/renanbr/bibtex-parser/src/Processor/TagSearchTrait.php](../files/administrator.helpers.vendor.renanbr.bibtex-parser.src.Processor.TagSearchTrait)
 * Package: Default
 * Class Hierarchy:
   * \RenanBr\BibTexParser\Processor\TagSearchTrait
@@ -36,7 +36,7 @@ Searchs for the actual name of a tag.
 The search performed is case-insensitive.
 
 **Details:**
-* Inherited From: [\RenanBr\BibTexParser\Processor\TagSearchTrait](../classes/RenanBr.BibTexParser.Processor.TagSearchTrait.md)
+* Inherited From: [\RenanBr\BibTexParser\Processor\TagSearchTrait](../RenanBr.BibTexParser.Processor.TagSearchTrait)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |

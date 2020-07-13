@@ -1,9 +1,9 @@
 # [PubDB](../home.md)
 
 # Namespace: \RenanBr
-## Parent: [\](../namespaces/default.md)
+## Parent: [\](../namespaces/default)
 ### Namespaces
-* [\RenanBr\BibTexParser](../namespaces/RenanBr.BibTexParser.md)
+* [\RenanBr\BibTexParser](../namespaces/RenanBr.BibTexParser)
 
 ---
 

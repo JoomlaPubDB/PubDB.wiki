@@ -1,7 +1,7 @@
 # [PubDB](../home.md)
 
 # Class: \PubdbLiteraturesCitation
-### Namespace: [\](../namespaces/default.md)
+### Namespace: [\](../namespaces/default)
 ---
 **Summary:**
 
@@ -14,14 +14,14 @@ Class PubdbLiteraturesCitation
 ### Properties
 ---
 ### Methods
-* [public generateFormattedStings()](../classes/PubdbLiteraturesCitation.md#method_generateFormattedStings)
-* [private generateFormattedString()](../classes/PubdbLiteraturesCitation.md#method_generateFormattedString)
-* [private getFormattedBlock()](../classes/PubdbLiteraturesCitation.md#method_getFormattedBlock)
-* [private getPatternFromDb()](../classes/PubdbLiteraturesCitation.md#method_getPatternFromDb)
-* [private getRefIdFromDb()](../classes/PubdbLiteraturesCitation.md#method_getRefIdFromDb)
+* [public generateFormattedStings()](../PubdbLiteraturesCitation.md#method_generateFormattedStings)
+* [private generateFormattedString()](../PubdbLiteraturesCitation.md#method_generateFormattedString)
+* [private getFormattedBlock()](../PubdbLiteraturesCitation.md#method_getFormattedBlock)
+* [private getPatternFromDb()](../PubdbLiteraturesCitation.md#method_getPatternFromDb)
+* [private getRefIdFromDb()](../PubdbLiteraturesCitation.md#method_getRefIdFromDb)
 ---
 ### Details
-* File: [administrator/helpers/PubdbLiteraturesCitation.php](../files/administrator.helpers.PubdbLiteraturesCitation.md)
+* File: [administrator/helpers/PubdbLiteraturesCitation.php](../files/administrator.helpers.PubdbLiteraturesCitation)
 * Package: Com_Pubdb
 * Class Hierarchy:
   * \PubdbLiteraturesCitation
@@ -46,7 +46,7 @@ Generates formatted String in citation style format
 for each entry in literature list
 
 **Details:**
-* Inherited From: [\PubdbLiteraturesCitation](../classes/PubdbLiteraturesCitation.md)
+* Inherited From: [\PubdbLiteraturesCitation](../PubdbLiteraturesCitation)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -73,7 +73,7 @@ Generates formatted String in citation style format
 for given entry. Global variable Blocks need to be filled before.
 
 **Details:**
-* Inherited From: [\PubdbLiteraturesCitation](../classes/PubdbLiteraturesCitation.md)
+* Inherited From: [\PubdbLiteraturesCitation](../PubdbLiteraturesCitation)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -99,7 +99,7 @@ private getFormattedBlock(  $block,   $literatureEntry) : String
 Format block
 
 **Details:**
-* Inherited From: [\PubdbLiteraturesCitation](../classes/PubdbLiteraturesCitation.md)
+* Inherited From: [\PubdbLiteraturesCitation](../PubdbLiteraturesCitation)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -125,7 +125,7 @@ private getPatternFromDb(  $citation_style_id) : \json
 Get citation style from DB
 
 **Details:**
-* Inherited From: [\PubdbLiteraturesCitation](../classes/PubdbLiteraturesCitation.md)
+* Inherited From: [\PubdbLiteraturesCitation](../PubdbLiteraturesCitation)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -150,7 +150,7 @@ private getRefIdFromDb(  $refTypeName) : integer
 Get reference type id by name
 
 **Details:**
-* Inherited From: [\PubdbLiteraturesCitation](../classes/PubdbLiteraturesCitation.md)
+* Inherited From: [\PubdbLiteraturesCitation](../PubdbLiteraturesCitation)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |

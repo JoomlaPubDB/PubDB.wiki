@@ -1,7 +1,7 @@
 # [PubDB](../home.md)
 
 # Class: \RenanBr\BibTexParser\Test\Parser\BasicTest
-### Namespace: [\RenanBr\BibTexParser\Test\Parser](../namespaces/RenanBr.BibTexParser.Test.Parser.md)
+### Namespace: [\RenanBr\BibTexParser\Test\Parser](../namespaces/RenanBr.BibTexParser.Test.Parser)
 ---
 ---
 ### Constants
@@ -10,11 +10,11 @@
 ### Properties
 ---
 ### Methods
-* [public testBasic()](../classes/RenanBr.BibTexParser.Test.Parser.BasicTest.md#method_testBasic)
-* [public testOriginalEntryTriggeringWhenLastCharClosesAnEntry()](../classes/RenanBr.BibTexParser.Test.Parser.BasicTest.md#method_testOriginalEntryTriggeringWhenLastCharClosesAnEntry)
+* [public testBasic()](../RenanBr.BibTexParser.Test.Parser.BasicTest.md#method_testBasic)
+* [public testOriginalEntryTriggeringWhenLastCharClosesAnEntry()](../RenanBr.BibTexParser.Test.Parser.BasicTest.md#method_testOriginalEntryTriggeringWhenLastCharClosesAnEntry)
 ---
 ### Details
-* File: [administrator/helpers/vendor/renanbr/bibtex-parser/tests/Parser/BasicTest.php](../files/administrator.helpers.vendor.renanbr.bibtex-parser.tests.Parser.BasicTest.md)
+* File: [administrator/helpers/vendor/renanbr/bibtex-parser/tests/Parser/BasicTest.php](../files/administrator.helpers.vendor.renanbr.bibtex-parser.tests.Parser.BasicTest)
 * Package: Default
 * Class Hierarchy: 
   * [\PHPUnit\Framework\TestCase]()
@@ -35,7 +35,7 @@ public testBasic()
 ```
 
 **Details:**
-* Inherited From: [\RenanBr\BibTexParser\Test\Parser\BasicTest](../classes/RenanBr.BibTexParser.Test.Parser.BasicTest.md)
+* Inherited From: [\RenanBr\BibTexParser\Test\Parser\BasicTest](../RenanBr.BibTexParser.Test.Parser.BasicTest)
 
 
 
@@ -48,7 +48,7 @@ public testOriginalEntryTriggeringWhenLastCharClosesAnEntry()
 ```
 
 **Details:**
-* Inherited From: [\RenanBr\BibTexParser\Test\Parser\BasicTest](../classes/RenanBr.BibTexParser.Test.Parser.BasicTest.md)
+* Inherited From: [\RenanBr\BibTexParser\Test\Parser\BasicTest](../RenanBr.BibTexParser.Test.Parser.BasicTest)
 * See Also:
  * [https://github.com/renanbr/bibtex-parser/issues/39]()
 

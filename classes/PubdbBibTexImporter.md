@@ -1,7 +1,7 @@
 # [PubDB](../home.md)
 
 # Class: \PubdbBibTexImporter
-### Namespace: [\](../namespaces/default.md)
+### Namespace: [\](../namespaces/default)
 ---
 **Summary:**
 
@@ -17,35 +17,35 @@ The parsed data will be checked with the data in the database and new entries wi
 * No constants found
 ---
 ### Properties
-* [private $parser](../classes/PubdbBibTexImporter.md#property_parser)
-* [private $listener](../classes/PubdbBibTexImporter.md#property_listener)
-* [private $latexMapping](../classes/PubdbBibTexImporter.md#property_latexMapping)
-* [private $fieldMapping](../classes/PubdbBibTexImporter.md#property_fieldMapping)
-* [private $json_file](../classes/PubdbBibTexImporter.md#property_json_file)
+* [private $parser](../PubdbBibTexImporter.md#property_parser)
+* [private $listener](../PubdbBibTexImporter.md#property_listener)
+* [private $latexMapping](../PubdbBibTexImporter.md#property_latexMapping)
+* [private $fieldMapping](../PubdbBibTexImporter.md#property_fieldMapping)
+* [private $json_file](../PubdbBibTexImporter.md#property_json_file)
 ---
 ### Methods
-* [public __construct()](../classes/PubdbBibTexImporter.md#method___construct)
-* [public startImport()](../classes/PubdbBibTexImporter.md#method_startImport)
-* [private importLiterature()](../classes/PubdbBibTexImporter.md#method_importLiterature)
-* [private insertLiterature()](../classes/PubdbBibTexImporter.md#method_insertLiterature)
-* [private checkRelationAuthor()](../classes/PubdbBibTexImporter.md#method_checkRelationAuthor)
-* [private checkRelationEditor()](../classes/PubdbBibTexImporter.md#method_checkRelationEditor)
-* [private getPersonIDFromDB()](../classes/PubdbBibTexImporter.md#method_getPersonIDFromDB)
-* [private checkRelationType()](../classes/PubdbBibTexImporter.md#method_checkRelationType)
-* [private checkRelationPublisher()](../classes/PubdbBibTexImporter.md#method_checkRelationPublisher)
-* [private getPublisherIDFromDB()](../classes/PubdbBibTexImporter.md#method_getPublisherIDFromDB)
-* [private checkRelationJournal()](../classes/PubdbBibTexImporter.md#method_checkRelationJournal)
-* [private checkRelationSeries()](../classes/PubdbBibTexImporter.md#method_checkRelationSeries)
-* [private checkRelationKeywords()](../classes/PubdbBibTexImporter.md#method_checkRelationKeywords)
-* [private formatAuthor()](../classes/PubdbBibTexImporter.md#method_formatAuthor)
-* [private updateState()](../classes/PubdbBibTexImporter.md#method_updateState)
-* [private formatMonth()](../classes/PubdbBibTexImporter.md#method_formatMonth)
-* [private formatIsbn()](../classes/PubdbBibTexImporter.md#method_formatIsbn)
-* [private removeBracketsFromString()](../classes/PubdbBibTexImporter.md#method_removeBracketsFromString)
-* [private cleanUpString()](../classes/PubdbBibTexImporter.md#method_cleanUpString)
+* [public __construct()](../PubdbBibTexImporter.md#method___construct)
+* [public startImport()](../PubdbBibTexImporter.md#method_startImport)
+* [private importLiterature()](../PubdbBibTexImporter.md#method_importLiterature)
+* [private insertLiterature()](../PubdbBibTexImporter.md#method_insertLiterature)
+* [private checkRelationAuthor()](../PubdbBibTexImporter.md#method_checkRelationAuthor)
+* [private checkRelationEditor()](../PubdbBibTexImporter.md#method_checkRelationEditor)
+* [private getPersonIDFromDB()](../PubdbBibTexImporter.md#method_getPersonIDFromDB)
+* [private checkRelationType()](../PubdbBibTexImporter.md#method_checkRelationType)
+* [private checkRelationPublisher()](../PubdbBibTexImporter.md#method_checkRelationPublisher)
+* [private getPublisherIDFromDB()](../PubdbBibTexImporter.md#method_getPublisherIDFromDB)
+* [private checkRelationJournal()](../PubdbBibTexImporter.md#method_checkRelationJournal)
+* [private checkRelationSeries()](../PubdbBibTexImporter.md#method_checkRelationSeries)
+* [private checkRelationKeywords()](../PubdbBibTexImporter.md#method_checkRelationKeywords)
+* [private formatAuthor()](../PubdbBibTexImporter.md#method_formatAuthor)
+* [private updateState()](../PubdbBibTexImporter.md#method_updateState)
+* [private formatMonth()](../PubdbBibTexImporter.md#method_formatMonth)
+* [private formatIsbn()](../PubdbBibTexImporter.md#method_formatIsbn)
+* [private removeBracketsFromString()](../PubdbBibTexImporter.md#method_removeBracketsFromString)
+* [private cleanUpString()](../PubdbBibTexImporter.md#method_cleanUpString)
 ---
 ### Details
-* File: [administrator/helpers/PubdbBibTexImporter.php](../files/administrator.helpers.PubdbBibTexImporter.md)
+* File: [administrator/helpers/PubdbBibTexImporter.php](../files/administrator.helpers.PubdbBibTexImporter)
 * Package: Default
 * Class Hierarchy:
   * \PubdbBibTexImporter
@@ -131,7 +131,7 @@ public __construct(  $file_string)
 PubdbBibTexImporter constructor.
 
 **Details:**
-* Inherited From: [\PubdbBibTexImporter](../classes/PubdbBibTexImporter.md)
+* Inherited From: [\PubdbBibTexImporter](../PubdbBibTexImporter)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -161,7 +161,7 @@ Start the import process by calling the BibTex parser
 After parsing go through the elements list and remove unnecessary fields and format fields.
 
 **Details:**
-* Inherited From: [\PubdbBibTexImporter](../classes/PubdbBibTexImporter.md)
+* Inherited From: [\PubdbBibTexImporter](../PubdbBibTexImporter)
 
 **Returns:** array
 
@@ -187,7 +187,7 @@ After chechking all relations call database insert function to insert the litera
 return an array of IDs of the imported literatures
 
 **Details:**
-* Inherited From: [\PubdbBibTexImporter](../classes/PubdbBibTexImporter.md)
+* Inherited From: [\PubdbBibTexImporter](../PubdbBibTexImporter)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -216,7 +216,7 @@ Insert the given literature to the database after reformatting all fields.
 return the id of the literature
 
 **Details:**
-* Inherited From: [\PubdbBibTexImporter](../classes/PubdbBibTexImporter.md)
+* Inherited From: [\PubdbBibTexImporter](../PubdbBibTexImporter)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -246,7 +246,7 @@ If not create new one and return the id of the new inserted author.
 Return multiple Ids as comma separated list when there are more then one author
 
 **Details:**
-* Inherited From: [\PubdbBibTexImporter](../classes/PubdbBibTexImporter.md)
+* Inherited From: [\PubdbBibTexImporter](../PubdbBibTexImporter)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -276,7 +276,7 @@ If not create new one and return the id of the new inserted person.
 Return multiple Ids as comma separated list when there are more then one author
 
 **Details:**
-* Inherited From: [\PubdbBibTexImporter](../classes/PubdbBibTexImporter.md)
+* Inherited From: [\PubdbBibTexImporter](../PubdbBibTexImporter)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -302,7 +302,7 @@ Query database to get author ids by first and last name
 create new one if none is found
 
 **Details:**
-* Inherited From: [\PubdbBibTexImporter](../classes/PubdbBibTexImporter.md)
+* Inherited From: [\PubdbBibTexImporter](../PubdbBibTexImporter)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -328,7 +328,7 @@ private checkRelationType(  $params) : mixed&amp;#124;string
 Check if literature typ exists and return id or misc id as fallback
 
 **Details:**
-* Inherited From: [\PubdbBibTexImporter](../classes/PubdbBibTexImporter.md)
+* Inherited From: [\PubdbBibTexImporter](../PubdbBibTexImporter)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -353,7 +353,7 @@ private checkRelationPublisher(  $params) : mixed&amp;#124;string
 Check if publisher already exists and return id of the exists or create new one and return the new id
 
 **Details:**
-* Inherited From: [\PubdbBibTexImporter](../classes/PubdbBibTexImporter.md)
+* Inherited From: [\PubdbBibTexImporter](../PubdbBibTexImporter)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -382,7 +382,7 @@ Check database for existing publisher or insert new one by name.
 In both cases return the id of the publisher.
 
 **Details:**
-* Inherited From: [\PubdbBibTexImporter](../classes/PubdbBibTexImporter.md)
+* Inherited From: [\PubdbBibTexImporter](../PubdbBibTexImporter)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -407,7 +407,7 @@ private checkRelationJournal(  $params) : mixed&amp;#124;string
 Check if journal already exists and return id of the exists or create new one and return the new id
 
 **Details:**
-* Inherited From: [\PubdbBibTexImporter](../classes/PubdbBibTexImporter.md)
+* Inherited From: [\PubdbBibTexImporter](../PubdbBibTexImporter)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -432,7 +432,7 @@ private checkRelationSeries(  $params) : mixed&amp;#124;string
 Check if series title already exists and return id of the exists or create new one and return the new id
 
 **Details:**
-* Inherited From: [\PubdbBibTexImporter](../classes/PubdbBibTexImporter.md)
+* Inherited From: [\PubdbBibTexImporter](../PubdbBibTexImporter)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -461,7 +461,7 @@ Check if the keywords of the literature already exist.
 If not insert a new keyword into the database and return a list of IDs.
 
 **Details:**
-* Inherited From: [\PubdbBibTexImporter](../classes/PubdbBibTexImporter.md)
+* Inherited From: [\PubdbBibTexImporter](../PubdbBibTexImporter)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -490,7 +490,7 @@ Reformat BibTex Author String, explode Author String by "and".
 Reformat Author names end remove escaping from BibTex format.
 
 **Details:**
-* Inherited From: [\PubdbBibTexImporter](../classes/PubdbBibTexImporter.md)
+* Inherited From: [\PubdbBibTexImporter](../PubdbBibTexImporter)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -520,7 +520,7 @@ Joomla! won't delete elements instead, they are changing states with this the un
 and the element ist active again
 
 **Details:**
-* Inherited From: [\PubdbBibTexImporter](../classes/PubdbBibTexImporter.md)
+* Inherited From: [\PubdbBibTexImporter](../PubdbBibTexImporter)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -546,7 +546,7 @@ private formatMonth(  $month) : String
 Format BibTex month String to numeric value jan => 1
 
 **Details:**
-* Inherited From: [\PubdbBibTexImporter](../classes/PubdbBibTexImporter.md)
+* Inherited From: [\PubdbBibTexImporter](../PubdbBibTexImporter)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -571,7 +571,7 @@ private formatIsbn(  $isbn) : string&amp;#124;array&lt;mixed,string&gt;
 Remove "-" from isbn to fit database format
 
 **Details:**
-* Inherited From: [\PubdbBibTexImporter](../classes/PubdbBibTexImporter.md)
+* Inherited From: [\PubdbBibTexImporter](../PubdbBibTexImporter)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -596,7 +596,7 @@ private removeBracketsFromString(  $string) : string
 remove BibTex standard formatting Brackets from String
 
 **Details:**
-* Inherited From: [\PubdbBibTexImporter](../classes/PubdbBibTexImporter.md)
+* Inherited From: [\PubdbBibTexImporter](../PubdbBibTexImporter)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -621,7 +621,7 @@ private cleanUpString(  $string) : string
 clean up whitespaces and replace umlauts
 
 **Details:**
-* Inherited From: [\PubdbBibTexImporter](../classes/PubdbBibTexImporter.md)
+* Inherited From: [\PubdbBibTexImporter](../PubdbBibTexImporter)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |

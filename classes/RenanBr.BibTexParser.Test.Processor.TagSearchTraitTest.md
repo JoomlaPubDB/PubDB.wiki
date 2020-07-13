@@ -1,7 +1,7 @@
 # [PubDB](../home.md)
 
 # Class: \RenanBr\BibTexParser\Test\Processor\TagSearchTraitTest
-### Namespace: [\RenanBr\BibTexParser\Test\Processor](../namespaces/RenanBr.BibTexParser.Test.Processor.md)
+### Namespace: [\RenanBr\BibTexParser\Test\Processor](../namespaces/RenanBr.BibTexParser.Test.Processor)
 ---
 ---
 ### Constants
@@ -10,13 +10,13 @@
 ### Properties
 ---
 ### Methods
-* [public testFound()](../classes/RenanBr.BibTexParser.Test.Processor.TagSearchTraitTest.md#method_testFound)
-* [public testNotFound()](../classes/RenanBr.BibTexParser.Test.Processor.TagSearchTraitTest.md#method_testNotFound)
-* [public testCaseInsensitiveMatch()](../classes/RenanBr.BibTexParser.Test.Processor.TagSearchTraitTest.md#method_testCaseInsensitiveMatch)
-* [private invokeTagSearch()](../classes/RenanBr.BibTexParser.Test.Processor.TagSearchTraitTest.md#method_invokeTagSearch)
+* [public testFound()](../RenanBr.BibTexParser.Test.Processor.TagSearchTraitTest.md#method_testFound)
+* [public testNotFound()](../RenanBr.BibTexParser.Test.Processor.TagSearchTraitTest.md#method_testNotFound)
+* [public testCaseInsensitiveMatch()](../RenanBr.BibTexParser.Test.Processor.TagSearchTraitTest.md#method_testCaseInsensitiveMatch)
+* [private invokeTagSearch()](../RenanBr.BibTexParser.Test.Processor.TagSearchTraitTest.md#method_invokeTagSearch)
 ---
 ### Details
-* File: [administrator/helpers/vendor/renanbr/bibtex-parser/tests/Processor/TagSearchTraitTest.php](../files/administrator.helpers.vendor.renanbr.bibtex-parser.tests.Processor.TagSearchTraitTest.md)
+* File: [administrator/helpers/vendor/renanbr/bibtex-parser/tests/Processor/TagSearchTraitTest.php](../files/administrator.helpers.vendor.renanbr.bibtex-parser.tests.Processor.TagSearchTraitTest)
 * Package: Default
 * Class Hierarchy: 
   * [\PHPUnit\Framework\TestCase]()
@@ -37,7 +37,7 @@ public testFound()
 ```
 
 **Details:**
-* Inherited From: [\RenanBr\BibTexParser\Test\Processor\TagSearchTraitTest](../classes/RenanBr.BibTexParser.Test.Processor.TagSearchTraitTest.md)
+* Inherited From: [\RenanBr\BibTexParser\Test\Processor\TagSearchTraitTest](../RenanBr.BibTexParser.Test.Processor.TagSearchTraitTest)
 
 
 
@@ -50,7 +50,7 @@ public testNotFound()
 ```
 
 **Details:**
-* Inherited From: [\RenanBr\BibTexParser\Test\Processor\TagSearchTraitTest](../classes/RenanBr.BibTexParser.Test.Processor.TagSearchTraitTest.md)
+* Inherited From: [\RenanBr\BibTexParser\Test\Processor\TagSearchTraitTest](../RenanBr.BibTexParser.Test.Processor.TagSearchTraitTest)
 
 
 
@@ -63,7 +63,7 @@ public testCaseInsensitiveMatch()
 ```
 
 **Details:**
-* Inherited From: [\RenanBr\BibTexParser\Test\Processor\TagSearchTraitTest](../classes/RenanBr.BibTexParser.Test.Processor.TagSearchTraitTest.md)
+* Inherited From: [\RenanBr\BibTexParser\Test\Processor\TagSearchTraitTest](../RenanBr.BibTexParser.Test.Processor.TagSearchTraitTest)
 
 
 
@@ -76,7 +76,7 @@ private invokeTagSearch(  $trait,   $needle,   $haystack)
 ```
 
 **Details:**
-* Inherited From: [\RenanBr\BibTexParser\Test\Processor\TagSearchTraitTest](../classes/RenanBr.BibTexParser.Test.Processor.TagSearchTraitTest.md)
+* Inherited From: [\RenanBr\BibTexParser\Test\Processor\TagSearchTraitTest](../RenanBr.BibTexParser.Test.Processor.TagSearchTraitTest)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |

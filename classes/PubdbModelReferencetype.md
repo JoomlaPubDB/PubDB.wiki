@@ -1,7 +1,7 @@
 # [PubDB](../home.md)
 
 # Class: \PubdbModelReferencetype
-### Namespace: [\](../namespaces/default.md)
+### Namespace: [\](../namespaces/default)
 ---
 **Summary:**
 
@@ -12,20 +12,20 @@ Pubdb model.
 * No constants found
 ---
 ### Properties
-* [public $typeAlias](../classes/PubdbModelReferencetype.md#property_typeAlias)
-* [protected $text_prefix](../classes/PubdbModelReferencetype.md#property_text_prefix)
-* [protected $item](../classes/PubdbModelReferencetype.md#property_item)
+* [public $typeAlias](../PubdbModelReferencetype.md#property_typeAlias)
+* [protected $text_prefix](../PubdbModelReferencetype.md#property_text_prefix)
+* [protected $item](../PubdbModelReferencetype.md#property_item)
 ---
 ### Methods
-* [public getTable()](../classes/PubdbModelReferencetype.md#method_getTable)
-* [public getForm()](../classes/PubdbModelReferencetype.md#method_getForm)
-* [public getItem()](../classes/PubdbModelReferencetype.md#method_getItem)
-* [public duplicate()](../classes/PubdbModelReferencetype.md#method_duplicate)
-* [protected loadFormData()](../classes/PubdbModelReferencetype.md#method_loadFormData)
-* [protected prepareTable()](../classes/PubdbModelReferencetype.md#method_prepareTable)
+* [public getTable()](../PubdbModelReferencetype.md#method_getTable)
+* [public getForm()](../PubdbModelReferencetype.md#method_getForm)
+* [public getItem()](../PubdbModelReferencetype.md#method_getItem)
+* [public duplicate()](../PubdbModelReferencetype.md#method_duplicate)
+* [protected loadFormData()](../PubdbModelReferencetype.md#method_loadFormData)
+* [protected prepareTable()](../PubdbModelReferencetype.md#method_prepareTable)
 ---
 ### Details
-* File: [administrator/models/referencetype.php](../files/administrator.models.referencetype.md)
+* File: [administrator/models/referencetype.php](../files/administrator.models.referencetype)
 * Package: Com_Pubdb
 * Class Hierarchy: 
   * [\Joomla\CMS\MVC\Model\AdminModel]()
@@ -88,7 +88,7 @@ public getTable(string  $type = &#039;Referencetype&#039;, string  $prefix = &#0
 Returns a reference to the a Table object, always creating it.
 
 **Details:**
-* Inherited From: [\PubdbModelReferencetype](../classes/PubdbModelReferencetype.md)
+* Inherited From: [\PubdbModelReferencetype](../PubdbModelReferencetype)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -115,7 +115,7 @@ public getForm(array  $data = array(), boolean  $loadData = true) : \JForm
 Method to get the record form.
 
 **Details:**
-* Inherited From: [\PubdbModelReferencetype](../classes/PubdbModelReferencetype.md)
+* Inherited From: [\PubdbModelReferencetype](../PubdbModelReferencetype)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -145,7 +145,7 @@ public getItem(integer  $pk = null) : mixed
 Method to get a single record.
 
 **Details:**
-* Inherited From: [\PubdbModelReferencetype](../classes/PubdbModelReferencetype.md)
+* Inherited From: [\PubdbModelReferencetype](../PubdbModelReferencetype)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -170,7 +170,7 @@ public duplicate(  $pks) : boolean
 Method to duplicate an Referencetype
 
 **Details:**
-* Inherited From: [\PubdbModelReferencetype](../classes/PubdbModelReferencetype.md)
+* Inherited From: [\PubdbModelReferencetype](../PubdbModelReferencetype)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -195,7 +195,7 @@ protected loadFormData() : mixed
 Method to get the data that should be injected in the form.
 
 **Details:**
-* Inherited From: [\PubdbModelReferencetype](../classes/PubdbModelReferencetype.md)
+* Inherited From: [\PubdbModelReferencetype](../PubdbModelReferencetype)
 ##### Throws:
 | Type | Description |
 | ---- | ----------- |
@@ -220,7 +220,7 @@ protected prepareTable(\JTable  $table) : void
 Prepare and sanitise the table prior to saving.
 
 **Details:**
-* Inherited From: [\PubdbModelReferencetype](../classes/PubdbModelReferencetype.md)
+* Inherited From: [\PubdbModelReferencetype](../PubdbModelReferencetype)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |

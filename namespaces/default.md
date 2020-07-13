@@ -2,134 +2,134 @@
 
 # Namespace: \
 ### Namespaces
-* [\Composer](../namespaces/Composer.md)
-* [\RenanBr](../namespaces/RenanBr.md)
+* [\Composer](../namespaces/Composer)
+* [\RenanBr](../namespaces/RenanBr)
 ### Classes
 | Name | Summary |
 | ---- | ------- |
-| [\com_pubdbInstallerScript](../classes/com_pubdbInstallerScript.md) | Updates the database structure of the component |
-| [\ComposerAutoloaderInit1522c8ab3ccf85b45a5961d4de04b6f2](../classes/ComposerAutoloaderInit1522c8ab3ccf85b45a5961d4de04b6f2.md) |  |
-| [\JFormFieldCreatedby](../classes/JFormFieldCreatedby.md) | Supports an HTML select list of categories |
-| [\JFormFieldCreatedby](../classes/JFormFieldCreatedby.md) | Supports an HTML select list of categories |
-| [\JFormFieldCustomField](../classes/JFormFieldCustomField.md) | Supports an HTML select list of categories |
-| [\JFormFieldFileMultiple](../classes/JFormFieldFileMultiple.md) | Supports an HTML select list of categories |
-| [\JFormFieldFileMultiple](../classes/JFormFieldFileMultiple.md) | Supports an HTML select list of categories |
-| [\JFormFieldForeignKey](../classes/JFormFieldForeignKey.md) | Supports a value from an external table |
-| [\JFormFieldForeignKey](../classes/JFormFieldForeignKey.md) | Supports a value from an external table |
-| [\JFormFieldModifiedby](../classes/JFormFieldModifiedby.md) | Supports an HTML select list of categories |
-| [\JFormFieldModifiedby](../classes/JFormFieldModifiedby.md) | Supports an HTML select list of categories |
-| [\JFormFieldSubmit](../classes/JFormFieldSubmit.md) | Class JFormFieldSubmit |
-| [\JFormFieldTimecreated](../classes/JFormFieldTimecreated.md) | Supports an HTML select list of categories |
-| [\JFormFieldTimecreated](../classes/JFormFieldTimecreated.md) | Supports an HTML select list of categories |
-| [\JFormFieldTimeupdated](../classes/JFormFieldTimeupdated.md) | Supports an HTML select list of categories |
-| [\JFormFieldTimeupdated](../classes/JFormFieldTimeupdated.md) | Supports an HTML select list of categories |
-| [\JFormRuleCitation](../classes/JFormRuleCitation.md) | Class JFormRuleCitation |
-| [\JFormRuleDate](../classes/JFormRuleDate.md) | Class JFormRuleDate |
-| [\JFormRuleName](../classes/JFormRuleName.md) | Class JFormRuleDate |
-| [\JHtmlListhelper](../classes/JHtmlListhelper.md) | Pubdb Listhelper. |
-| [\ModPubdbHelper](../classes/ModPubdbHelper.md) | Helper for mod_pubdb
+| [\com_pubdbInstallerScript](../com_pubdbInstallerScript) | Updates the database structure of the component |
+| [\ComposerAutoloaderInit1522c8ab3ccf85b45a5961d4de04b6f2](../ComposerAutoloaderInit1522c8ab3ccf85b45a5961d4de04b6f2) |  |
+| [\JFormFieldCreatedby](../JFormFieldCreatedby) | Supports an HTML select list of categories |
+| [\JFormFieldCreatedby](../JFormFieldCreatedby) | Supports an HTML select list of categories |
+| [\JFormFieldCustomField](../JFormFieldCustomField) | Supports an HTML select list of categories |
+| [\JFormFieldFileMultiple](../JFormFieldFileMultiple) | Supports an HTML select list of categories |
+| [\JFormFieldFileMultiple](../JFormFieldFileMultiple) | Supports an HTML select list of categories |
+| [\JFormFieldForeignKey](../JFormFieldForeignKey) | Supports a value from an external table |
+| [\JFormFieldForeignKey](../JFormFieldForeignKey) | Supports a value from an external table |
+| [\JFormFieldModifiedby](../JFormFieldModifiedby) | Supports an HTML select list of categories |
+| [\JFormFieldModifiedby](../JFormFieldModifiedby) | Supports an HTML select list of categories |
+| [\JFormFieldSubmit](../JFormFieldSubmit) | Class JFormFieldSubmit |
+| [\JFormFieldTimecreated](../JFormFieldTimecreated) | Supports an HTML select list of categories |
+| [\JFormFieldTimecreated](../JFormFieldTimecreated) | Supports an HTML select list of categories |
+| [\JFormFieldTimeupdated](../JFormFieldTimeupdated) | Supports an HTML select list of categories |
+| [\JFormFieldTimeupdated](../JFormFieldTimeupdated) | Supports an HTML select list of categories |
+| [\JFormRuleCitation](../JFormRuleCitation) | Class JFormRuleCitation |
+| [\JFormRuleDate](../JFormRuleDate) | Class JFormRuleDate |
+| [\JFormRuleName](../JFormRuleName) | Class JFormRuleDate |
+| [\JHtmlListhelper](../JHtmlListhelper) | Pubdb Listhelper. |
+| [\ModPubdbHelper](../ModPubdbHelper) | Helper for mod_pubdb
 Helper function for the PubDB component module. |
-| [\PlgSearchPubdb](../classes/PlgSearchPubdb.md) | Content search plugin. |
-| [\PubdbBibTexExporter](../classes/PubdbBibTexExporter.md) | Class PubdbBibTexExporter
+| [\PlgSearchPubdb](../PlgSearchPubdb) | Content search plugin. |
+| [\PubdbBibTexExporter](../PubdbBibTexExporter) | Class PubdbBibTexExporter
 Class to export literature in BibTeX formatting for download. |
-| [\PubdbBibTexImporter](../classes/PubdbBibTexImporter.md) | Class PubdbBibTexImporter
+| [\PubdbBibTexImporter](../PubdbBibTexImporter) | Class PubdbBibTexImporter
 Class to import BibTex files to the database. For the parsing process of the BibTex format a external library is used. |
-| [\PubdbController](../classes/PubdbController.md) | Class PubdbController |
-| [\PubdbController](../classes/PubdbController.md) |  |
-| [\PubdbControllerBlock](../classes/PubdbControllerBlock.md) | Block controller class. |
-| [\PubdbControllerBlocks](../classes/PubdbControllerBlocks.md) | Blocks list controller class. |
-| [\PubdbControllerCitationstyle](../classes/PubdbControllerCitationstyle.md) | Citationstyle controller class. |
-| [\PubdbControllerCitationstyles](../classes/PubdbControllerCitationstyles.md) | Citationstyles list controller class. |
-| [\PubdbControllerImporter](../classes/PubdbControllerImporter.md) | Importer controller class. |
-| [\PubdbControllerKeyword](../classes/PubdbControllerKeyword.md) | Keyword controller class. |
-| [\PubdbControllerKeywords](../classes/PubdbControllerKeywords.md) | Keywords list controller class. |
-| [\PubdbControllerLiterature](../classes/PubdbControllerLiterature.md) | Literature controller class. |
-| [\PubdbControllerLiteratures](../classes/PubdbControllerLiteratures.md) | Literatures list controller class. |
-| [\PubdbControllerPeople](../classes/PubdbControllerPeople.md) | People list controller class. |
-| [\PubdbControllerPeriodical](../classes/PubdbControllerPeriodical.md) | Periodical controller class. |
-| [\PubdbControllerPeriodicals](../classes/PubdbControllerPeriodicals.md) | Periodicals list controller class. |
-| [\PubdbControllerPerson](../classes/PubdbControllerPerson.md) | Person controller class. |
-| [\PubdbControllerPublicationlists](../classes/PubdbControllerPublicationlists.md) | Publicationlists list controller class. |
-| [\PubdbControllerPublisher](../classes/PubdbControllerPublisher.md) | Publisher controller class. |
-| [\PubdbControllerPublishers](../classes/PubdbControllerPublishers.md) | Publishers list controller class. |
-| [\PubdbControllerReferencetype](../classes/PubdbControllerReferencetype.md) | Referencetype controller class. |
-| [\PubdbControllerReferencetypes](../classes/PubdbControllerReferencetypes.md) | Referencetypes list controller class. |
-| [\PubdbControllerSeries_title](../classes/PubdbControllerSeries_title.md) | Series_title controller class. |
-| [\PubdbControllerSeries_titles](../classes/PubdbControllerSeries_titles.md) | Series_titles list controller class. |
-| [\PubdbHelper](../classes/PubdbHelper.md) | Pubdb helper. |
-| [\PubdbHelpersPubdb](../classes/PubdbHelpersPubdb.md) | Class PubdbFrontendHelper |
-| [\PubdbLiteraturesCitation](../classes/PubdbLiteraturesCitation.md) | Class PubdbLiteraturesCitation |
-| [\PubdbModelBlock](../classes/PubdbModelBlock.md) | Pubdb model. |
-| [\PubdbModelBlocks](../classes/PubdbModelBlocks.md) | Methods supporting a list of Pubdb records. |
-| [\PubdbModelCitationstyle](../classes/PubdbModelCitationstyle.md) | Pubdb model. |
-| [\PubdbModelCitationstyle](../classes/PubdbModelCitationstyle.md) | Pubdb model. |
-| [\PubdbModelCitationstyleForm](../classes/PubdbModelCitationstyleForm.md) | Pubdb model. |
-| [\PubdbModelCitationstyles](../classes/PubdbModelCitationstyles.md) | Methods supporting a list of Pubdb records. |
-| [\PubdbModelCitationstyles](../classes/PubdbModelCitationstyles.md) | Methods supporting a list of Pubdb records. |
-| [\PubdbModelImporter](../classes/PubdbModelImporter.md) | Pubdb model. |
-| [\PubdbModelKeyword](../classes/PubdbModelKeyword.md) | Pubdb model. |
-| [\PubdbModelKeywords](../classes/PubdbModelKeywords.md) | Methods supporting a list of Pubdb records. |
-| [\PubdbModelLiterature](../classes/PubdbModelLiterature.md) | Pubdb model. |
-| [\PubdbModelLiterature](../classes/PubdbModelLiterature.md) | Pubdb model. |
-| [\PubdbModelLiteratures](../classes/PubdbModelLiteratures.md) | Methods supporting a list of Pubdb records. |
-| [\PubdbModelLiteratures](../classes/PubdbModelLiteratures.md) | Methods supporting a list of Pubdb records. |
-| [\PubdbModelPeople](../classes/PubdbModelPeople.md) | Methods supporting a list of Pubdb records. |
-| [\PubdbModelPeople](../classes/PubdbModelPeople.md) | Methods supporting a list of Pubdb records. |
-| [\PubdbModelPeriodical](../classes/PubdbModelPeriodical.md) | Pubdb model. |
-| [\PubdbModelPeriodical](../classes/PubdbModelPeriodical.md) | Pubdb model. |
-| [\PubdbModelPeriodicals](../classes/PubdbModelPeriodicals.md) | Methods supporting a list of Pubdb records. |
-| [\PubdbModelPeriodicals](../classes/PubdbModelPeriodicals.md) | Methods supporting a list of Pubdb records. |
-| [\PubdbModelPerson](../classes/PubdbModelPerson.md) | Pubdb model. |
-| [\PubdbModelPerson](../classes/PubdbModelPerson.md) | Pubdb model. |
-| [\PubdbModelPublicationlists](../classes/PubdbModelPublicationlists.md) | Methods supporting a list of Pubdb records. |
-| [\PubdbModelPublisher](../classes/PubdbModelPublisher.md) | Pubdb model. |
-| [\PubdbModelPublisher](../classes/PubdbModelPublisher.md) | Pubdb model. |
-| [\PubdbModelPublishers](../classes/PubdbModelPublishers.md) | Methods supporting a list of Pubdb records. |
-| [\PubdbModelPublishers](../classes/PubdbModelPublishers.md) | Methods supporting a list of Pubdb records. |
-| [\PubdbModelReferencetype](../classes/PubdbModelReferencetype.md) | Pubdb model. |
-| [\PubdbModelReferencetypes](../classes/PubdbModelReferencetypes.md) | Methods supporting a list of Pubdb records. |
-| [\PubdbModelSeries_title](../classes/PubdbModelSeries_title.md) | Pubdb model. |
-| [\PubdbModelSeries_title](../classes/PubdbModelSeries_title.md) | Pubdb model. |
-| [\PubdbModelSeries_titles](../classes/PubdbModelSeries_titles.md) | Methods supporting a list of Pubdb records. |
-| [\PubdbModelSeries_titles](../classes/PubdbModelSeries_titles.md) | Methods supporting a list of Pubdb records. |
-| [\PubdbRouter](../classes/PubdbRouter.md) | Class PubdbRouter |
-| [\PubdbTableblock](../classes/PubdbTableblock.md) | block Table class |
-| [\PubdbTablecitationstyle](../classes/PubdbTablecitationstyle.md) | citationstyle Table class |
-| [\PubdbTablekeyword](../classes/PubdbTablekeyword.md) | keyword Table class |
-| [\PubdbTableliterature](../classes/PubdbTableliterature.md) | literature Table class |
-| [\PubdbTableperiodical](../classes/PubdbTableperiodical.md) | periodical Table class |
-| [\PubdbTableperson](../classes/PubdbTableperson.md) | person Table class |
-| [\PubdbTablepublisher](../classes/PubdbTablepublisher.md) | publisher Table class |
-| [\PubdbTablereferencetype](../classes/PubdbTablereferencetype.md) | referencetype Table class |
-| [\PubdbTableseries_title](../classes/PubdbTableseries_title.md) | series_title Table class |
-| [\PubdbViewBlock](../classes/PubdbViewBlock.md) | View to edit |
-| [\PubdbViewBlocks](../classes/PubdbViewBlocks.md) | View class for a list of Pubdb. |
-| [\PubdbViewCitationstyle](../classes/PubdbViewCitationstyle.md) | View to edit |
-| [\PubdbViewCitationstyles](../classes/PubdbViewCitationstyles.md) | View class for a list of Pubdb. |
-| [\PubdbViewImporter](../classes/PubdbViewImporter.md) | View to edit |
-| [\PubdbViewImporter](../classes/PubdbViewImporter.md) |  |
-| [\PubdbViewKeyword](../classes/PubdbViewKeyword.md) | View to edit |
-| [\PubdbViewKeywords](../classes/PubdbViewKeywords.md) | View class for a list of Pubdb. |
-| [\PubdbViewLiterature](../classes/PubdbViewLiterature.md) | View to edit |
-| [\PubdbViewLiterature](../classes/PubdbViewLiterature.md) | View to edit |
-| [\PubdbViewLiteratures](../classes/PubdbViewLiteratures.md) | View class for a list of Pubdb. |
-| [\PubdbViewPeople](../classes/PubdbViewPeople.md) | View class for a list of Pubdb. |
-| [\PubdbViewPeriodical](../classes/PubdbViewPeriodical.md) | View to edit |
-| [\PubdbViewPeriodical](../classes/PubdbViewPeriodical.md) | View to edit |
-| [\PubdbViewPeriodicals](../classes/PubdbViewPeriodicals.md) | View class for a list of Pubdb. |
-| [\PubdbViewPerson](../classes/PubdbViewPerson.md) | View to edit |
-| [\PubdbViewPerson](../classes/PubdbViewPerson.md) | View to edit |
-| [\PubdbViewPublicationlists](../classes/PubdbViewPublicationlists.md) | View class for a list of Pubdb. |
-| [\PubdbViewPublicationlists](../classes/PubdbViewPublicationlists.md) | Class PubdbViewPublicationlists
+| [\PubdbController](../PubdbController) | Class PubdbController |
+| [\PubdbController](../PubdbController) |  |
+| [\PubdbControllerBlock](../PubdbControllerBlock) | Block controller class. |
+| [\PubdbControllerBlocks](../PubdbControllerBlocks) | Blocks list controller class. |
+| [\PubdbControllerCitationstyle](../PubdbControllerCitationstyle) | Citationstyle controller class. |
+| [\PubdbControllerCitationstyles](../PubdbControllerCitationstyles) | Citationstyles list controller class. |
+| [\PubdbControllerImporter](../PubdbControllerImporter) | Importer controller class. |
+| [\PubdbControllerKeyword](../PubdbControllerKeyword) | Keyword controller class. |
+| [\PubdbControllerKeywords](../PubdbControllerKeywords) | Keywords list controller class. |
+| [\PubdbControllerLiterature](../PubdbControllerLiterature) | Literature controller class. |
+| [\PubdbControllerLiteratures](../PubdbControllerLiteratures) | Literatures list controller class. |
+| [\PubdbControllerPeople](../PubdbControllerPeople) | People list controller class. |
+| [\PubdbControllerPeriodical](../PubdbControllerPeriodical) | Periodical controller class. |
+| [\PubdbControllerPeriodicals](../PubdbControllerPeriodicals) | Periodicals list controller class. |
+| [\PubdbControllerPerson](../PubdbControllerPerson) | Person controller class. |
+| [\PubdbControllerPublicationlists](../PubdbControllerPublicationlists) | Publicationlists list controller class. |
+| [\PubdbControllerPublisher](../PubdbControllerPublisher) | Publisher controller class. |
+| [\PubdbControllerPublishers](../PubdbControllerPublishers) | Publishers list controller class. |
+| [\PubdbControllerReferencetype](../PubdbControllerReferencetype) | Referencetype controller class. |
+| [\PubdbControllerReferencetypes](../PubdbControllerReferencetypes) | Referencetypes list controller class. |
+| [\PubdbControllerSeries_title](../PubdbControllerSeries_title) | Series_title controller class. |
+| [\PubdbControllerSeries_titles](../PubdbControllerSeries_titles) | Series_titles list controller class. |
+| [\PubdbHelper](../PubdbHelper) | Pubdb helper. |
+| [\PubdbHelpersPubdb](../PubdbHelpersPubdb) | Class PubdbFrontendHelper |
+| [\PubdbLiteraturesCitation](../PubdbLiteraturesCitation) | Class PubdbLiteraturesCitation |
+| [\PubdbModelBlock](../PubdbModelBlock) | Pubdb model. |
+| [\PubdbModelBlocks](../PubdbModelBlocks) | Methods supporting a list of Pubdb records. |
+| [\PubdbModelCitationstyle](../PubdbModelCitationstyle) | Pubdb model. |
+| [\PubdbModelCitationstyle](../PubdbModelCitationstyle) | Pubdb model. |
+| [\PubdbModelCitationstyleForm](../PubdbModelCitationstyleForm) | Pubdb model. |
+| [\PubdbModelCitationstyles](../PubdbModelCitationstyles) | Methods supporting a list of Pubdb records. |
+| [\PubdbModelCitationstyles](../PubdbModelCitationstyles) | Methods supporting a list of Pubdb records. |
+| [\PubdbModelImporter](../PubdbModelImporter) | Pubdb model. |
+| [\PubdbModelKeyword](../PubdbModelKeyword) | Pubdb model. |
+| [\PubdbModelKeywords](../PubdbModelKeywords) | Methods supporting a list of Pubdb records. |
+| [\PubdbModelLiterature](../PubdbModelLiterature) | Pubdb model. |
+| [\PubdbModelLiterature](../PubdbModelLiterature) | Pubdb model. |
+| [\PubdbModelLiteratures](../PubdbModelLiteratures) | Methods supporting a list of Pubdb records. |
+| [\PubdbModelLiteratures](../PubdbModelLiteratures) | Methods supporting a list of Pubdb records. |
+| [\PubdbModelPeople](../PubdbModelPeople) | Methods supporting a list of Pubdb records. |
+| [\PubdbModelPeople](../PubdbModelPeople) | Methods supporting a list of Pubdb records. |
+| [\PubdbModelPeriodical](../PubdbModelPeriodical) | Pubdb model. |
+| [\PubdbModelPeriodical](../PubdbModelPeriodical) | Pubdb model. |
+| [\PubdbModelPeriodicals](../PubdbModelPeriodicals) | Methods supporting a list of Pubdb records. |
+| [\PubdbModelPeriodicals](../PubdbModelPeriodicals) | Methods supporting a list of Pubdb records. |
+| [\PubdbModelPerson](../PubdbModelPerson) | Pubdb model. |
+| [\PubdbModelPerson](../PubdbModelPerson) | Pubdb model. |
+| [\PubdbModelPublicationlists](../PubdbModelPublicationlists) | Methods supporting a list of Pubdb records. |
+| [\PubdbModelPublisher](../PubdbModelPublisher) | Pubdb model. |
+| [\PubdbModelPublisher](../PubdbModelPublisher) | Pubdb model. |
+| [\PubdbModelPublishers](../PubdbModelPublishers) | Methods supporting a list of Pubdb records. |
+| [\PubdbModelPublishers](../PubdbModelPublishers) | Methods supporting a list of Pubdb records. |
+| [\PubdbModelReferencetype](../PubdbModelReferencetype) | Pubdb model. |
+| [\PubdbModelReferencetypes](../PubdbModelReferencetypes) | Methods supporting a list of Pubdb records. |
+| [\PubdbModelSeries_title](../PubdbModelSeries_title) | Pubdb model. |
+| [\PubdbModelSeries_title](../PubdbModelSeries_title) | Pubdb model. |
+| [\PubdbModelSeries_titles](../PubdbModelSeries_titles) | Methods supporting a list of Pubdb records. |
+| [\PubdbModelSeries_titles](../PubdbModelSeries_titles) | Methods supporting a list of Pubdb records. |
+| [\PubdbRouter](../PubdbRouter) | Class PubdbRouter |
+| [\PubdbTableblock](../PubdbTableblock) | block Table class |
+| [\PubdbTablecitationstyle](../PubdbTablecitationstyle) | citationstyle Table class |
+| [\PubdbTablekeyword](../PubdbTablekeyword) | keyword Table class |
+| [\PubdbTableliterature](../PubdbTableliterature) | literature Table class |
+| [\PubdbTableperiodical](../PubdbTableperiodical) | periodical Table class |
+| [\PubdbTableperson](../PubdbTableperson) | person Table class |
+| [\PubdbTablepublisher](../PubdbTablepublisher) | publisher Table class |
+| [\PubdbTablereferencetype](../PubdbTablereferencetype) | referencetype Table class |
+| [\PubdbTableseries_title](../PubdbTableseries_title) | series_title Table class |
+| [\PubdbViewBlock](../PubdbViewBlock) | View to edit |
+| [\PubdbViewBlocks](../PubdbViewBlocks) | View class for a list of Pubdb. |
+| [\PubdbViewCitationstyle](../PubdbViewCitationstyle) | View to edit |
+| [\PubdbViewCitationstyles](../PubdbViewCitationstyles) | View class for a list of Pubdb. |
+| [\PubdbViewImporter](../PubdbViewImporter) | View to edit |
+| [\PubdbViewImporter](../PubdbViewImporter) |  |
+| [\PubdbViewKeyword](../PubdbViewKeyword) | View to edit |
+| [\PubdbViewKeywords](../PubdbViewKeywords) | View class for a list of Pubdb. |
+| [\PubdbViewLiterature](../PubdbViewLiterature) | View to edit |
+| [\PubdbViewLiterature](../PubdbViewLiterature) | View to edit |
+| [\PubdbViewLiteratures](../PubdbViewLiteratures) | View class for a list of Pubdb. |
+| [\PubdbViewPeople](../PubdbViewPeople) | View class for a list of Pubdb. |
+| [\PubdbViewPeriodical](../PubdbViewPeriodical) | View to edit |
+| [\PubdbViewPeriodical](../PubdbViewPeriodical) | View to edit |
+| [\PubdbViewPeriodicals](../PubdbViewPeriodicals) | View class for a list of Pubdb. |
+| [\PubdbViewPerson](../PubdbViewPerson) | View to edit |
+| [\PubdbViewPerson](../PubdbViewPerson) | View to edit |
+| [\PubdbViewPublicationlists](../PubdbViewPublicationlists) | View class for a list of Pubdb. |
+| [\PubdbViewPublicationlists](../PubdbViewPublicationlists) | Class PubdbViewPublicationlists
 Used to enable downloading the publication list as BibTex file. |
-| [\PubdbViewPublisher](../classes/PubdbViewPublisher.md) | View to edit |
-| [\PubdbViewPublisher](../classes/PubdbViewPublisher.md) | View to edit |
-| [\PubdbViewPublishers](../classes/PubdbViewPublishers.md) | View class for a list of Pubdb. |
-| [\PubdbViewReferencetype](../classes/PubdbViewReferencetype.md) | View to edit |
-| [\PubdbViewReferencetypes](../classes/PubdbViewReferencetypes.md) | View class for a list of Pubdb. |
-| [\PubdbViewSeries_title](../classes/PubdbViewSeries_title.md) | View to edit |
-| [\PubdbViewSeries_title](../classes/PubdbViewSeries_title.md) | View to edit |
-| [\PubdbViewSeries_titles](../classes/PubdbViewSeries_titles.md) | View class for a list of Pubdb. |
+| [\PubdbViewPublisher](../PubdbViewPublisher) | View to edit |
+| [\PubdbViewPublisher](../PubdbViewPublisher) | View to edit |
+| [\PubdbViewPublishers](../PubdbViewPublishers) | View class for a list of Pubdb. |
+| [\PubdbViewReferencetype](../PubdbViewReferencetype) | View to edit |
+| [\PubdbViewReferencetypes](../PubdbViewReferencetypes) | View class for a list of Pubdb. |
+| [\PubdbViewSeries_title](../PubdbViewSeries_title) | View to edit |
+| [\PubdbViewSeries_title](../PubdbViewSeries_title) | View to edit |
+| [\PubdbViewSeries_titles](../PubdbViewSeries_titles) | View class for a list of Pubdb. |
 ### Constants
 <a name="constant_MODIFIED" class="anchor"></a>
 ###### MODIFIED
@@ -164,7 +164,7 @@ NOT_MODIFIED = 2
 Multidimensional sort function to sort by column value from array
 
 **Details:**
-* File: [site/views/publicationlists/tmpl/default.php](../files/site.views.publicationlists.tmpl.default.md)
+* File: [site/views/publicationlists/tmpl/default.php](../files/site.views.publicationlists.tmpl.default)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -192,7 +192,7 @@ Multidimensional sort function to sort by column value from array
 Multidimensional sort function to sort by column value from array
 
 **Details:**
-* File: [modules/mod_pubdb/tmpl/list.php](../files/modules.mod_pubdb.tmpl.list.md)
+* File: [modules/mod_pubdb/tmpl/list.php](../files/modules.mod_pubdb.tmpl.list)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |

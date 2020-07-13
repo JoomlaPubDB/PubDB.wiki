@@ -1,7 +1,7 @@
 # [PubDB](../home.md)
 
 # Class: \PubdbModelSeries_titles
-### Namespace: [\](../namespaces/default.md)
+### Namespace: [\](../namespaces/default)
 ---
 **Summary:**
 
@@ -14,14 +14,14 @@ Methods supporting a list of Pubdb records.
 ### Properties
 ---
 ### Methods
-* [public __construct()](../classes/PubdbModelSeries_titles.md#method___construct)
-* [public getItems()](../classes/PubdbModelSeries_titles.md#method_getItems)
-* [protected populateState()](../classes/PubdbModelSeries_titles.md#method_populateState)
-* [protected getStoreId()](../classes/PubdbModelSeries_titles.md#method_getStoreId)
-* [protected getListQuery()](../classes/PubdbModelSeries_titles.md#method_getListQuery)
+* [public __construct()](../PubdbModelSeries_titles.md#method___construct)
+* [public getItems()](../PubdbModelSeries_titles.md#method_getItems)
+* [protected populateState()](../PubdbModelSeries_titles.md#method_populateState)
+* [protected getStoreId()](../PubdbModelSeries_titles.md#method_getStoreId)
+* [protected getListQuery()](../PubdbModelSeries_titles.md#method_getListQuery)
 ---
 ### Details
-* File: [administrator/models/series_titles.php](../files/administrator.models.series_titles.md)
+* File: [administrator/models/series_titles.php](../files/administrator.models.series_titles)
 * Package: Com_Pubdb
 * Class Hierarchy: 
   * [\Joomla\CMS\MVC\Model\ListModel]()
@@ -46,7 +46,7 @@ public __construct(array  $config = array())
 Constructor.
 
 **Details:**
-* Inherited From: [\PubdbModelSeries_titles](../classes/PubdbModelSeries_titles.md)
+* Inherited From: [\PubdbModelSeries_titles](../PubdbModelSeries_titles)
 * See Also:
  * [\JController]()
 ##### Parameters:
@@ -73,7 +73,7 @@ public getItems() : mixed
 Get an array of data items
 
 **Details:**
-* Inherited From: [\PubdbModelSeries_titles](../classes/PubdbModelSeries_titles.md)
+* Inherited From: [\PubdbModelSeries_titles](../PubdbModelSeries_titles)
 
 **Returns:** mixed - Array of data items on success, false on failure.
 
@@ -94,7 +94,7 @@ Method to auto-populate the model state.
 Note. Calling getState in this method will result in recursion.
 
 **Details:**
-* Inherited From: [\PubdbModelSeries_titles](../classes/PubdbModelSeries_titles.md)
+* Inherited From: [\PubdbModelSeries_titles](../PubdbModelSeries_titles)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -126,7 +126,7 @@ different modules that might need different sets of data or different
 ordering requirements.
 
 **Details:**
-* Inherited From: [\PubdbModelSeries_titles](../classes/PubdbModelSeries_titles.md)
+* Inherited From: [\PubdbModelSeries_titles](../PubdbModelSeries_titles)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -151,7 +151,7 @@ protected getListQuery() : \JDatabaseQuery
 Build an SQL query to load the list data.
 
 **Details:**
-* Inherited From: [\PubdbModelSeries_titles](../classes/PubdbModelSeries_titles.md)
+* Inherited From: [\PubdbModelSeries_titles](../PubdbModelSeries_titles)
 
 **Returns:** \JDatabaseQuery
 

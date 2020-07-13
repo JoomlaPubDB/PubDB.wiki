@@ -1,7 +1,7 @@
 # [PubDB](../home.md)
 
 # Class: \PubdbViewLiteratures
-### Namespace: [\](../namespaces/default.md)
+### Namespace: [\](../namespaces/default)
 ---
 **Summary:**
 
@@ -12,18 +12,18 @@ View class for a list of Pubdb.
 * No constants found
 ---
 ### Properties
-* [protected $items](../classes/PubdbViewLiteratures.md#property_items)
-* [protected $pagination](../classes/PubdbViewLiteratures.md#property_pagination)
-* [protected $state](../classes/PubdbViewLiteratures.md#property_state)
+* [protected $items](../PubdbViewLiteratures.md#property_items)
+* [protected $pagination](../PubdbViewLiteratures.md#property_pagination)
+* [protected $state](../PubdbViewLiteratures.md#property_state)
 ---
 ### Methods
-* [public display()](../classes/PubdbViewLiteratures.md#method_display)
-* [public getState()](../classes/PubdbViewLiteratures.md#method_getState)
-* [protected addToolbar()](../classes/PubdbViewLiteratures.md#method_addToolbar)
-* [protected getSortFields()](../classes/PubdbViewLiteratures.md#method_getSortFields)
+* [public display()](../PubdbViewLiteratures.md#method_display)
+* [public getState()](../PubdbViewLiteratures.md#method_getState)
+* [protected addToolbar()](../PubdbViewLiteratures.md#method_addToolbar)
+* [protected getSortFields()](../PubdbViewLiteratures.md#method_getSortFields)
 ---
 ### Details
-* File: [administrator/views/literatures/view.html.php](../files/administrator.views.literatures.view.html.md)
+* File: [administrator/views/literatures/view.html.php](../files/administrator.views.literatures.view.html)
 * Package: Com_Pubdb
 * Class Hierarchy: 
   * [\Joomla\CMS\MVC\View\HtmlView]()
@@ -74,7 +74,7 @@ public display(string  $tpl = null) : void
 Display the view
 
 **Details:**
-* Inherited From: [\PubdbViewLiteratures](../classes/PubdbViewLiteratures.md)
+* Inherited From: [\PubdbViewLiteratures](../PubdbViewLiteratures)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -99,7 +99,7 @@ public getState(mixed  $state) : boolean
 Check if state is set
 
 **Details:**
-* Inherited From: [\PubdbViewLiteratures](../classes/PubdbViewLiteratures.md)
+* Inherited From: [\PubdbViewLiteratures](../PubdbViewLiteratures)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -120,7 +120,7 @@ protected addToolbar() : void
 Add the page title and toolbar.
 
 **Details:**
-* Inherited From: [\PubdbViewLiteratures](../classes/PubdbViewLiteratures.md)
+* Inherited From: [\PubdbViewLiteratures](../PubdbViewLiteratures)
 
 **Returns:** void
 
@@ -141,7 +141,7 @@ protected getSortFields() : void
 Method to order fields
 
 **Details:**
-* Inherited From: [\PubdbViewLiteratures](../classes/PubdbViewLiteratures.md)
+* Inherited From: [\PubdbViewLiteratures](../PubdbViewLiteratures)
 
 **Returns:** void
 

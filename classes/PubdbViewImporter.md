@@ -1,7 +1,7 @@
 # [PubDB](../home.md)
 
 # Class: \PubdbViewImporter
-### Namespace: [\](../namespaces/default.md)
+### Namespace: [\](../namespaces/default)
 ---
 **Summary:**
 
@@ -12,15 +12,15 @@ View to edit
 * No constants found
 ---
 ### Properties
-* [protected $state](../classes/PubdbViewImporter.md#property_state)
-* [protected $item](../classes/PubdbViewImporter.md#property_item)
-* [protected $form](../classes/PubdbViewImporter.md#property_form)
+* [protected $state](../PubdbViewImporter.md#property_state)
+* [protected $item](../PubdbViewImporter.md#property_item)
+* [protected $form](../PubdbViewImporter.md#property_form)
 ---
 ### Methods
-* [public display()](../classes/PubdbViewImporter.md#method_display)
+* [public display()](../PubdbViewImporter.md#method_display)
 ---
 ### Details
-* File: [administrator/views/importer/view.html.php](../files/administrator.views.importer.view.html.md)
+* File: [administrator/views/importer/view.html.php](../files/administrator.views.importer.view.html)
 * Package: Com_Pubdb
 * Class Hierarchy: 
   * [\JViewLegacy]()
@@ -71,7 +71,7 @@ public display(string  $tpl = null) : void
 Display the view
 
 **Details:**
-* Inherited From: [\PubdbViewImporter](../classes/PubdbViewImporter.md)
+* Inherited From: [\PubdbViewImporter](../PubdbViewImporter)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |

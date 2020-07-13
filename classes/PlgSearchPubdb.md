@@ -1,7 +1,7 @@
 # [PubDB](../home.md)
 
 # Class: \PlgSearchPubdb
-### Namespace: [\](../namespaces/default.md)
+### Namespace: [\](../namespaces/default)
 ---
 **Summary:**
 
@@ -14,11 +14,11 @@ Content search plugin.
 ### Properties
 ---
 ### Methods
-* [public onContentSearchAreas()](../classes/PlgSearchPubdb.md#method_onContentSearchAreas)
-* [public onContentSearch()](../classes/PlgSearchPubdb.md#method_onContentSearch)
+* [public onContentSearchAreas()](../PlgSearchPubdb.md#method_onContentSearchAreas)
+* [public onContentSearch()](../PlgSearchPubdb.md#method_onContentSearch)
 ---
 ### Details
-* File: [plugins/search/pubdb/pubdb.php](../files/plugins.search.pubdb.pubdb.md)
+* File: [plugins/search/pubdb/pubdb.php](../files/plugins.search.pubdb.pubdb)
 * Package: Joomla.Plugin\Search.content
 * Class Hierarchy: 
   * [\Joomla\CMS\Plugin\CMSPlugin]()
@@ -43,7 +43,7 @@ public onContentSearchAreas() : array
 Determine areas searchable by this plugin.
 
 **Details:**
-* Inherited From: [\PlgSearchPubdb](../classes/PlgSearchPubdb.md)
+* Inherited From: [\PlgSearchPubdb](../PlgSearchPubdb)
 
 **Returns:** array - An array of search areas.
 
@@ -69,7 +69,7 @@ The SQL must return the following fields that are used in a common display
 routine: href, title, section, created, text, browsernav.
 
 **Details:**
-* Inherited From: [\PlgSearchPubdb](../classes/PlgSearchPubdb.md)
+* Inherited From: [\PlgSearchPubdb](../PlgSearchPubdb)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |

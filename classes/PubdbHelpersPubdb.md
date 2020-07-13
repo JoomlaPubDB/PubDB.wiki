@@ -1,7 +1,7 @@
 # [PubDB](../home.md)
 
 # Class: \PubdbHelpersPubdb
-### Namespace: [\](../namespaces/default.md)
+### Namespace: [\](../namespaces/default)
 ---
 **Summary:**
 
@@ -14,12 +14,12 @@ Class PubdbFrontendHelper
 ### Properties
 ---
 ### Methods
-* [public getModel()](../classes/PubdbHelpersPubdb.md#method_getModel)
-* [public getFiles()](../classes/PubdbHelpersPubdb.md#method_getFiles)
-* [public canUserEdit()](../classes/PubdbHelpersPubdb.md#method_canUserEdit)
+* [public getModel()](../PubdbHelpersPubdb.md#method_getModel)
+* [public getFiles()](../PubdbHelpersPubdb.md#method_getFiles)
+* [public canUserEdit()](../PubdbHelpersPubdb.md#method_canUserEdit)
 ---
 ### Details
-* File: [site/helpers/pubdb.php](../files/site.helpers.pubdb.md)
+* File: [site/helpers/pubdb.php](../files/site.helpers.pubdb)
 * Package: Com_Pubdb
 * Class Hierarchy:
   * \PubdbHelpersPubdb
@@ -43,7 +43,7 @@ Static public getModel(string  $name) : null&amp;#124;object
 Get an instance of the named model
 
 **Details:**
-* Inherited From: [\PubdbHelpersPubdb](../classes/PubdbHelpersPubdb.md)
+* Inherited From: [\PubdbHelpersPubdb](../PubdbHelpersPubdb)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -64,7 +64,7 @@ Static public getFiles(integer  $pk, string  $table, string  $field) : array
 Gets the files attached to an item
 
 **Details:**
-* Inherited From: [\PubdbHelpersPubdb](../classes/PubdbHelpersPubdb.md)
+* Inherited From: [\PubdbHelpersPubdb](../PubdbHelpersPubdb)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -87,7 +87,7 @@ Static public canUserEdit(mixed  $item) : boolean
 Gets the edit permission for an user
 
 **Details:**
-* Inherited From: [\PubdbHelpersPubdb](../classes/PubdbHelpersPubdb.md)
+* Inherited From: [\PubdbHelpersPubdb](../PubdbHelpersPubdb)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |

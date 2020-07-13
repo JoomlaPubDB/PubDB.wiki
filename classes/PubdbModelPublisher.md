@@ -1,7 +1,7 @@
 # [PubDB](../home.md)
 
 # Class: \PubdbModelPublisher
-### Namespace: [\](../namespaces/default.md)
+### Namespace: [\](../namespaces/default)
 ---
 **Summary:**
 
@@ -12,20 +12,20 @@ Pubdb model.
 * No constants found
 ---
 ### Properties
-* [public $typeAlias](../classes/PubdbModelPublisher.md#property_typeAlias)
-* [protected $text_prefix](../classes/PubdbModelPublisher.md#property_text_prefix)
-* [protected $item](../classes/PubdbModelPublisher.md#property_item)
+* [public $typeAlias](../PubdbModelPublisher.md#property_typeAlias)
+* [protected $text_prefix](../PubdbModelPublisher.md#property_text_prefix)
+* [protected $item](../PubdbModelPublisher.md#property_item)
 ---
 ### Methods
-* [public getTable()](../classes/PubdbModelPublisher.md#method_getTable)
-* [public getForm()](../classes/PubdbModelPublisher.md#method_getForm)
-* [public getItem()](../classes/PubdbModelPublisher.md#method_getItem)
-* [public duplicate()](../classes/PubdbModelPublisher.md#method_duplicate)
-* [protected loadFormData()](../classes/PubdbModelPublisher.md#method_loadFormData)
-* [protected prepareTable()](../classes/PubdbModelPublisher.md#method_prepareTable)
+* [public getTable()](../PubdbModelPublisher.md#method_getTable)
+* [public getForm()](../PubdbModelPublisher.md#method_getForm)
+* [public getItem()](../PubdbModelPublisher.md#method_getItem)
+* [public duplicate()](../PubdbModelPublisher.md#method_duplicate)
+* [protected loadFormData()](../PubdbModelPublisher.md#method_loadFormData)
+* [protected prepareTable()](../PubdbModelPublisher.md#method_prepareTable)
 ---
 ### Details
-* File: [administrator/models/publisher.php](../files/administrator.models.publisher.md)
+* File: [administrator/models/publisher.php](../files/administrator.models.publisher)
 * Package: Com_Pubdb
 * Class Hierarchy: 
   * [\Joomla\CMS\MVC\Model\AdminModel]()
@@ -88,7 +88,7 @@ public getTable(string  $type = &#039;Publisher&#039;, string  $prefix = &#039;P
 Returns a reference to the a Table object, always creating it.
 
 **Details:**
-* Inherited From: [\PubdbModelPublisher](../classes/PubdbModelPublisher.md)
+* Inherited From: [\PubdbModelPublisher](../PubdbModelPublisher)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -115,7 +115,7 @@ public getForm(array  $data = array(), boolean  $loadData = true) : \JForm
 Method to get the record form.
 
 **Details:**
-* Inherited From: [\PubdbModelPublisher](../classes/PubdbModelPublisher.md)
+* Inherited From: [\PubdbModelPublisher](../PubdbModelPublisher)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -145,7 +145,7 @@ public getItem(integer  $pk = null) : mixed
 Method to get a single record.
 
 **Details:**
-* Inherited From: [\PubdbModelPublisher](../classes/PubdbModelPublisher.md)
+* Inherited From: [\PubdbModelPublisher](../PubdbModelPublisher)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -170,7 +170,7 @@ public duplicate(  $pks) : boolean
 Method to duplicate an Publisher
 
 **Details:**
-* Inherited From: [\PubdbModelPublisher](../classes/PubdbModelPublisher.md)
+* Inherited From: [\PubdbModelPublisher](../PubdbModelPublisher)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -195,7 +195,7 @@ protected loadFormData() : mixed
 Method to get the data that should be injected in the form.
 
 **Details:**
-* Inherited From: [\PubdbModelPublisher](../classes/PubdbModelPublisher.md)
+* Inherited From: [\PubdbModelPublisher](../PubdbModelPublisher)
 ##### Throws:
 | Type | Description |
 | ---- | ----------- |
@@ -220,7 +220,7 @@ protected prepareTable(\JTable  $table) : void
 Prepare and sanitise the table prior to saving.
 
 **Details:**
-* Inherited From: [\PubdbModelPublisher](../classes/PubdbModelPublisher.md)
+* Inherited From: [\PubdbModelPublisher](../PubdbModelPublisher)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |

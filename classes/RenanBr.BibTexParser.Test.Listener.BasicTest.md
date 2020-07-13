@@ -1,7 +1,7 @@
 # [PubDB](../home.md)
 
 # Class: \RenanBr\BibTexParser\Test\Listener\BasicTest
-### Namespace: [\RenanBr\BibTexParser\Test\Listener](../namespaces/RenanBr.BibTexParser.Test.Listener.md)
+### Namespace: [\RenanBr\BibTexParser\Test\Listener](../namespaces/RenanBr.BibTexParser.Test.Listener)
 ---
 ---
 ### Constants
@@ -10,11 +10,11 @@
 ### Properties
 ---
 ### Methods
-* [public testBasicReading()](../classes/RenanBr.BibTexParser.Test.Listener.BasicTest.md#method_testBasicReading)
-* [public testTypeOverriding()](../classes/RenanBr.BibTexParser.Test.Listener.BasicTest.md#method_testTypeOverriding)
+* [public testBasicReading()](../RenanBr.BibTexParser.Test.Listener.BasicTest.md#method_testBasicReading)
+* [public testTypeOverriding()](../RenanBr.BibTexParser.Test.Listener.BasicTest.md#method_testTypeOverriding)
 ---
 ### Details
-* File: [administrator/helpers/vendor/renanbr/bibtex-parser/tests/Listener/BasicTest.php](../files/administrator.helpers.vendor.renanbr.bibtex-parser.tests.Listener.BasicTest.md)
+* File: [administrator/helpers/vendor/renanbr/bibtex-parser/tests/Listener/BasicTest.php](../files/administrator.helpers.vendor.renanbr.bibtex-parser.tests.Listener.BasicTest)
 * Package: Default
 * Class Hierarchy: 
   * [\PHPUnit\Framework\TestCase]()
@@ -35,7 +35,7 @@ public testBasicReading()
 ```
 
 **Details:**
-* Inherited From: [\RenanBr\BibTexParser\Test\Listener\BasicTest](../classes/RenanBr.BibTexParser.Test.Listener.BasicTest.md)
+* Inherited From: [\RenanBr\BibTexParser\Test\Listener\BasicTest](../RenanBr.BibTexParser.Test.Listener.BasicTest)
 
 
 
@@ -48,7 +48,7 @@ public testTypeOverriding()
 ```
 
 **Details:**
-* Inherited From: [\RenanBr\BibTexParser\Test\Listener\BasicTest](../classes/RenanBr.BibTexParser.Test.Listener.BasicTest.md)
+* Inherited From: [\RenanBr\BibTexParser\Test\Listener\BasicTest](../RenanBr.BibTexParser.Test.Listener.BasicTest)
 
 
 

@@ -1,7 +1,7 @@
 # [PubDB](../home.md)
 
 # Class: \RenanBr\BibTexParser\Test\Parser\CommentTest
-### Namespace: [\RenanBr\BibTexParser\Test\Parser](../namespaces/RenanBr.BibTexParser.Test.Parser.md)
+### Namespace: [\RenanBr\BibTexParser\Test\Parser](../namespaces/RenanBr.BibTexParser.Test.Parser)
 ---
 ---
 ### Constants
@@ -10,12 +10,12 @@
 ### Properties
 ---
 ### Methods
-* [public testCommentOnly()](../classes/RenanBr.BibTexParser.Test.Parser.CommentTest.md#method_testCommentOnly)
-* [public testCommenEntryMustBeIgnored()](../classes/RenanBr.BibTexParser.Test.Parser.CommentTest.md#method_testCommenEntryMustBeIgnored)
-* [public testCommenEntryJabRefStyleMustBeIgnored()](../classes/RenanBr.BibTexParser.Test.Parser.CommentTest.md#method_testCommenEntryJabRefStyleMustBeIgnored)
+* [public testCommentOnly()](../RenanBr.BibTexParser.Test.Parser.CommentTest.md#method_testCommentOnly)
+* [public testCommenEntryMustBeIgnored()](../RenanBr.BibTexParser.Test.Parser.CommentTest.md#method_testCommenEntryMustBeIgnored)
+* [public testCommenEntryJabRefStyleMustBeIgnored()](../RenanBr.BibTexParser.Test.Parser.CommentTest.md#method_testCommenEntryJabRefStyleMustBeIgnored)
 ---
 ### Details
-* File: [administrator/helpers/vendor/renanbr/bibtex-parser/tests/Parser/CommentTest.php](../files/administrator.helpers.vendor.renanbr.bibtex-parser.tests.Parser.CommentTest.md)
+* File: [administrator/helpers/vendor/renanbr/bibtex-parser/tests/Parser/CommentTest.php](../files/administrator.helpers.vendor.renanbr.bibtex-parser.tests.Parser.CommentTest)
 * Package: Default
 * Class Hierarchy: 
   * [\PHPUnit\Framework\TestCase]()
@@ -36,7 +36,7 @@ public testCommentOnly()
 ```
 
 **Details:**
-* Inherited From: [\RenanBr\BibTexParser\Test\Parser\CommentTest](../classes/RenanBr.BibTexParser.Test.Parser.CommentTest.md)
+* Inherited From: [\RenanBr\BibTexParser\Test\Parser\CommentTest](../RenanBr.BibTexParser.Test.Parser.CommentTest)
 
 
 
@@ -49,7 +49,7 @@ public testCommenEntryMustBeIgnored()
 ```
 
 **Details:**
-* Inherited From: [\RenanBr\BibTexParser\Test\Parser\CommentTest](../classes/RenanBr.BibTexParser.Test.Parser.CommentTest.md)
+* Inherited From: [\RenanBr\BibTexParser\Test\Parser\CommentTest](../RenanBr.BibTexParser.Test.Parser.CommentTest)
 
 
 
@@ -62,7 +62,7 @@ public testCommenEntryJabRefStyleMustBeIgnored()
 ```
 
 **Details:**
-* Inherited From: [\RenanBr\BibTexParser\Test\Parser\CommentTest](../classes/RenanBr.BibTexParser.Test.Parser.CommentTest.md)
+* Inherited From: [\RenanBr\BibTexParser\Test\Parser\CommentTest](../RenanBr.BibTexParser.Test.Parser.CommentTest)
 
 
 

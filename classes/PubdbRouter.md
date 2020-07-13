@@ -1,7 +1,7 @@
 # [PubDB](../home.md)
 
 # Class: \PubdbRouter
-### Namespace: [\](../namespaces/default.md)
+### Namespace: [\](../namespaces/default)
 ---
 **Summary:**
 
@@ -14,11 +14,11 @@ Class PubdbRouter
 ### Properties
 ---
 ### Methods
-* [public build()](../classes/PubdbRouter.md#method_build)
-* [public parse()](../classes/PubdbRouter.md#method_parse)
+* [public build()](../PubdbRouter.md#method_build)
+* [public parse()](../PubdbRouter.md#method_parse)
 ---
 ### Details
-* File: [site/router.php](../files/site.router.md)
+* File: [site/router.php](../files/site.router)
 * Package: Com_Pubdb
 * Class Hierarchy: 
   * [\Joomla\CMS\Component\Router\RouterBase]()
@@ -45,7 +45,7 @@ This method is meant to transform the query parameters into a more human
 readable form. It is only executed when SEF mode is switched on.
 
 **Details:**
-* Inherited From: [\PubdbRouter](../classes/PubdbRouter.md)
+* Inherited From: [\PubdbRouter](../PubdbRouter)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -72,7 +72,7 @@ This method is meant to transform the human readable URL back into
 query parameters. It is only executed when SEF mode is switched on.
 
 **Details:**
-* Inherited From: [\PubdbRouter](../classes/PubdbRouter.md)
+* Inherited From: [\PubdbRouter](../PubdbRouter)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |

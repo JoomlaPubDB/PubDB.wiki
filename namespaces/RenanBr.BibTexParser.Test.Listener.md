@@ -1,13 +1,13 @@
 # [PubDB](../home.md)
 
 # Namespace: \RenanBr\BibTexParser\Test\Listener
-## Parent: [\RenanBr\BibTexParser\Test](../namespaces/RenanBr.BibTexParser.Test.md)
+## Parent: [\RenanBr\BibTexParser\Test](../namespaces/RenanBr.BibTexParser.Test)
 ### Classes
 | Name | Summary |
 | ---- | ------- |
-| [\RenanBr\BibTexParser\Test\Listener\BasicTest](../classes/RenanBr.BibTexParser.Test.Listener.BasicTest.md) |  |
-| [\RenanBr\BibTexParser\Test\Listener\ProcessorTest](../classes/RenanBr.BibTexParser.Test.Listener.ProcessorTest.md) |  |
-| [\RenanBr\BibTexParser\Test\Listener\ValueReadingTest](../classes/RenanBr.BibTexParser.Test.Listener.ValueReadingTest.md) |  |
+| [\RenanBr\BibTexParser\Test\Listener\BasicTest](../RenanBr.BibTexParser.Test.Listener.BasicTest) |  |
+| [\RenanBr\BibTexParser\Test\Listener\ProcessorTest](../RenanBr.BibTexParser.Test.Listener.ProcessorTest) |  |
+| [\RenanBr\BibTexParser\Test\Listener\ValueReadingTest](../RenanBr.BibTexParser.Test.Listener.ValueReadingTest) |  |
 
 ---
 

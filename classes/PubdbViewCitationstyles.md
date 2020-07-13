@@ -1,7 +1,7 @@
 # [PubDB](../home.md)
 
 # Class: \PubdbViewCitationstyles
-### Namespace: [\](../namespaces/default.md)
+### Namespace: [\](../namespaces/default)
 ---
 **Summary:**
 
@@ -12,18 +12,18 @@ View class for a list of Pubdb.
 * No constants found
 ---
 ### Properties
-* [protected $items](../classes/PubdbViewCitationstyles.md#property_items)
-* [protected $pagination](../classes/PubdbViewCitationstyles.md#property_pagination)
-* [protected $state](../classes/PubdbViewCitationstyles.md#property_state)
+* [protected $items](../PubdbViewCitationstyles.md#property_items)
+* [protected $pagination](../PubdbViewCitationstyles.md#property_pagination)
+* [protected $state](../PubdbViewCitationstyles.md#property_state)
 ---
 ### Methods
-* [public display()](../classes/PubdbViewCitationstyles.md#method_display)
-* [public getState()](../classes/PubdbViewCitationstyles.md#method_getState)
-* [protected addToolbar()](../classes/PubdbViewCitationstyles.md#method_addToolbar)
-* [protected getSortFields()](../classes/PubdbViewCitationstyles.md#method_getSortFields)
+* [public display()](../PubdbViewCitationstyles.md#method_display)
+* [public getState()](../PubdbViewCitationstyles.md#method_getState)
+* [protected addToolbar()](../PubdbViewCitationstyles.md#method_addToolbar)
+* [protected getSortFields()](../PubdbViewCitationstyles.md#method_getSortFields)
 ---
 ### Details
-* File: [administrator/views/citationstyles/view.html.php](../files/administrator.views.citationstyles.view.html.md)
+* File: [administrator/views/citationstyles/view.html.php](../files/administrator.views.citationstyles.view.html)
 * Package: Com_Pubdb
 * Class Hierarchy: 
   * [\Joomla\CMS\MVC\View\HtmlView]()
@@ -74,7 +74,7 @@ public display(string  $tpl = null) : void
 Display the view
 
 **Details:**
-* Inherited From: [\PubdbViewCitationstyles](../classes/PubdbViewCitationstyles.md)
+* Inherited From: [\PubdbViewCitationstyles](../PubdbViewCitationstyles)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -99,7 +99,7 @@ public getState(mixed  $state) : boolean
 Check if state is set
 
 **Details:**
-* Inherited From: [\PubdbViewCitationstyles](../classes/PubdbViewCitationstyles.md)
+* Inherited From: [\PubdbViewCitationstyles](../PubdbViewCitationstyles)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -120,7 +120,7 @@ protected addToolbar() : void
 Add the page title and toolbar.
 
 **Details:**
-* Inherited From: [\PubdbViewCitationstyles](../classes/PubdbViewCitationstyles.md)
+* Inherited From: [\PubdbViewCitationstyles](../PubdbViewCitationstyles)
 
 **Returns:** void
 
@@ -141,7 +141,7 @@ protected getSortFields() : void
 Method to order fields
 
 **Details:**
-* Inherited From: [\PubdbViewCitationstyles](../classes/PubdbViewCitationstyles.md)
+* Inherited From: [\PubdbViewCitationstyles](../PubdbViewCitationstyles)
 
 **Returns:** void
 

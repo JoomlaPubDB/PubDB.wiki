@@ -1,7 +1,7 @@
 # [PubDB](../home.md)
 
 # Class: \PubdbViewPeriodical
-### Namespace: [\](../namespaces/default.md)
+### Namespace: [\](../namespaces/default)
 ---
 **Summary:**
 
@@ -12,16 +12,16 @@ View to edit
 * No constants found
 ---
 ### Properties
-* [protected $state](../classes/PubdbViewPeriodical.md#property_state)
-* [protected $item](../classes/PubdbViewPeriodical.md#property_item)
-* [protected $form](../classes/PubdbViewPeriodical.md#property_form)
+* [protected $state](../PubdbViewPeriodical.md#property_state)
+* [protected $item](../PubdbViewPeriodical.md#property_item)
+* [protected $form](../PubdbViewPeriodical.md#property_form)
 ---
 ### Methods
-* [public display()](../classes/PubdbViewPeriodical.md#method_display)
-* [protected addToolbar()](../classes/PubdbViewPeriodical.md#method_addToolbar)
+* [public display()](../PubdbViewPeriodical.md#method_display)
+* [protected addToolbar()](../PubdbViewPeriodical.md#method_addToolbar)
 ---
 ### Details
-* File: [administrator/views/periodical/view.html.php](../files/administrator.views.periodical.view.html.md)
+* File: [administrator/views/periodical/view.html.php](../files/administrator.views.periodical.view.html)
 * Package: Com_Pubdb
 * Class Hierarchy: 
   * [\Joomla\CMS\MVC\View\HtmlView]()
@@ -72,7 +72,7 @@ public display(string  $tpl = null) : void
 Display the view
 
 **Details:**
-* Inherited From: [\PubdbViewPeriodical](../classes/PubdbViewPeriodical.md)
+* Inherited From: [\PubdbViewPeriodical](../PubdbViewPeriodical)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -97,7 +97,7 @@ protected addToolbar() : void
 Add the page title and toolbar.
 
 **Details:**
-* Inherited From: [\PubdbViewPeriodical](../classes/PubdbViewPeriodical.md)
+* Inherited From: [\PubdbViewPeriodical](../PubdbViewPeriodical)
 ##### Throws:
 | Type | Description |
 | ---- | ----------- |

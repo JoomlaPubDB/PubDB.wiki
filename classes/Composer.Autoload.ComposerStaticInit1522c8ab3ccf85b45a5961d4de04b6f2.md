@@ -1,21 +1,21 @@
 # [PubDB](../home.md)
 
 # Class: \Composer\Autoload\ComposerStaticInit1522c8ab3ccf85b45a5961d4de04b6f2
-### Namespace: [\Composer\Autoload](../namespaces/Composer.Autoload.md)
+### Namespace: [\Composer\Autoload](../namespaces/Composer.Autoload)
 ---
 ---
 ### Constants
 * No constants found
 ---
 ### Properties
-* [public $prefixLengthsPsr4](../classes/Composer.Autoload.ComposerStaticInit1522c8ab3ccf85b45a5961d4de04b6f2.md#property_prefixLengthsPsr4)
-* [public $prefixDirsPsr4](../classes/Composer.Autoload.ComposerStaticInit1522c8ab3ccf85b45a5961d4de04b6f2.md#property_prefixDirsPsr4)
+* [public $prefixLengthsPsr4](../Composer.Autoload.ComposerStaticInit1522c8ab3ccf85b45a5961d4de04b6f2.md#property_prefixLengthsPsr4)
+* [public $prefixDirsPsr4](../Composer.Autoload.ComposerStaticInit1522c8ab3ccf85b45a5961d4de04b6f2.md#property_prefixDirsPsr4)
 ---
 ### Methods
-* [public getInitializer()](../classes/Composer.Autoload.ComposerStaticInit1522c8ab3ccf85b45a5961d4de04b6f2.md#method_getInitializer)
+* [public getInitializer()](../Composer.Autoload.ComposerStaticInit1522c8ab3ccf85b45a5961d4de04b6f2.md#method_getInitializer)
 ---
 ### Details
-* File: [administrator/helpers/vendor/composer/autoload_static.php](../files/administrator.helpers.vendor.composer.autoload_static.md)
+* File: [administrator/helpers/vendor/composer/autoload_static.php](../files/administrator.helpers.vendor.composer.autoload_static)
 * Package: Default
 * Class Hierarchy:
   * \Composer\Autoload\ComposerStaticInit1522c8ab3ccf85b45a5961d4de04b6f2
@@ -48,11 +48,11 @@ Static public getInitializer(\Composer\Autoload\ClassLoader  $loader)
 ```
 
 **Details:**
-* Inherited From: [\Composer\Autoload\ComposerStaticInit1522c8ab3ccf85b45a5961d4de04b6f2](../classes/Composer.Autoload.ComposerStaticInit1522c8ab3ccf85b45a5961d4de04b6f2.md)
+* Inherited From: [\Composer\Autoload\ComposerStaticInit1522c8ab3ccf85b45a5961d4de04b6f2](../Composer.Autoload.ComposerStaticInit1522c8ab3ccf85b45a5961d4de04b6f2)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
-| <code><a href="../classes/Composer.Autoload.ClassLoader.html">\Composer\Autoload\ClassLoader</a></code> | $loader  |  |
+| <code><a href="../Composer.Autoload.ClassLoader.html">\Composer\Autoload\ClassLoader</a></code> | $loader  |  |
 
 
 

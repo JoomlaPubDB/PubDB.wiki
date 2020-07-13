@@ -1,7 +1,7 @@
 # [PubDB](../home.md)
 
 # Class: \PubdbControllerPeriodicals
-### Namespace: [\](../namespaces/default.md)
+### Namespace: [\](../namespaces/default)
 ---
 **Summary:**
 
@@ -14,12 +14,12 @@ Periodicals list controller class.
 ### Properties
 ---
 ### Methods
-* [public duplicate()](../classes/PubdbControllerPeriodicals.md#method_duplicate)
-* [public getModel()](../classes/PubdbControllerPeriodicals.md#method_getModel)
-* [public saveOrderAjax()](../classes/PubdbControllerPeriodicals.md#method_saveOrderAjax)
+* [public duplicate()](../PubdbControllerPeriodicals.md#method_duplicate)
+* [public getModel()](../PubdbControllerPeriodicals.md#method_getModel)
+* [public saveOrderAjax()](../PubdbControllerPeriodicals.md#method_saveOrderAjax)
 ---
 ### Details
-* File: [administrator/controllers/periodicals.php](../files/administrator.controllers.periodicals.md)
+* File: [administrator/controllers/periodicals.php](../files/administrator.controllers.periodicals)
 * Package: Com_Pubdb
 * Class Hierarchy: 
   * [\Joomla\CMS\MVC\Controller\AdminController]()
@@ -44,7 +44,7 @@ public duplicate() : void
 Method to clone existing Periodicals
 
 **Details:**
-* Inherited From: [\PubdbControllerPeriodicals](../classes/PubdbControllerPeriodicals.md)
+* Inherited From: [\PubdbControllerPeriodicals](../PubdbControllerPeriodicals)
 ##### Throws:
 | Type | Description |
 | ---- | ----------- |
@@ -65,7 +65,7 @@ public getModel(string  $name = &#039;periodical&#039;, string  $prefix = &#039;
 Proxy for getModel.
 
 **Details:**
-* Inherited From: [\PubdbControllerPeriodicals](../classes/PubdbControllerPeriodicals.md)
+* Inherited From: [\PubdbControllerPeriodicals](../PubdbControllerPeriodicals)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -92,7 +92,7 @@ public saveOrderAjax() : void
 Method to save the submitted ordering values for records via AJAX.
 
 **Details:**
-* Inherited From: [\PubdbControllerPeriodicals](../classes/PubdbControllerPeriodicals.md)
+* Inherited From: [\PubdbControllerPeriodicals](../PubdbControllerPeriodicals)
 ##### Throws:
 | Type | Description |
 | ---- | ----------- |

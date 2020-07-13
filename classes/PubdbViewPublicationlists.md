@@ -1,7 +1,7 @@
 # [PubDB](../home.md)
 
 # Class: \PubdbViewPublicationlists
-### Namespace: [\](../namespaces/default.md)
+### Namespace: [\](../namespaces/default)
 ---
 **Summary:**
 
@@ -12,19 +12,19 @@ View class for a list of Pubdb.
 * No constants found
 ---
 ### Properties
-* [protected $items](../classes/PubdbViewPublicationlists.md#property_items)
-* [protected $pagination](../classes/PubdbViewPublicationlists.md#property_pagination)
-* [protected $state](../classes/PubdbViewPublicationlists.md#property_state)
-* [protected $params](../classes/PubdbViewPublicationlists.md#property_params)
+* [protected $items](../PubdbViewPublicationlists.md#property_items)
+* [protected $pagination](../PubdbViewPublicationlists.md#property_pagination)
+* [protected $state](../PubdbViewPublicationlists.md#property_state)
+* [protected $params](../PubdbViewPublicationlists.md#property_params)
 ---
 ### Methods
-* [public display()](../classes/PubdbViewPublicationlists.md#method_display)
-* [public getState()](../classes/PubdbViewPublicationlists.md#method_getState)
-* [public getCitationStyles()](../classes/PubdbViewPublicationlists.md#method_getCitationStyles)
-* [protected _prepareDocument()](../classes/PubdbViewPublicationlists.md#method__prepareDocument)
+* [public display()](../PubdbViewPublicationlists.md#method_display)
+* [public getState()](../PubdbViewPublicationlists.md#method_getState)
+* [public getCitationStyles()](../PubdbViewPublicationlists.md#method_getCitationStyles)
+* [protected _prepareDocument()](../PubdbViewPublicationlists.md#method__prepareDocument)
 ---
 ### Details
-* File: [site/views/publicationlists/view.html.php](../files/site.views.publicationlists.view.html.md)
+* File: [site/views/publicationlists/view.html.php](../files/site.views.publicationlists.view.html)
 * Package: Com_Pubdb
 * Class Hierarchy: 
   * [\Joomla\CMS\MVC\View\HtmlView]()
@@ -83,7 +83,7 @@ public display(string  $tpl = null) : void
 Display the view
 
 **Details:**
-* Inherited From: [\PubdbViewPublicationlists](../classes/PubdbViewPublicationlists.md)
+* Inherited From: [\PubdbViewPublicationlists](../PubdbViewPublicationlists)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -112,7 +112,7 @@ public getState(mixed  $state) : boolean
 Check if state is set
 
 **Details:**
-* Inherited From: [\PubdbViewPublicationlists](../classes/PubdbViewPublicationlists.md)
+* Inherited From: [\PubdbViewPublicationlists](../PubdbViewPublicationlists)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -137,7 +137,7 @@ public getCitationStyles() : mixed
 Get list of all citation styles available
 
 **Details:**
-* Inherited From: [\PubdbViewPublicationlists](../classes/PubdbViewPublicationlists.md)
+* Inherited From: [\PubdbViewPublicationlists](../PubdbViewPublicationlists)
 
 **Returns:** mixed - array with citation style id and name
 
@@ -158,7 +158,7 @@ protected _prepareDocument() : void
 Prepares the document
 
 **Details:**
-* Inherited From: [\PubdbViewPublicationlists](../classes/PubdbViewPublicationlists.md)
+* Inherited From: [\PubdbViewPublicationlists](../PubdbViewPublicationlists)
 ##### Throws:
 | Type | Description |
 | ---- | ----------- |

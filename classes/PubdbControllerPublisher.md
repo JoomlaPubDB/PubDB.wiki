@@ -1,7 +1,7 @@
 # [PubDB](../home.md)
 
 # Class: \PubdbControllerPublisher
-### Namespace: [\](../namespaces/default.md)
+### Namespace: [\](../namespaces/default)
 ---
 **Summary:**
 
@@ -14,10 +14,10 @@ Publisher controller class.
 ### Properties
 ---
 ### Methods
-* [public __construct()](../classes/PubdbControllerPublisher.md#method___construct)
+* [public __construct()](../PubdbControllerPublisher.md#method___construct)
 ---
 ### Details
-* File: [administrator/controllers/publisher.php](../files/administrator.controllers.publisher.md)
+* File: [administrator/controllers/publisher.php](../files/administrator.controllers.publisher)
 * Package: Com_Pubdb
 * Class Hierarchy: 
   * [\Joomla\CMS\MVC\Controller\FormController]()
@@ -42,7 +42,7 @@ public __construct()
 Constructor
 
 **Details:**
-* Inherited From: [\PubdbControllerPublisher](../classes/PubdbControllerPublisher.md)
+* Inherited From: [\PubdbControllerPublisher](../PubdbControllerPublisher)
 ##### Throws:
 | Type | Description |
 | ---- | ----------- |

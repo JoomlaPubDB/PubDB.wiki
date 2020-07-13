@@ -1,7 +1,7 @@
 # [PubDB](../home.md)
 
 # Class: \RenanBr\BibTexParser\Test\Parser\InvalidFilesTest
-### Namespace: [\RenanBr\BibTexParser\Test\Parser](../namespaces/RenanBr.BibTexParser.Test.Parser.md)
+### Namespace: [\RenanBr\BibTexParser\Test\Parser](../namespaces/RenanBr.BibTexParser.Test.Parser)
 ---
 ---
 ### Constants
@@ -10,13 +10,13 @@
 ### Properties
 ---
 ### Methods
-* [public testInexistentFileMustTriggerWarning()](../classes/RenanBr.BibTexParser.Test.Parser.InvalidFilesTest.md#method_testInexistentFileMustTriggerWarning)
-* [public testInvalidInputMustCauseException()](../classes/RenanBr.BibTexParser.Test.Parser.InvalidFilesTest.md#method_testInvalidInputMustCauseException)
-* [public invalidFileProvider()](../classes/RenanBr.BibTexParser.Test.Parser.InvalidFilesTest.md#method_invalidFileProvider)
-* [public testInvalidCharBeforeTagContentMustThrowAnException()](../classes/RenanBr.BibTexParser.Test.Parser.InvalidFilesTest.md#method_testInvalidCharBeforeTagContentMustThrowAnException)
+* [public testInexistentFileMustTriggerWarning()](../RenanBr.BibTexParser.Test.Parser.InvalidFilesTest.md#method_testInexistentFileMustTriggerWarning)
+* [public testInvalidInputMustCauseException()](../RenanBr.BibTexParser.Test.Parser.InvalidFilesTest.md#method_testInvalidInputMustCauseException)
+* [public invalidFileProvider()](../RenanBr.BibTexParser.Test.Parser.InvalidFilesTest.md#method_invalidFileProvider)
+* [public testInvalidCharBeforeTagContentMustThrowAnException()](../RenanBr.BibTexParser.Test.Parser.InvalidFilesTest.md#method_testInvalidCharBeforeTagContentMustThrowAnException)
 ---
 ### Details
-* File: [administrator/helpers/vendor/renanbr/bibtex-parser/tests/Parser/InvalidFilesTest.php](../files/administrator.helpers.vendor.renanbr.bibtex-parser.tests.Parser.InvalidFilesTest.md)
+* File: [administrator/helpers/vendor/renanbr/bibtex-parser/tests/Parser/InvalidFilesTest.php](../files/administrator.helpers.vendor.renanbr.bibtex-parser.tests.Parser.InvalidFilesTest)
 * Package: Default
 * Class Hierarchy: 
   * [\PHPUnit\Framework\TestCase]()
@@ -37,7 +37,7 @@ public testInexistentFileMustTriggerWarning()
 ```
 
 **Details:**
-* Inherited From: [\RenanBr\BibTexParser\Test\Parser\InvalidFilesTest](../classes/RenanBr.BibTexParser.Test.Parser.InvalidFilesTest.md)
+* Inherited From: [\RenanBr\BibTexParser\Test\Parser\InvalidFilesTest](../RenanBr.BibTexParser.Test.Parser.InvalidFilesTest)
 
 
 
@@ -50,7 +50,7 @@ public testInvalidInputMustCauseException(  $file,   $message)
 ```
 
 **Details:**
-* Inherited From: [\RenanBr\BibTexParser\Test\Parser\InvalidFilesTest](../classes/RenanBr.BibTexParser.Test.Parser.InvalidFilesTest.md)
+* Inherited From: [\RenanBr\BibTexParser\Test\Parser\InvalidFilesTest](../RenanBr.BibTexParser.Test.Parser.InvalidFilesTest)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -72,7 +72,7 @@ public invalidFileProvider()
 ```
 
 **Details:**
-* Inherited From: [\RenanBr\BibTexParser\Test\Parser\InvalidFilesTest](../classes/RenanBr.BibTexParser.Test.Parser.InvalidFilesTest.md)
+* Inherited From: [\RenanBr\BibTexParser\Test\Parser\InvalidFilesTest](../RenanBr.BibTexParser.Test.Parser.InvalidFilesTest)
 
 
 
@@ -85,7 +85,7 @@ public testInvalidCharBeforeTagContentMustThrowAnException()
 ```
 
 **Details:**
-* Inherited From: [\RenanBr\BibTexParser\Test\Parser\InvalidFilesTest](../classes/RenanBr.BibTexParser.Test.Parser.InvalidFilesTest.md)
+* Inherited From: [\RenanBr\BibTexParser\Test\Parser\InvalidFilesTest](../RenanBr.BibTexParser.Test.Parser.InvalidFilesTest)
 * See Also:
  * [https://github.com/renanbr/bibtex-parser/issues/40]()
 

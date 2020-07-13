@@ -1,12 +1,12 @@
 # [PubDB](../home.md)
 
 # Namespace: \RenanBr\BibTexParser\Test\Processor\NamesProcessor
-## Parent: [\RenanBr\BibTexParser\Test\Processor](../namespaces/RenanBr.BibTexParser.Test.Processor.md)
+## Parent: [\RenanBr\BibTexParser\Test\Processor](../namespaces/RenanBr.BibTexParser.Test.Processor)
 ### Classes
 | Name | Summary |
 | ---- | ------- |
-| [\RenanBr\BibTexParser\Test\Processor\NamesProcessor\BasicTest](../classes/RenanBr.BibTexParser.Test.Processor.NamesProcessor.BasicTest.md) |  |
-| [\RenanBr\BibTexParser\Test\Processor\NamesProcessor\IntegrationTest](../classes/RenanBr.BibTexParser.Test.Processor.NamesProcessor.IntegrationTest.md) |  |
+| [\RenanBr\BibTexParser\Test\Processor\NamesProcessor\BasicTest](../RenanBr.BibTexParser.Test.Processor.NamesProcessor.BasicTest) |  |
+| [\RenanBr\BibTexParser\Test\Processor\NamesProcessor\IntegrationTest](../RenanBr.BibTexParser.Test.Processor.NamesProcessor.IntegrationTest) |  |
 
 ---
 

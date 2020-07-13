@@ -1,7 +1,7 @@
 # [PubDB](../home.md)
 
 # Class: \PubdbModelCitationstyleForm
-### Namespace: [\](../namespaces/default.md)
+### Namespace: [\](../namespaces/default)
 ---
 **Summary:**
 
@@ -12,23 +12,23 @@ Pubdb model.
 * No constants found
 ---
 ### Properties
-* [private $item](../classes/PubdbModelCitationstyleForm.md#property_item)
+* [private $item](../PubdbModelCitationstyleForm.md#property_item)
 ---
 ### Methods
-* [public getItem()](../classes/PubdbModelCitationstyleForm.md#method_getItem)
-* [public getTable()](../classes/PubdbModelCitationstyleForm.md#method_getTable)
-* [public getItemIdByAlias()](../classes/PubdbModelCitationstyleForm.md#method_getItemIdByAlias)
-* [public checkin()](../classes/PubdbModelCitationstyleForm.md#method_checkin)
-* [public checkout()](../classes/PubdbModelCitationstyleForm.md#method_checkout)
-* [public getForm()](../classes/PubdbModelCitationstyleForm.md#method_getForm)
-* [public save()](../classes/PubdbModelCitationstyleForm.md#method_save)
-* [public delete()](../classes/PubdbModelCitationstyleForm.md#method_delete)
-* [public getCanSave()](../classes/PubdbModelCitationstyleForm.md#method_getCanSave)
-* [protected populateState()](../classes/PubdbModelCitationstyleForm.md#method_populateState)
-* [protected loadFormData()](../classes/PubdbModelCitationstyleForm.md#method_loadFormData)
+* [public getItem()](../PubdbModelCitationstyleForm.md#method_getItem)
+* [public getTable()](../PubdbModelCitationstyleForm.md#method_getTable)
+* [public getItemIdByAlias()](../PubdbModelCitationstyleForm.md#method_getItemIdByAlias)
+* [public checkin()](../PubdbModelCitationstyleForm.md#method_checkin)
+* [public checkout()](../PubdbModelCitationstyleForm.md#method_checkout)
+* [public getForm()](../PubdbModelCitationstyleForm.md#method_getForm)
+* [public save()](../PubdbModelCitationstyleForm.md#method_save)
+* [public delete()](../PubdbModelCitationstyleForm.md#method_delete)
+* [public getCanSave()](../PubdbModelCitationstyleForm.md#method_getCanSave)
+* [protected populateState()](../PubdbModelCitationstyleForm.md#method_populateState)
+* [protected loadFormData()](../PubdbModelCitationstyleForm.md#method_loadFormData)
 ---
 ### Details
-* File: [site/models/citationstyleform.php](../files/site.models.citationstyleform.md)
+* File: [site/models/citationstyleform.php](../files/site.models.citationstyleform)
 * Package: Com_Pubdb
 * Class Hierarchy: 
   * [\Joomla\CMS\MVC\Model\FormModel]()
@@ -63,7 +63,7 @@ public getItem(integer  $id = null) : Object&amp;#124;boolean
 Method to get an ojbect.
 
 **Details:**
-* Inherited From: [\PubdbModelCitationstyleForm](../classes/PubdbModelCitationstyleForm.md)
+* Inherited From: [\PubdbModelCitationstyleForm](../PubdbModelCitationstyleForm)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -88,7 +88,7 @@ public getTable(string  $type = &#039;Citationstyle&#039;, string  $prefix = &#0
 Method to get the table
 
 **Details:**
-* Inherited From: [\PubdbModelCitationstyleForm](../classes/PubdbModelCitationstyleForm.md)
+* Inherited From: [\PubdbModelCitationstyleForm](../PubdbModelCitationstyleForm)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -111,7 +111,7 @@ public getItemIdByAlias(string  $alias) : integer
 Get an item by alias
 
 **Details:**
-* Inherited From: [\PubdbModelCitationstyleForm](../classes/PubdbModelCitationstyleForm.md)
+* Inherited From: [\PubdbModelCitationstyleForm](../PubdbModelCitationstyleForm)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -132,7 +132,7 @@ public checkin(integer  $id = null) : boolean
 Method to check in an item.
 
 **Details:**
-* Inherited From: [\PubdbModelCitationstyleForm](../classes/PubdbModelCitationstyleForm.md)
+* Inherited From: [\PubdbModelCitationstyleForm](../PubdbModelCitationstyleForm)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -157,7 +157,7 @@ public checkout(integer  $id = null) : boolean
 Method to check out an item for editing.
 
 **Details:**
-* Inherited From: [\PubdbModelCitationstyleForm](../classes/PubdbModelCitationstyleForm.md)
+* Inherited From: [\PubdbModelCitationstyleForm](../PubdbModelCitationstyleForm)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -186,7 +186,7 @@ Method to get the profile form.
 The base form is loaded from XML
 
 **Details:**
-* Inherited From: [\PubdbModelCitationstyleForm](../classes/PubdbModelCitationstyleForm.md)
+* Inherited From: [\PubdbModelCitationstyleForm](../PubdbModelCitationstyleForm)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -212,7 +212,7 @@ public save(array  $data) : boolean
 Method to save the form data.
 
 **Details:**
-* Inherited From: [\PubdbModelCitationstyleForm](../classes/PubdbModelCitationstyleForm.md)
+* Inherited From: [\PubdbModelCitationstyleForm](../PubdbModelCitationstyleForm)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -241,7 +241,7 @@ public delete(integer  $pk) : integer
 Method to delete data
 
 **Details:**
-* Inherited From: [\PubdbModelCitationstyleForm](../classes/PubdbModelCitationstyleForm.md)
+* Inherited From: [\PubdbModelCitationstyleForm](../PubdbModelCitationstyleForm)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -270,7 +270,7 @@ public getCanSave() : boolean
 Check if data can be saved
 
 **Details:**
-* Inherited From: [\PubdbModelCitationstyleForm](../classes/PubdbModelCitationstyleForm.md)
+* Inherited From: [\PubdbModelCitationstyleForm](../PubdbModelCitationstyleForm)
 
 **Returns:** boolean
 
@@ -291,7 +291,7 @@ Method to auto-populate the model state.
 Note. Calling getState in this method will result in recursion.
 
 **Details:**
-* Inherited From: [\PubdbModelCitationstyleForm](../classes/PubdbModelCitationstyleForm.md)
+* Inherited From: [\PubdbModelCitationstyleForm](../PubdbModelCitationstyleForm)
 ##### Throws:
 | Type | Description |
 | ---- | ----------- |
@@ -316,7 +316,7 @@ protected loadFormData() : mixed
 Method to get the data that should be injected in the form.
 
 **Details:**
-* Inherited From: [\PubdbModelCitationstyleForm](../classes/PubdbModelCitationstyleForm.md)
+* Inherited From: [\PubdbModelCitationstyleForm](../PubdbModelCitationstyleForm)
 
 **Returns:** mixed - The data for the form.
 

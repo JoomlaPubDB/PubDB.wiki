@@ -1,20 +1,20 @@
 # [PubDB](../home.md)
 
 # Namespace: \RenanBr\BibTexParser
-## Parent: [\RenanBr](../namespaces/RenanBr.md)
+## Parent: [\RenanBr](../namespaces/RenanBr)
 ### Namespaces
-* [\RenanBr\BibTexParser\Exception](../namespaces/RenanBr.BibTexParser.Exception.md)
-* [\RenanBr\BibTexParser\Processor](../namespaces/RenanBr.BibTexParser.Processor.md)
-* [\RenanBr\BibTexParser\Test](../namespaces/RenanBr.BibTexParser.Test.md)
+* [\RenanBr\BibTexParser\Exception](../namespaces/RenanBr.BibTexParser.Exception)
+* [\RenanBr\BibTexParser\Processor](../namespaces/RenanBr.BibTexParser.Processor)
+* [\RenanBr\BibTexParser\Test](../namespaces/RenanBr.BibTexParser.Test)
 ### Interfaces
 | Name | Summary |
 | ---- | ------- |
-| [\RenanBr\BibTexParser\ListenerInterface](../classes/RenanBr.BibTexParser.ListenerInterface.md) |  |
+| [\RenanBr\BibTexParser\ListenerInterface](../RenanBr.BibTexParser.ListenerInterface) |  |
 ### Classes
 | Name | Summary |
 | ---- | ------- |
-| [\RenanBr\BibTexParser\Listener](../classes/RenanBr.BibTexParser.Listener.md) |  |
-| [\RenanBr\BibTexParser\Parser](../classes/RenanBr.BibTexParser.Parser.md) |  |
+| [\RenanBr\BibTexParser\Listener](../RenanBr.BibTexParser.Listener) |  |
+| [\RenanBr\BibTexParser\Parser](../RenanBr.BibTexParser.Parser) |  |
 
 ---
 

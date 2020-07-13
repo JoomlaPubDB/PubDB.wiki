@@ -1,12 +1,12 @@
 # [PubDB](../home.md)
 
 # Namespace: \Composer\Autoload
-## Parent: [\Composer](../namespaces/Composer.md)
+## Parent: [\Composer](../namespaces/Composer)
 ### Classes
 | Name | Summary |
 | ---- | ------- |
-| [\Composer\Autoload\ClassLoader](../classes/Composer.Autoload.ClassLoader.md) | ClassLoader implements a PSR-0, PSR-4 and classmap class loader. |
-| [\Composer\Autoload\ComposerStaticInit1522c8ab3ccf85b45a5961d4de04b6f2](../classes/Composer.Autoload.ComposerStaticInit1522c8ab3ccf85b45a5961d4de04b6f2.md) |  |
+| [\Composer\Autoload\ClassLoader](../Composer.Autoload.ClassLoader) | ClassLoader implements a PSR-0, PSR-4 and classmap class loader. |
+| [\Composer\Autoload\ComposerStaticInit1522c8ab3ccf85b45a5961d4de04b6f2](../Composer.Autoload.ComposerStaticInit1522c8ab3ccf85b45a5961d4de04b6f2) |  |
 ### Functions
 <a name="method_includeFile" class="anchor"></a>
 ####  includeFile() 
@@ -24,7 +24,7 @@ Scope isolated include.
 Prevents access to $this/self from included files.
 
 **Details:**
-* File: [administrator/helpers/vendor/composer/ClassLoader.php](../files/administrator.helpers.vendor.composer.ClassLoader.md)
+* File: [administrator/helpers/vendor/composer/ClassLoader.php](../files/administrator.helpers.vendor.composer.ClassLoader)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |

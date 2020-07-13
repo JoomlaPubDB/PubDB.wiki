@@ -1,7 +1,7 @@
 # [PubDB](../home.md)
 
 # Class: \PubdbBibTexExporter
-### Namespace: [\](../namespaces/default.md)
+### Namespace: [\](../namespaces/default)
 ---
 **Summary:**
 
@@ -18,38 +18,38 @@ the literature with the given id.
 * No constants found
 ---
 ### Properties
-* [private $ids](../classes/PubdbBibTexExporter.md#property_ids)
-* [private $latexMapping](../classes/PubdbBibTexExporter.md#property_latexMapping)
-* [private $json_file](../classes/PubdbBibTexExporter.md#property_json_file)
-* [private $defaultFields](../classes/PubdbBibTexExporter.md#property_defaultFields)
-* [private $articleFields](../classes/PubdbBibTexExporter.md#property_articleFields)
-* [private $bookFields](../classes/PubdbBibTexExporter.md#property_bookFields)
-* [private $bookletFields](../classes/PubdbBibTexExporter.md#property_bookletFields)
-* [private $inbookFields](../classes/PubdbBibTexExporter.md#property_inbookFields)
-* [private $incollectionFields](../classes/PubdbBibTexExporter.md#property_incollectionFields)
-* [private $inproceedingsFields](../classes/PubdbBibTexExporter.md#property_inproceedingsFields)
-* [private $manualFields](../classes/PubdbBibTexExporter.md#property_manualFields)
-* [private $masterthesisFields](../classes/PubdbBibTexExporter.md#property_masterthesisFields)
-* [private $miscFields](../classes/PubdbBibTexExporter.md#property_miscFields)
-* [private $phdFields](../classes/PubdbBibTexExporter.md#property_phdFields)
-* [private $proceedingsFields](../classes/PubdbBibTexExporter.md#property_proceedingsFields)
-* [private $techreportFields](../classes/PubdbBibTexExporter.md#property_techreportFields)
+* [private $ids](../PubdbBibTexExporter.md#property_ids)
+* [private $latexMapping](../PubdbBibTexExporter.md#property_latexMapping)
+* [private $json_file](../PubdbBibTexExporter.md#property_json_file)
+* [private $defaultFields](../PubdbBibTexExporter.md#property_defaultFields)
+* [private $articleFields](../PubdbBibTexExporter.md#property_articleFields)
+* [private $bookFields](../PubdbBibTexExporter.md#property_bookFields)
+* [private $bookletFields](../PubdbBibTexExporter.md#property_bookletFields)
+* [private $inbookFields](../PubdbBibTexExporter.md#property_inbookFields)
+* [private $incollectionFields](../PubdbBibTexExporter.md#property_incollectionFields)
+* [private $inproceedingsFields](../PubdbBibTexExporter.md#property_inproceedingsFields)
+* [private $manualFields](../PubdbBibTexExporter.md#property_manualFields)
+* [private $masterthesisFields](../PubdbBibTexExporter.md#property_masterthesisFields)
+* [private $miscFields](../PubdbBibTexExporter.md#property_miscFields)
+* [private $phdFields](../PubdbBibTexExporter.md#property_phdFields)
+* [private $proceedingsFields](../PubdbBibTexExporter.md#property_proceedingsFields)
+* [private $techreportFields](../PubdbBibTexExporter.md#property_techreportFields)
 ---
 ### Methods
-* [public __construct()](../classes/PubdbBibTexExporter.md#method___construct)
-* [public startExport()](../classes/PubdbBibTexExporter.md#method_startExport)
-* [private getItems()](../classes/PubdbBibTexExporter.md#method_getItems)
-* [private formatItems()](../classes/PubdbBibTexExporter.md#method_formatItems)
-* [private buildBibTexOutput()](../classes/PubdbBibTexExporter.md#method_buildBibTexOutput)
-* [private getCiteKey()](../classes/PubdbBibTexExporter.md#method_getCiteKey)
-* [private formatAuthors()](../classes/PubdbBibTexExporter.md#method_formatAuthors)
-* [private formatOthers_involved()](../classes/PubdbBibTexExporter.md#method_formatOthers_involved)
-* [private formatMonth()](../classes/PubdbBibTexExporter.md#method_formatMonth)
-* [private formatKeywords()](../classes/PubdbBibTexExporter.md#method_formatKeywords)
-* [private formatBibTexString()](../classes/PubdbBibTexExporter.md#method_formatBibTexString)
+* [public __construct()](../PubdbBibTexExporter.md#method___construct)
+* [public startExport()](../PubdbBibTexExporter.md#method_startExport)
+* [private getItems()](../PubdbBibTexExporter.md#method_getItems)
+* [private formatItems()](../PubdbBibTexExporter.md#method_formatItems)
+* [private buildBibTexOutput()](../PubdbBibTexExporter.md#method_buildBibTexOutput)
+* [private getCiteKey()](../PubdbBibTexExporter.md#method_getCiteKey)
+* [private formatAuthors()](../PubdbBibTexExporter.md#method_formatAuthors)
+* [private formatOthers_involved()](../PubdbBibTexExporter.md#method_formatOthers_involved)
+* [private formatMonth()](../PubdbBibTexExporter.md#method_formatMonth)
+* [private formatKeywords()](../PubdbBibTexExporter.md#method_formatKeywords)
+* [private formatBibTexString()](../PubdbBibTexExporter.md#method_formatBibTexString)
 ---
 ### Details
-* File: [administrator/helpers/PubdbBibTexExporter.php](../files/administrator.helpers.PubdbBibTexExporter.md)
+* File: [administrator/helpers/PubdbBibTexExporter.php](../files/administrator.helpers.PubdbBibTexExporter)
 * Package: Com_Pubdb
 * Class Hierarchy:
   * \PubdbBibTexExporter
@@ -267,7 +267,7 @@ public __construct(  $ids)
 PubdbBibTexExporter constructor.
 
 **Details:**
-* Inherited From: [\PubdbBibTexExporter](../classes/PubdbBibTexExporter.md)
+* Inherited From: [\PubdbBibTexExporter](../PubdbBibTexExporter)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -293,7 +293,7 @@ Public entry point to trigger export, call database function to get all items
 and build export
 
 **Details:**
-* Inherited From: [\PubdbBibTexExporter](../classes/PubdbBibTexExporter.md)
+* Inherited From: [\PubdbBibTexExporter](../PubdbBibTexExporter)
 
 **Returns:** string - formatted BibTeX String
 
@@ -314,7 +314,7 @@ private getItems() : mixed
 Query database to get all records of stored literature and if id filter exists use only these
 
 **Details:**
-* Inherited From: [\PubdbBibTexExporter](../classes/PubdbBibTexExporter.md)
+* Inherited From: [\PubdbBibTexExporter](../PubdbBibTexExporter)
 
 **Returns:** mixed
 
@@ -336,7 +336,7 @@ Loop through all Items and map all values to corresponding bibtex fields
 If an extra formatting function exists use it in addition
 
 **Details:**
-* Inherited From: [\PubdbBibTexExporter](../classes/PubdbBibTexExporter.md)
+* Inherited From: [\PubdbBibTexExporter](../PubdbBibTexExporter)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -362,7 +362,7 @@ Build BibTeX Literature Blocks from given items and generate random citekey for 
 and remove empty fields
 
 **Details:**
-* Inherited From: [\PubdbBibTexExporter](../classes/PubdbBibTexExporter.md)
+* Inherited From: [\PubdbBibTexExporter](../PubdbBibTexExporter)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -387,7 +387,7 @@ private getCiteKey(  $item) : string
 generate unique citekey for corresponding literature with it's author, year and random number
 
 **Details:**
-* Inherited From: [\PubdbBibTexExporter](../classes/PubdbBibTexExporter.md)
+* Inherited From: [\PubdbBibTexExporter](../PubdbBibTexExporter)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -413,7 +413,7 @@ Format Authors of an Literature with last and first name
 In addition connect them with an "and" to get BibTeX format
 
 **Details:**
-* Inherited From: [\PubdbBibTexExporter](../classes/PubdbBibTexExporter.md)
+* Inherited From: [\PubdbBibTexExporter](../PubdbBibTexExporter)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -439,7 +439,7 @@ Format Authors of an Literature with last and first name
 In addition connect them with an "and" to get BibTeX format
 
 **Details:**
-* Inherited From: [\PubdbBibTexExporter](../classes/PubdbBibTexExporter.md)
+* Inherited From: [\PubdbBibTexExporter](../PubdbBibTexExporter)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -464,7 +464,7 @@ private formatMonth(  $item) : String
 Replace numeric month value with BibTex String
 
 **Details:**
-* Inherited From: [\PubdbBibTexExporter](../classes/PubdbBibTexExporter.md)
+* Inherited From: [\PubdbBibTexExporter](../PubdbBibTexExporter)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -489,7 +489,7 @@ private formatKeywords(  $item) : String
 Format the in joomla! saved comma separated list of keywords to an semicolon separated list
 
 **Details:**
-* Inherited From: [\PubdbBibTexExporter](../classes/PubdbBibTexExporter.md)
+* Inherited From: [\PubdbBibTexExporter](../PubdbBibTexExporter)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -518,7 +518,7 @@ Format strings to get ensure BibTex format.
 Add Brackets, replace special chars with escaping etc
 
 **Details:**
-* Inherited From: [\PubdbBibTexExporter](../classes/PubdbBibTexExporter.md)
+* Inherited From: [\PubdbBibTexExporter](../PubdbBibTexExporter)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |

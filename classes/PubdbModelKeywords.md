@@ -1,7 +1,7 @@
 # [PubDB](../home.md)
 
 # Class: \PubdbModelKeywords
-### Namespace: [\](../namespaces/default.md)
+### Namespace: [\](../namespaces/default)
 ---
 **Summary:**
 
@@ -14,14 +14,14 @@ Methods supporting a list of Pubdb records.
 ### Properties
 ---
 ### Methods
-* [public __construct()](../classes/PubdbModelKeywords.md#method___construct)
-* [public getItems()](../classes/PubdbModelKeywords.md#method_getItems)
-* [protected populateState()](../classes/PubdbModelKeywords.md#method_populateState)
-* [protected getStoreId()](../classes/PubdbModelKeywords.md#method_getStoreId)
-* [protected getListQuery()](../classes/PubdbModelKeywords.md#method_getListQuery)
+* [public __construct()](../PubdbModelKeywords.md#method___construct)
+* [public getItems()](../PubdbModelKeywords.md#method_getItems)
+* [protected populateState()](../PubdbModelKeywords.md#method_populateState)
+* [protected getStoreId()](../PubdbModelKeywords.md#method_getStoreId)
+* [protected getListQuery()](../PubdbModelKeywords.md#method_getListQuery)
 ---
 ### Details
-* File: [administrator/models/keywords.php](../files/administrator.models.keywords.md)
+* File: [administrator/models/keywords.php](../files/administrator.models.keywords)
 * Package: Com_Pubdb
 * Class Hierarchy: 
   * [\Joomla\CMS\MVC\Model\ListModel]()
@@ -46,7 +46,7 @@ public __construct(array  $config = array())
 Constructor.
 
 **Details:**
-* Inherited From: [\PubdbModelKeywords](../classes/PubdbModelKeywords.md)
+* Inherited From: [\PubdbModelKeywords](../PubdbModelKeywords)
 * See Also:
  * [\JController]()
 ##### Parameters:
@@ -73,7 +73,7 @@ public getItems() : mixed
 Get an array of data items
 
 **Details:**
-* Inherited From: [\PubdbModelKeywords](../classes/PubdbModelKeywords.md)
+* Inherited From: [\PubdbModelKeywords](../PubdbModelKeywords)
 
 **Returns:** mixed - Array of data items on success, false on failure.
 
@@ -94,7 +94,7 @@ Method to auto-populate the model state.
 Note. Calling getState in this method will result in recursion.
 
 **Details:**
-* Inherited From: [\PubdbModelKeywords](../classes/PubdbModelKeywords.md)
+* Inherited From: [\PubdbModelKeywords](../PubdbModelKeywords)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -126,7 +126,7 @@ different modules that might need different sets of data or different
 ordering requirements.
 
 **Details:**
-* Inherited From: [\PubdbModelKeywords](../classes/PubdbModelKeywords.md)
+* Inherited From: [\PubdbModelKeywords](../PubdbModelKeywords)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -151,7 +151,7 @@ protected getListQuery() : \JDatabaseQuery
 Build an SQL query to load the list data.
 
 **Details:**
-* Inherited From: [\PubdbModelKeywords](../classes/PubdbModelKeywords.md)
+* Inherited From: [\PubdbModelKeywords](../PubdbModelKeywords)
 
 **Returns:** \JDatabaseQuery
 

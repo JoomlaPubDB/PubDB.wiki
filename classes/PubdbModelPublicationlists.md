@@ -1,7 +1,7 @@
 # [PubDB](../home.md)
 
 # Class: \PubdbModelPublicationlists
-### Namespace: [\](../namespaces/default.md)
+### Namespace: [\](../namespaces/default)
 ---
 **Summary:**
 
@@ -14,17 +14,17 @@ Methods supporting a list of Pubdb records.
 ### Properties
 ---
 ### Methods
-* [public __construct()](../classes/PubdbModelPublicationlists.md#method___construct)
-* [public getItems()](../classes/PubdbModelPublicationlists.md#method_getItems)
-* [protected populateState()](../classes/PubdbModelPublicationlists.md#method_populateState)
-* [protected getListQuery()](../classes/PubdbModelPublicationlists.md#method_getListQuery)
-* [protected loadFormData()](../classes/PubdbModelPublicationlists.md#method_loadFormData)
-* [private getResultFromParams()](../classes/PubdbModelPublicationlists.md#method_getResultFromParams)
-* [private getAuthorsFromItem()](../classes/PubdbModelPublicationlists.md#method_getAuthorsFromItem)
-* [private isValidDate()](../classes/PubdbModelPublicationlists.md#method_isValidDate)
+* [public __construct()](../PubdbModelPublicationlists.md#method___construct)
+* [public getItems()](../PubdbModelPublicationlists.md#method_getItems)
+* [protected populateState()](../PubdbModelPublicationlists.md#method_populateState)
+* [protected getListQuery()](../PubdbModelPublicationlists.md#method_getListQuery)
+* [protected loadFormData()](../PubdbModelPublicationlists.md#method_loadFormData)
+* [private getResultFromParams()](../PubdbModelPublicationlists.md#method_getResultFromParams)
+* [private getAuthorsFromItem()](../PubdbModelPublicationlists.md#method_getAuthorsFromItem)
+* [private isValidDate()](../PubdbModelPublicationlists.md#method_isValidDate)
 ---
 ### Details
-* File: [site/models/publicationlists.php](../files/site.models.publicationlists.md)
+* File: [site/models/publicationlists.php](../files/site.models.publicationlists)
 * Package: Com_Pubdb
 * Class Hierarchy: 
   * [\Joomla\CMS\MVC\Model\ListModel]()
@@ -49,7 +49,7 @@ public __construct(array  $config = array())
 Constructor.
 
 **Details:**
-* Inherited From: [\PubdbModelPublicationlists](../classes/PubdbModelPublicationlists.md)
+* Inherited From: [\PubdbModelPublicationlists](../PubdbModelPublicationlists)
 * See Also:
  * [\JController]()
 ##### Parameters:
@@ -81,7 +81,7 @@ After all Items are loaded, call Citation function to create an formatted citati
 If Datatables are enabled also create an Object with all Items, which can be later encoded to JSON.
 
 **Details:**
-* Inherited From: [\PubdbModelPublicationlists](../classes/PubdbModelPublicationlists.md)
+* Inherited From: [\PubdbModelPublicationlists](../PubdbModelPublicationlists)
 
 **Returns:** mixed - An array of data on success, false on failure.
 
@@ -106,7 +106,7 @@ Method to auto-populate the model state.
 Note. Calling getState in this method will result in recursion.
 
 **Details:**
-* Inherited From: [\PubdbModelPublicationlists](../classes/PubdbModelPublicationlists.md)
+* Inherited From: [\PubdbModelPublicationlists](../PubdbModelPublicationlists)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -136,7 +136,7 @@ protected getListQuery() : \JDatabaseQuery
 Build an SQL query to load the list data.
 
 **Details:**
-* Inherited From: [\PubdbModelPublicationlists](../classes/PubdbModelPublicationlists.md)
+* Inherited From: [\PubdbModelPublicationlists](../PubdbModelPublicationlists)
 
 **Returns:** \JDatabaseQuery
 
@@ -158,7 +158,7 @@ Overrides the default function to check Date fields format, identified by
 "_dateformat" suffix, and erases the field if it's not correct.
 
 **Details:**
-* Inherited From: [\PubdbModelPublicationlists](../classes/PubdbModelPublicationlists.md)
+* Inherited From: [\PubdbModelPublicationlists](../PubdbModelPublicationlists)
 ##### Throws:
 | Type | Description |
 | ---- | ----------- |
@@ -184,7 +184,7 @@ Query database with Back End menu settings to get a pre filtering
 Combine all filter settings with AND, the value is a comma separated list use the IN SQL function to query.
 
 **Details:**
-* Inherited From: [\PubdbModelPublicationlists](../classes/PubdbModelPublicationlists.md)
+* Inherited From: [\PubdbModelPublicationlists](../PubdbModelPublicationlists)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -213,7 +213,7 @@ Split the last names (comma separated list) of the items to get the amount of au
 Also split the first names and loop through the list to join the last and fist name of the author to a String.
 
 **Details:**
-* Inherited From: [\PubdbModelPublicationlists](../classes/PubdbModelPublicationlists.md)
+* Inherited From: [\PubdbModelPublicationlists](../PubdbModelPublicationlists)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -238,7 +238,7 @@ private isValidDate(string  $date) : boolean
 Checks if a given date is valid and in a specified format (YYYY-MM-DD)
 
 **Details:**
-* Inherited From: [\PubdbModelPublicationlists](../classes/PubdbModelPublicationlists.md)
+* Inherited From: [\PubdbModelPublicationlists](../PubdbModelPublicationlists)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |

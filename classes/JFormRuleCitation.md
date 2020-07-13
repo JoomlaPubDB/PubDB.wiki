@@ -1,7 +1,7 @@
 # [PubDB](../home.md)
 
 # Class: \JFormRuleCitation
-### Namespace: [\](../namespaces/default.md)
+### Namespace: [\](../namespaces/default)
 ---
 **Summary:**
 
@@ -14,10 +14,10 @@ Class JFormRuleCitation
 ### Properties
 ---
 ### Methods
-* [public test()](../classes/JFormRuleCitation.md#method_test)
+* [public test()](../JFormRuleCitation.md#method_test)
 ---
 ### Details
-* File: [administrator/models/rules/citation.php](../files/administrator.models.rules.citation.md)
+* File: [administrator/models/rules/citation.php](../files/administrator.models.rules.citation)
 * Package: Com_Pubdb
 * Class Hierarchy: 
   * [\JFormRule]()
@@ -43,7 +43,7 @@ Server-side validation function for citation style
 Is default citation style filled
 
 **Details:**
-* Inherited From: [\JFormRuleCitation](../classes/JFormRuleCitation.md)
+* Inherited From: [\JFormRuleCitation](../JFormRuleCitation)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |

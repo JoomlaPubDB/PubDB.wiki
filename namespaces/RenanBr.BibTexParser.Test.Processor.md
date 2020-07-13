@@ -1,17 +1,17 @@
 # [PubDB](../home.md)
 
 # Namespace: \RenanBr\BibTexParser\Test\Processor
-## Parent: [\RenanBr\BibTexParser\Test](../namespaces/RenanBr.BibTexParser.Test.md)
+## Parent: [\RenanBr\BibTexParser\Test](../namespaces/RenanBr.BibTexParser.Test)
 ### Namespaces
-* [\RenanBr\BibTexParser\Test\Processor\NamesProcessor](../namespaces/RenanBr.BibTexParser.Test.Processor.NamesProcessor.md)
+* [\RenanBr\BibTexParser\Test\Processor\NamesProcessor](../namespaces/RenanBr.BibTexParser.Test.Processor.NamesProcessor)
 ### Classes
 | Name | Summary |
 | ---- | ------- |
-| [\RenanBr\BibTexParser\Test\Processor\KeywordsProcessorTest](../classes/RenanBr.BibTexParser.Test.Processor.KeywordsProcessorTest.md) |  |
-| [\RenanBr\BibTexParser\Test\Processor\LatexToUnicodeProcessorTest](../classes/RenanBr.BibTexParser.Test.Processor.LatexToUnicodeProcessorTest.md) |  |
-| [\RenanBr\BibTexParser\Test\Processor\TagCoverageTraitTest](../classes/RenanBr.BibTexParser.Test.Processor.TagCoverageTraitTest.md) |  |
-| [\RenanBr\BibTexParser\Test\Processor\TagNameCaseProcessorTest](../classes/RenanBr.BibTexParser.Test.Processor.TagNameCaseProcessorTest.md) |  |
-| [\RenanBr\BibTexParser\Test\Processor\TagSearchTraitTest](../classes/RenanBr.BibTexParser.Test.Processor.TagSearchTraitTest.md) |  |
+| [\RenanBr\BibTexParser\Test\Processor\KeywordsProcessorTest](../RenanBr.BibTexParser.Test.Processor.KeywordsProcessorTest) |  |
+| [\RenanBr\BibTexParser\Test\Processor\LatexToUnicodeProcessorTest](../RenanBr.BibTexParser.Test.Processor.LatexToUnicodeProcessorTest) |  |
+| [\RenanBr\BibTexParser\Test\Processor\TagCoverageTraitTest](../RenanBr.BibTexParser.Test.Processor.TagCoverageTraitTest) |  |
+| [\RenanBr\BibTexParser\Test\Processor\TagNameCaseProcessorTest](../RenanBr.BibTexParser.Test.Processor.TagNameCaseProcessorTest) |  |
+| [\RenanBr\BibTexParser\Test\Processor\TagSearchTraitTest](../RenanBr.BibTexParser.Test.Processor.TagSearchTraitTest) |  |
 
 ---
 

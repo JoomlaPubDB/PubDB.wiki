@@ -1,7 +1,7 @@
 # [PubDB](../home.md)
 
 # Class: \PubdbViewKeywords
-### Namespace: [\](../namespaces/default.md)
+### Namespace: [\](../namespaces/default)
 ---
 **Summary:**
 
@@ -12,18 +12,18 @@ View class for a list of Pubdb.
 * No constants found
 ---
 ### Properties
-* [protected $items](../classes/PubdbViewKeywords.md#property_items)
-* [protected $pagination](../classes/PubdbViewKeywords.md#property_pagination)
-* [protected $state](../classes/PubdbViewKeywords.md#property_state)
+* [protected $items](../PubdbViewKeywords.md#property_items)
+* [protected $pagination](../PubdbViewKeywords.md#property_pagination)
+* [protected $state](../PubdbViewKeywords.md#property_state)
 ---
 ### Methods
-* [public display()](../classes/PubdbViewKeywords.md#method_display)
-* [public getState()](../classes/PubdbViewKeywords.md#method_getState)
-* [protected addToolbar()](../classes/PubdbViewKeywords.md#method_addToolbar)
-* [protected getSortFields()](../classes/PubdbViewKeywords.md#method_getSortFields)
+* [public display()](../PubdbViewKeywords.md#method_display)
+* [public getState()](../PubdbViewKeywords.md#method_getState)
+* [protected addToolbar()](../PubdbViewKeywords.md#method_addToolbar)
+* [protected getSortFields()](../PubdbViewKeywords.md#method_getSortFields)
 ---
 ### Details
-* File: [administrator/views/keywords/view.html.php](../files/administrator.views.keywords.view.html.md)
+* File: [administrator/views/keywords/view.html.php](../files/administrator.views.keywords.view.html)
 * Package: Com_Pubdb
 * Class Hierarchy: 
   * [\Joomla\CMS\MVC\View\HtmlView]()
@@ -74,7 +74,7 @@ public display(string  $tpl = null) : void
 Display the view
 
 **Details:**
-* Inherited From: [\PubdbViewKeywords](../classes/PubdbViewKeywords.md)
+* Inherited From: [\PubdbViewKeywords](../PubdbViewKeywords)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -99,7 +99,7 @@ public getState(mixed  $state) : boolean
 Check if state is set
 
 **Details:**
-* Inherited From: [\PubdbViewKeywords](../classes/PubdbViewKeywords.md)
+* Inherited From: [\PubdbViewKeywords](../PubdbViewKeywords)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -120,7 +120,7 @@ protected addToolbar() : void
 Add the page title and toolbar.
 
 **Details:**
-* Inherited From: [\PubdbViewKeywords](../classes/PubdbViewKeywords.md)
+* Inherited From: [\PubdbViewKeywords](../PubdbViewKeywords)
 
 **Returns:** void
 
@@ -141,7 +141,7 @@ protected getSortFields() : void
 Method to order fields
 
 **Details:**
-* Inherited From: [\PubdbViewKeywords](../classes/PubdbViewKeywords.md)
+* Inherited From: [\PubdbViewKeywords](../PubdbViewKeywords)
 
 **Returns:** void
 

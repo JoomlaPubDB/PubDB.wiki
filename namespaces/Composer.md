@@ -1,9 +1,9 @@
 # [PubDB](../home.md)
 
 # Namespace: \Composer
-## Parent: [\](../namespaces/default.md)
+## Parent: [\](../namespaces/default)
 ### Namespaces
-* [\Composer\Autoload](../namespaces/Composer.Autoload.md)
+* [\Composer\Autoload](../namespaces/Composer.Autoload)
 
 ---
 

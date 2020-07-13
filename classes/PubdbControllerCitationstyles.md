@@ -1,7 +1,7 @@
 # [PubDB](../home.md)
 
 # Class: \PubdbControllerCitationstyles
-### Namespace: [\](../namespaces/default.md)
+### Namespace: [\](../namespaces/default)
 ---
 **Summary:**
 
@@ -14,12 +14,12 @@ Citationstyles list controller class.
 ### Properties
 ---
 ### Methods
-* [public duplicate()](../classes/PubdbControllerCitationstyles.md#method_duplicate)
-* [public getModel()](../classes/PubdbControllerCitationstyles.md#method_getModel)
-* [public saveOrderAjax()](../classes/PubdbControllerCitationstyles.md#method_saveOrderAjax)
+* [public duplicate()](../PubdbControllerCitationstyles.md#method_duplicate)
+* [public getModel()](../PubdbControllerCitationstyles.md#method_getModel)
+* [public saveOrderAjax()](../PubdbControllerCitationstyles.md#method_saveOrderAjax)
 ---
 ### Details
-* File: [administrator/controllers/citationstyles.php](../files/administrator.controllers.citationstyles.md)
+* File: [administrator/controllers/citationstyles.php](../files/administrator.controllers.citationstyles)
 * Package: Com_Pubdb
 * Class Hierarchy: 
   * [\Joomla\CMS\MVC\Controller\AdminController]()
@@ -44,7 +44,7 @@ public duplicate() : void
 Method to clone existing Citationstyles
 
 **Details:**
-* Inherited From: [\PubdbControllerCitationstyles](../classes/PubdbControllerCitationstyles.md)
+* Inherited From: [\PubdbControllerCitationstyles](../PubdbControllerCitationstyles)
 ##### Throws:
 | Type | Description |
 | ---- | ----------- |
@@ -65,7 +65,7 @@ public getModel(string  $name = &#039;citationstyle&#039;, string  $prefix = &#0
 Proxy for getModel.
 
 **Details:**
-* Inherited From: [\PubdbControllerCitationstyles](../classes/PubdbControllerCitationstyles.md)
+* Inherited From: [\PubdbControllerCitationstyles](../PubdbControllerCitationstyles)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -92,7 +92,7 @@ public saveOrderAjax() : void
 Method to save the submitted ordering values for records via AJAX.
 
 **Details:**
-* Inherited From: [\PubdbControllerCitationstyles](../classes/PubdbControllerCitationstyles.md)
+* Inherited From: [\PubdbControllerCitationstyles](../PubdbControllerCitationstyles)
 ##### Throws:
 | Type | Description |
 | ---- | ----------- |

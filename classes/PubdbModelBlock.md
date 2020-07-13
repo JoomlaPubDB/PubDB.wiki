@@ -1,7 +1,7 @@
 # [PubDB](../home.md)
 
 # Class: \PubdbModelBlock
-### Namespace: [\](../namespaces/default.md)
+### Namespace: [\](../namespaces/default)
 ---
 **Summary:**
 
@@ -12,20 +12,20 @@ Pubdb model.
 * No constants found
 ---
 ### Properties
-* [public $typeAlias](../classes/PubdbModelBlock.md#property_typeAlias)
-* [protected $text_prefix](../classes/PubdbModelBlock.md#property_text_prefix)
-* [protected $item](../classes/PubdbModelBlock.md#property_item)
+* [public $typeAlias](../PubdbModelBlock.md#property_typeAlias)
+* [protected $text_prefix](../PubdbModelBlock.md#property_text_prefix)
+* [protected $item](../PubdbModelBlock.md#property_item)
 ---
 ### Methods
-* [public getTable()](../classes/PubdbModelBlock.md#method_getTable)
-* [public getForm()](../classes/PubdbModelBlock.md#method_getForm)
-* [public getItem()](../classes/PubdbModelBlock.md#method_getItem)
-* [public duplicate()](../classes/PubdbModelBlock.md#method_duplicate)
-* [protected loadFormData()](../classes/PubdbModelBlock.md#method_loadFormData)
-* [protected prepareTable()](../classes/PubdbModelBlock.md#method_prepareTable)
+* [public getTable()](../PubdbModelBlock.md#method_getTable)
+* [public getForm()](../PubdbModelBlock.md#method_getForm)
+* [public getItem()](../PubdbModelBlock.md#method_getItem)
+* [public duplicate()](../PubdbModelBlock.md#method_duplicate)
+* [protected loadFormData()](../PubdbModelBlock.md#method_loadFormData)
+* [protected prepareTable()](../PubdbModelBlock.md#method_prepareTable)
 ---
 ### Details
-* File: [administrator/models/block.php](../files/administrator.models.block.md)
+* File: [administrator/models/block.php](../files/administrator.models.block)
 * Package: Com_Pubdb
 * Class Hierarchy: 
   * [\Joomla\CMS\MVC\Model\AdminModel]()
@@ -88,7 +88,7 @@ public getTable(string  $type = &#039;Block&#039;, string  $prefix = &#039;Pubdb
 Returns a reference to the a Table object, always creating it.
 
 **Details:**
-* Inherited From: [\PubdbModelBlock](../classes/PubdbModelBlock.md)
+* Inherited From: [\PubdbModelBlock](../PubdbModelBlock)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -115,7 +115,7 @@ public getForm(array  $data = array(), boolean  $loadData = true) : \JForm
 Method to get the record form.
 
 **Details:**
-* Inherited From: [\PubdbModelBlock](../classes/PubdbModelBlock.md)
+* Inherited From: [\PubdbModelBlock](../PubdbModelBlock)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -145,7 +145,7 @@ public getItem(integer  $pk = null) : mixed
 Method to get a single record.
 
 **Details:**
-* Inherited From: [\PubdbModelBlock](../classes/PubdbModelBlock.md)
+* Inherited From: [\PubdbModelBlock](../PubdbModelBlock)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -170,7 +170,7 @@ public duplicate(  $pks) : boolean
 Method to duplicate an Block
 
 **Details:**
-* Inherited From: [\PubdbModelBlock](../classes/PubdbModelBlock.md)
+* Inherited From: [\PubdbModelBlock](../PubdbModelBlock)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -195,7 +195,7 @@ protected loadFormData() : mixed
 Method to get the data that should be injected in the form.
 
 **Details:**
-* Inherited From: [\PubdbModelBlock](../classes/PubdbModelBlock.md)
+* Inherited From: [\PubdbModelBlock](../PubdbModelBlock)
 ##### Throws:
 | Type | Description |
 | ---- | ----------- |
@@ -220,7 +220,7 @@ protected prepareTable(\JTable  $table) : void
 Prepare and sanitise the table prior to saving.
 
 **Details:**
-* Inherited From: [\PubdbModelBlock](../classes/PubdbModelBlock.md)
+* Inherited From: [\PubdbModelBlock](../PubdbModelBlock)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |

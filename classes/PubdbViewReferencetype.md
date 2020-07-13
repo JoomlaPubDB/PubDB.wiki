@@ -1,7 +1,7 @@
 # [PubDB](../home.md)
 
 # Class: \PubdbViewReferencetype
-### Namespace: [\](../namespaces/default.md)
+### Namespace: [\](../namespaces/default)
 ---
 **Summary:**
 
@@ -12,16 +12,16 @@ View to edit
 * No constants found
 ---
 ### Properties
-* [protected $state](../classes/PubdbViewReferencetype.md#property_state)
-* [protected $item](../classes/PubdbViewReferencetype.md#property_item)
-* [protected $form](../classes/PubdbViewReferencetype.md#property_form)
+* [protected $state](../PubdbViewReferencetype.md#property_state)
+* [protected $item](../PubdbViewReferencetype.md#property_item)
+* [protected $form](../PubdbViewReferencetype.md#property_form)
 ---
 ### Methods
-* [public display()](../classes/PubdbViewReferencetype.md#method_display)
-* [protected addToolbar()](../classes/PubdbViewReferencetype.md#method_addToolbar)
+* [public display()](../PubdbViewReferencetype.md#method_display)
+* [protected addToolbar()](../PubdbViewReferencetype.md#method_addToolbar)
 ---
 ### Details
-* File: [administrator/views/referencetype/view.html.php](../files/administrator.views.referencetype.view.html.md)
+* File: [administrator/views/referencetype/view.html.php](../files/administrator.views.referencetype.view.html)
 * Package: Com_Pubdb
 * Class Hierarchy: 
   * [\Joomla\CMS\MVC\View\HtmlView]()
@@ -72,7 +72,7 @@ public display(string  $tpl = null) : void
 Display the view
 
 **Details:**
-* Inherited From: [\PubdbViewReferencetype](../classes/PubdbViewReferencetype.md)
+* Inherited From: [\PubdbViewReferencetype](../PubdbViewReferencetype)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -97,7 +97,7 @@ protected addToolbar() : void
 Add the page title and toolbar.
 
 **Details:**
-* Inherited From: [\PubdbViewReferencetype](../classes/PubdbViewReferencetype.md)
+* Inherited From: [\PubdbViewReferencetype](../PubdbViewReferencetype)
 ##### Throws:
 | Type | Description |
 | ---- | ----------- |

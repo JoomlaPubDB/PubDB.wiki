@@ -1,18 +1,18 @@
 # [PubDB](../home.md)
 
 # Interface: ListenerInterface
-### Namespace: [\RenanBr\BibTexParser](../namespaces/RenanBr.BibTexParser.md)
+### Namespace: [\RenanBr\BibTexParser](../namespaces/RenanBr.BibTexParser)
 ---
 ---
 ### Constants
 * No constants found
 ---
 ### Methods
-* [public bibTexUnitFound()](../classes/RenanBr.BibTexParser.ListenerInterface.md#method_bibTexUnitFound)
+* [public bibTexUnitFound()](../RenanBr.BibTexParser.ListenerInterface.md#method_bibTexUnitFound)
 
 ---
 ### Details
-* File: [administrator/helpers/vendor/renanbr/bibtex-parser/src/ListenerInterface.php](../files/administrator.helpers.vendor.renanbr.bibtex-parser.src.ListenerInterface.md)
+* File: [administrator/helpers/vendor/renanbr/bibtex-parser/src/ListenerInterface.php](../files/administrator.helpers.vendor.renanbr.bibtex-parser.src.ListenerInterface)
 * Package: \Default
 ---
 ## Methods
@@ -28,7 +28,7 @@ public bibTexUnitFound(string  $text, string  $type, array  $context)
 Called when an unit is found.
 
 **Details:**
-* Inherited From: [\RenanBr\BibTexParser\ListenerInterface](../classes/RenanBr.BibTexParser.ListenerInterface.md)
+* Inherited From: [\RenanBr\BibTexParser\ListenerInterface](../RenanBr.BibTexParser.ListenerInterface)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |

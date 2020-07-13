@@ -1,30 +1,30 @@
 # [PubDB](../home.md)
 
 # Class: \RenanBr\BibTexParser\Listener
-### Namespace: [\RenanBr\BibTexParser](../namespaces/RenanBr.BibTexParser.md)
+### Namespace: [\RenanBr\BibTexParser](../namespaces/RenanBr.BibTexParser)
 ---
 ---
 ### Constants
 * No constants found
 ---
 ### Properties
-* [private $entries](../classes/RenanBr.BibTexParser.Listener.md#property_entries)
-* [private $currentTagName](../classes/RenanBr.BibTexParser.Listener.md#property_currentTagName)
-* [private $processors](../classes/RenanBr.BibTexParser.Listener.md#property_processors)
-* [private $processed](../classes/RenanBr.BibTexParser.Listener.md#property_processed)
+* [private $entries](../RenanBr.BibTexParser.Listener.md#property_entries)
+* [private $currentTagName](../RenanBr.BibTexParser.Listener.md#property_currentTagName)
+* [private $processors](../RenanBr.BibTexParser.Listener.md#property_processors)
+* [private $processed](../RenanBr.BibTexParser.Listener.md#property_processed)
 ---
 ### Methods
-* [public export()](../classes/RenanBr.BibTexParser.Listener.md#method_export)
-* [public addProcessor()](../classes/RenanBr.BibTexParser.Listener.md#method_addProcessor)
-* [public bibTexUnitFound()](../classes/RenanBr.BibTexParser.Listener.md#method_bibTexUnitFound)
+* [public export()](../RenanBr.BibTexParser.Listener.md#method_export)
+* [public addProcessor()](../RenanBr.BibTexParser.Listener.md#method_addProcessor)
+* [public bibTexUnitFound()](../RenanBr.BibTexParser.Listener.md#method_bibTexUnitFound)
 ---
 ### Details
-* File: [administrator/helpers/vendor/renanbr/bibtex-parser/src/Listener.php](../files/administrator.helpers.vendor.renanbr.bibtex-parser.src.Listener.md)
+* File: [administrator/helpers/vendor/renanbr/bibtex-parser/src/Listener.php](../files/administrator.helpers.vendor.renanbr.bibtex-parser.src.Listener)
 * Package: Default
 * Class Hierarchy:
   * \RenanBr\BibTexParser\Listener
 * Implements:
-  * [\RenanBr\BibTexParser\ListenerInterface](../classes/RenanBr.BibTexParser.ListenerInterface.md)
+  * [\RenanBr\BibTexParser\ListenerInterface](../RenanBr.BibTexParser.ListenerInterface)
 ---
 ## Properties
 <a name="property_entries"></a>
@@ -78,7 +78,7 @@ public export() : array
 ```
 
 **Details:**
-* Inherited From: [\RenanBr\BibTexParser\Listener](../classes/RenanBr.BibTexParser.Listener.md)
+* Inherited From: [\RenanBr\BibTexParser\Listener](../RenanBr.BibTexParser.Listener)
 
 **Returns:** array - all entries found during parsing process
 
@@ -91,7 +91,7 @@ public addProcessor(callable  $processor)
 ```
 
 **Details:**
-* Inherited From: [\RenanBr\BibTexParser\Listener](../classes/RenanBr.BibTexParser.Listener.md)
+* Inherited From: [\RenanBr\BibTexParser\Listener](../RenanBr.BibTexParser.Listener)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -116,7 +116,7 @@ public bibTexUnitFound(string  $text, string  $type, array  $context)
 Called when an unit is found.
 
 **Details:**
-* Inherited From: [\RenanBr\BibTexParser\Listener](../classes/RenanBr.BibTexParser.Listener.md)
+* Inherited From: [\RenanBr\BibTexParser\Listener](../RenanBr.BibTexParser.Listener)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |

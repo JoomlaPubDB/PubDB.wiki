@@ -1,7 +1,7 @@
 # [PubDB](../home.md)
 
 # Class: \RenanBr\BibTexParser\Test\Parser\ValueParsingTest
-### Namespace: [\RenanBr\BibTexParser\Test\Parser](../namespaces/RenanBr.BibTexParser.Test.Parser.md)
+### Namespace: [\RenanBr\BibTexParser\Test\Parser](../namespaces/RenanBr.BibTexParser.Test.Parser)
 ---
 ---
 ### Constants
@@ -10,14 +10,14 @@
 ### Properties
 ---
 ### Methods
-* [public testMultipleNature()](../classes/RenanBr.BibTexParser.Test.Parser.ValueParsingTest.md#method_testMultipleNature)
-* [public testTagContentScaping()](../classes/RenanBr.BibTexParser.Test.Parser.ValueParsingTest.md#method_testTagContentScaping)
-* [public testMultipleTagContents()](../classes/RenanBr.BibTexParser.Test.Parser.ValueParsingTest.md#method_testMultipleTagContents)
-* [public testTagContentSlashes()](../classes/RenanBr.BibTexParser.Test.Parser.ValueParsingTest.md#method_testTagContentSlashes)
-* [public testTagContentNestedBraces()](../classes/RenanBr.BibTexParser.Test.Parser.ValueParsingTest.md#method_testTagContentNestedBraces)
+* [public testMultipleNature()](../RenanBr.BibTexParser.Test.Parser.ValueParsingTest.md#method_testMultipleNature)
+* [public testTagContentScaping()](../RenanBr.BibTexParser.Test.Parser.ValueParsingTest.md#method_testTagContentScaping)
+* [public testMultipleTagContents()](../RenanBr.BibTexParser.Test.Parser.ValueParsingTest.md#method_testMultipleTagContents)
+* [public testTagContentSlashes()](../RenanBr.BibTexParser.Test.Parser.ValueParsingTest.md#method_testTagContentSlashes)
+* [public testTagContentNestedBraces()](../RenanBr.BibTexParser.Test.Parser.ValueParsingTest.md#method_testTagContentNestedBraces)
 ---
 ### Details
-* File: [administrator/helpers/vendor/renanbr/bibtex-parser/tests/Parser/ValueParsingTest.php](../files/administrator.helpers.vendor.renanbr.bibtex-parser.tests.Parser.ValueParsingTest.md)
+* File: [administrator/helpers/vendor/renanbr/bibtex-parser/tests/Parser/ValueParsingTest.php](../files/administrator.helpers.vendor.renanbr.bibtex-parser.tests.Parser.ValueParsingTest)
 * Package: Default
 * Class Hierarchy: 
   * [\PHPUnit\Framework\TestCase]()
@@ -42,7 +42,7 @@ public testMultipleNature()
 Tests if parser is able to handle raw, null, braced and quoted values ate the same time.
 
 **Details:**
-* Inherited From: [\RenanBr\BibTexParser\Test\Parser\ValueParsingTest](../classes/RenanBr.BibTexParser.Test.Parser.ValueParsingTest.md)
+* Inherited From: [\RenanBr\BibTexParser\Test\Parser\ValueParsingTest](../RenanBr.BibTexParser.Test.Parser.ValueParsingTest)
 
 
 
@@ -55,7 +55,7 @@ public testTagContentScaping()
 ```
 
 **Details:**
-* Inherited From: [\RenanBr\BibTexParser\Test\Parser\ValueParsingTest](../classes/RenanBr.BibTexParser.Test.Parser.ValueParsingTest.md)
+* Inherited From: [\RenanBr\BibTexParser\Test\Parser\ValueParsingTest](../RenanBr.BibTexParser.Test.Parser.ValueParsingTest)
 
 
 
@@ -68,7 +68,7 @@ public testMultipleTagContents()
 ```
 
 **Details:**
-* Inherited From: [\RenanBr\BibTexParser\Test\Parser\ValueParsingTest](../classes/RenanBr.BibTexParser.Test.Parser.ValueParsingTest.md)
+* Inherited From: [\RenanBr\BibTexParser\Test\Parser\ValueParsingTest](../RenanBr.BibTexParser.Test.Parser.ValueParsingTest)
 
 
 
@@ -81,7 +81,7 @@ public testTagContentSlashes()
 ```
 
 **Details:**
-* Inherited From: [\RenanBr\BibTexParser\Test\Parser\ValueParsingTest](../classes/RenanBr.BibTexParser.Test.Parser.ValueParsingTest.md)
+* Inherited From: [\RenanBr\BibTexParser\Test\Parser\ValueParsingTest](../RenanBr.BibTexParser.Test.Parser.ValueParsingTest)
 
 
 
@@ -94,7 +94,7 @@ public testTagContentNestedBraces()
 ```
 
 **Details:**
-* Inherited From: [\RenanBr\BibTexParser\Test\Parser\ValueParsingTest](../classes/RenanBr.BibTexParser.Test.Parser.ValueParsingTest.md)
+* Inherited From: [\RenanBr\BibTexParser\Test\Parser\ValueParsingTest](../RenanBr.BibTexParser.Test.Parser.ValueParsingTest)
 
 
 

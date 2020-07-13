@@ -1,7 +1,7 @@
 # [PubDB](../home.md)
 
 # Class: \PubdbControllerPeople
-### Namespace: [\](../namespaces/default.md)
+### Namespace: [\](../namespaces/default)
 ---
 **Summary:**
 
@@ -14,12 +14,12 @@ People list controller class.
 ### Properties
 ---
 ### Methods
-* [public duplicate()](../classes/PubdbControllerPeople.md#method_duplicate)
-* [public getModel()](../classes/PubdbControllerPeople.md#method_getModel)
-* [public saveOrderAjax()](../classes/PubdbControllerPeople.md#method_saveOrderAjax)
+* [public duplicate()](../PubdbControllerPeople.md#method_duplicate)
+* [public getModel()](../PubdbControllerPeople.md#method_getModel)
+* [public saveOrderAjax()](../PubdbControllerPeople.md#method_saveOrderAjax)
 ---
 ### Details
-* File: [administrator/controllers/people.php](../files/administrator.controllers.people.md)
+* File: [administrator/controllers/people.php](../files/administrator.controllers.people)
 * Package: Com_Pubdb
 * Class Hierarchy: 
   * [\Joomla\CMS\MVC\Controller\AdminController]()
@@ -44,7 +44,7 @@ public duplicate() : void
 Method to clone existing People
 
 **Details:**
-* Inherited From: [\PubdbControllerPeople](../classes/PubdbControllerPeople.md)
+* Inherited From: [\PubdbControllerPeople](../PubdbControllerPeople)
 ##### Throws:
 | Type | Description |
 | ---- | ----------- |
@@ -65,7 +65,7 @@ public getModel(string  $name = &#039;person&#039;, string  $prefix = &#039;Pubd
 Proxy for getModel.
 
 **Details:**
-* Inherited From: [\PubdbControllerPeople](../classes/PubdbControllerPeople.md)
+* Inherited From: [\PubdbControllerPeople](../PubdbControllerPeople)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -92,7 +92,7 @@ public saveOrderAjax() : void
 Method to save the submitted ordering values for records via AJAX.
 
 **Details:**
-* Inherited From: [\PubdbControllerPeople](../classes/PubdbControllerPeople.md)
+* Inherited From: [\PubdbControllerPeople](../PubdbControllerPeople)
 ##### Throws:
 | Type | Description |
 | ---- | ----------- |

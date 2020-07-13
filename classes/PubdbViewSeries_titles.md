@@ -1,7 +1,7 @@
 # [PubDB](../home.md)
 
 # Class: \PubdbViewSeries_titles
-### Namespace: [\](../namespaces/default.md)
+### Namespace: [\](../namespaces/default)
 ---
 **Summary:**
 
@@ -12,18 +12,18 @@ View class for a list of Pubdb.
 * No constants found
 ---
 ### Properties
-* [protected $items](../classes/PubdbViewSeries_titles.md#property_items)
-* [protected $pagination](../classes/PubdbViewSeries_titles.md#property_pagination)
-* [protected $state](../classes/PubdbViewSeries_titles.md#property_state)
+* [protected $items](../PubdbViewSeries_titles.md#property_items)
+* [protected $pagination](../PubdbViewSeries_titles.md#property_pagination)
+* [protected $state](../PubdbViewSeries_titles.md#property_state)
 ---
 ### Methods
-* [public display()](../classes/PubdbViewSeries_titles.md#method_display)
-* [public getState()](../classes/PubdbViewSeries_titles.md#method_getState)
-* [protected addToolbar()](../classes/PubdbViewSeries_titles.md#method_addToolbar)
-* [protected getSortFields()](../classes/PubdbViewSeries_titles.md#method_getSortFields)
+* [public display()](../PubdbViewSeries_titles.md#method_display)
+* [public getState()](../PubdbViewSeries_titles.md#method_getState)
+* [protected addToolbar()](../PubdbViewSeries_titles.md#method_addToolbar)
+* [protected getSortFields()](../PubdbViewSeries_titles.md#method_getSortFields)
 ---
 ### Details
-* File: [administrator/views/series_titles/view.html.php](../files/administrator.views.series_titles.view.html.md)
+* File: [administrator/views/series_titles/view.html.php](../files/administrator.views.series_titles.view.html)
 * Package: Com_Pubdb
 * Class Hierarchy: 
   * [\Joomla\CMS\MVC\View\HtmlView]()
@@ -74,7 +74,7 @@ public display(string  $tpl = null) : void
 Display the view
 
 **Details:**
-* Inherited From: [\PubdbViewSeries_titles](../classes/PubdbViewSeries_titles.md)
+* Inherited From: [\PubdbViewSeries_titles](../PubdbViewSeries_titles)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -99,7 +99,7 @@ public getState(mixed  $state) : boolean
 Check if state is set
 
 **Details:**
-* Inherited From: [\PubdbViewSeries_titles](../classes/PubdbViewSeries_titles.md)
+* Inherited From: [\PubdbViewSeries_titles](../PubdbViewSeries_titles)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -120,7 +120,7 @@ protected addToolbar() : void
 Add the page title and toolbar.
 
 **Details:**
-* Inherited From: [\PubdbViewSeries_titles](../classes/PubdbViewSeries_titles.md)
+* Inherited From: [\PubdbViewSeries_titles](../PubdbViewSeries_titles)
 
 **Returns:** void
 
@@ -141,7 +141,7 @@ protected getSortFields() : void
 Method to order fields
 
 **Details:**
-* Inherited From: [\PubdbViewSeries_titles](../classes/PubdbViewSeries_titles.md)
+* Inherited From: [\PubdbViewSeries_titles](../PubdbViewSeries_titles)
 
 **Returns:** void
 

@@ -1,7 +1,7 @@
 # [PubDB](../home.md)
 
 # Class: \RenanBr\BibTexParser\Test\Parser\MultipleEntriesTest
-### Namespace: [\RenanBr\BibTexParser\Test\Parser](../namespaces/RenanBr.BibTexParser.Test.Parser.md)
+### Namespace: [\RenanBr\BibTexParser\Test\Parser](../namespaces/RenanBr.BibTexParser.Test.Parser)
 ---
 ---
 ### Constants
@@ -10,10 +10,10 @@
 ### Properties
 ---
 ### Methods
-* [public testMultipleEntries()](../classes/RenanBr.BibTexParser.Test.Parser.MultipleEntriesTest.md#method_testMultipleEntries)
+* [public testMultipleEntries()](../RenanBr.BibTexParser.Test.Parser.MultipleEntriesTest.md#method_testMultipleEntries)
 ---
 ### Details
-* File: [administrator/helpers/vendor/renanbr/bibtex-parser/tests/Parser/MultipleEntriesTest.php](../files/administrator.helpers.vendor.renanbr.bibtex-parser.tests.Parser.MultipleEntriesTest.md)
+* File: [administrator/helpers/vendor/renanbr/bibtex-parser/tests/Parser/MultipleEntriesTest.php](../files/administrator.helpers.vendor.renanbr.bibtex-parser.tests.Parser.MultipleEntriesTest)
 * Package: Default
 * Class Hierarchy: 
   * [\PHPUnit\Framework\TestCase]()
@@ -34,7 +34,7 @@ public testMultipleEntries()
 ```
 
 **Details:**
-* Inherited From: [\RenanBr\BibTexParser\Test\Parser\MultipleEntriesTest](../classes/RenanBr.BibTexParser.Test.Parser.MultipleEntriesTest.md)
+* Inherited From: [\RenanBr\BibTexParser\Test\Parser\MultipleEntriesTest](../RenanBr.BibTexParser.Test.Parser.MultipleEntriesTest)
 
 
 

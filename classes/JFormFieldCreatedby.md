@@ -1,7 +1,7 @@
 # [PubDB](../home.md)
 
 # Class: \JFormFieldCreatedby
-### Namespace: [\](../namespaces/default.md)
+### Namespace: [\](../namespaces/default)
 ---
 **Summary:**
 
@@ -12,13 +12,13 @@ Supports an HTML select list of categories
 * No constants found
 ---
 ### Properties
-* [protected $type](../classes/JFormFieldCreatedby.md#property_type)
+* [protected $type](../JFormFieldCreatedby.md#property_type)
 ---
 ### Methods
-* [protected getInput()](../classes/JFormFieldCreatedby.md#method_getInput)
+* [protected getInput()](../JFormFieldCreatedby.md#method_getInput)
 ---
 ### Details
-* File: [administrator/models/fields/createdby.php](../files/administrator.models.fields.createdby.md)
+* File: [administrator/models/fields/createdby.php](../files/administrator.models.fields.createdby)
 * Package: Com_Pubdb
 * Class Hierarchy: 
   * [\Joomla\CMS\Form\FormField]()
@@ -61,7 +61,7 @@ protected getInput() : string
 Method to get the field input markup.
 
 **Details:**
-* Inherited From: [\JFormFieldCreatedby](../classes/JFormFieldCreatedby.md)
+* Inherited From: [\JFormFieldCreatedby](../JFormFieldCreatedby)
 
 **Returns:** string - The field input markup.
 

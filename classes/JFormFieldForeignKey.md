@@ -1,7 +1,7 @@
 # [PubDB](../home.md)
 
 # Class: \JFormFieldForeignKey
-### Namespace: [\](../namespaces/default.md)
+### Namespace: [\](../namespaces/default)
 ---
 **Summary:**
 
@@ -12,18 +12,18 @@ Supports a value from an external table
 * No constants found
 ---
 ### Properties
-* [protected $type](../classes/JFormFieldForeignKey.md#property_type)
-* [private $input_type](../classes/JFormFieldForeignKey.md#property_input_type)
-* [private $table](../classes/JFormFieldForeignKey.md#property_table)
-* [private $key_field](../classes/JFormFieldForeignKey.md#property_key_field)
-* [private $value_field](../classes/JFormFieldForeignKey.md#property_value_field)
+* [protected $type](../JFormFieldForeignKey.md#property_type)
+* [private $input_type](../JFormFieldForeignKey.md#property_input_type)
+* [private $table](../JFormFieldForeignKey.md#property_table)
+* [private $key_field](../JFormFieldForeignKey.md#property_key_field)
+* [private $value_field](../JFormFieldForeignKey.md#property_value_field)
 ---
 ### Methods
-* [public getAttribute()](../classes/JFormFieldForeignKey.md#method_getAttribute)
-* [protected getInput()](../classes/JFormFieldForeignKey.md#method_getInput)
+* [public getAttribute()](../JFormFieldForeignKey.md#method_getAttribute)
+* [protected getInput()](../JFormFieldForeignKey.md#method_getInput)
 ---
 ### Details
-* File: [administrator/models/fields/foreignkey.php](../files/administrator.models.fields.foreignkey.md)
+* File: [administrator/models/fields/foreignkey.php](../files/administrator.models.fields.foreignkey)
 * Package: Com_Pubdb
 * Class Hierarchy: 
   * [\Joomla\CMS\Form\FormField]()
@@ -98,7 +98,7 @@ public getAttribute(string  $attr_name, mixed  $default = null) : mixed
 Wrapper method for getting attributes from the form element
 
 **Details:**
-* Inherited From: [\JFormFieldForeignKey](../classes/JFormFieldForeignKey.md)
+* Inherited From: [\JFormFieldForeignKey](../JFormFieldForeignKey)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -120,7 +120,7 @@ protected getInput() : string
 Method to get the field input markup.
 
 **Details:**
-* Inherited From: [\JFormFieldForeignKey](../classes/JFormFieldForeignKey.md)
+* Inherited From: [\JFormFieldForeignKey](../JFormFieldForeignKey)
 
 **Returns:** string - The field input markup.
 

@@ -1,7 +1,7 @@
 # [PubDB](../home.md)
 
 # Class: \PubdbViewCitationstyle
-### Namespace: [\](../namespaces/default.md)
+### Namespace: [\](../namespaces/default)
 ---
 **Summary:**
 
@@ -12,16 +12,16 @@ View to edit
 * No constants found
 ---
 ### Properties
-* [protected $state](../classes/PubdbViewCitationstyle.md#property_state)
-* [protected $item](../classes/PubdbViewCitationstyle.md#property_item)
-* [protected $form](../classes/PubdbViewCitationstyle.md#property_form)
+* [protected $state](../PubdbViewCitationstyle.md#property_state)
+* [protected $item](../PubdbViewCitationstyle.md#property_item)
+* [protected $form](../PubdbViewCitationstyle.md#property_form)
 ---
 ### Methods
-* [public display()](../classes/PubdbViewCitationstyle.md#method_display)
-* [protected addToolbar()](../classes/PubdbViewCitationstyle.md#method_addToolbar)
+* [public display()](../PubdbViewCitationstyle.md#method_display)
+* [protected addToolbar()](../PubdbViewCitationstyle.md#method_addToolbar)
 ---
 ### Details
-* File: [administrator/views/citationstyle/view.html.php](../files/administrator.views.citationstyle.view.html.md)
+* File: [administrator/views/citationstyle/view.html.php](../files/administrator.views.citationstyle.view.html)
 * Package: Com_Pubdb
 * Class Hierarchy: 
   * [\Joomla\CMS\MVC\View\HtmlView]()
@@ -72,7 +72,7 @@ public display(string  $tpl = null) : void
 Display the view
 
 **Details:**
-* Inherited From: [\PubdbViewCitationstyle](../classes/PubdbViewCitationstyle.md)
+* Inherited From: [\PubdbViewCitationstyle](../PubdbViewCitationstyle)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -97,7 +97,7 @@ protected addToolbar() : void
 Add the page title and toolbar.
 
 **Details:**
-* Inherited From: [\PubdbViewCitationstyle](../classes/PubdbViewCitationstyle.md)
+* Inherited From: [\PubdbViewCitationstyle](../PubdbViewCitationstyle)
 ##### Throws:
 | Type | Description |
 | ---- | ----------- |

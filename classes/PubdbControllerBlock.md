@@ -1,7 +1,7 @@
 # [PubDB](../home.md)
 
 # Class: \PubdbControllerBlock
-### Namespace: [\](../namespaces/default.md)
+### Namespace: [\](../namespaces/default)
 ---
 **Summary:**
 
@@ -14,10 +14,10 @@ Block controller class.
 ### Properties
 ---
 ### Methods
-* [public __construct()](../classes/PubdbControllerBlock.md#method___construct)
+* [public __construct()](../PubdbControllerBlock.md#method___construct)
 ---
 ### Details
-* File: [administrator/controllers/block.php](../files/administrator.controllers.block.md)
+* File: [administrator/controllers/block.php](../files/administrator.controllers.block)
 * Package: Com_Pubdb
 * Class Hierarchy: 
   * [\Joomla\CMS\MVC\Controller\FormController]()
@@ -42,7 +42,7 @@ public __construct()
 Constructor
 
 **Details:**
-* Inherited From: [\PubdbControllerBlock](../classes/PubdbControllerBlock.md)
+* Inherited From: [\PubdbControllerBlock](../PubdbControllerBlock)
 ##### Throws:
 | Type | Description |
 | ---- | ----------- |

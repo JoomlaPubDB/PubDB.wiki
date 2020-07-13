@@ -1,7 +1,7 @@
 # [PubDB](../home.md)
 
 # Class: \RenanBr\BibTexParser\Test\Processor\TagCoverageTraitTest
-### Namespace: [\RenanBr\BibTexParser\Test\Processor](../namespaces/RenanBr.BibTexParser.Test.Processor.md)
+### Namespace: [\RenanBr\BibTexParser\Test\Processor](../namespaces/RenanBr.BibTexParser.Test.Processor)
 ---
 ---
 ### Constants
@@ -10,15 +10,15 @@
 ### Properties
 ---
 ### Methods
-* [public testZeroConfigurationMustCoverAllTags()](../classes/RenanBr.BibTexParser.Test.Processor.TagCoverageTraitTest.md#method_testZeroConfigurationMustCoverAllTags)
-* [public testWhitelistStrategy()](../classes/RenanBr.BibTexParser.Test.Processor.TagCoverageTraitTest.md#method_testWhitelistStrategy)
-* [public testDefaultStrategyMustActAsWhitelist()](../classes/RenanBr.BibTexParser.Test.Processor.TagCoverageTraitTest.md#method_testDefaultStrategyMustActAsWhitelist)
-* [public testBlacklist()](../classes/RenanBr.BibTexParser.Test.Processor.TagCoverageTraitTest.md#method_testBlacklist)
-* [public testCaseInsensitiveMatch()](../classes/RenanBr.BibTexParser.Test.Processor.TagCoverageTraitTest.md#method_testCaseInsensitiveMatch)
-* [private invokeGetCoveredTags()](../classes/RenanBr.BibTexParser.Test.Processor.TagCoverageTraitTest.md#method_invokeGetCoveredTags)
+* [public testZeroConfigurationMustCoverAllTags()](../RenanBr.BibTexParser.Test.Processor.TagCoverageTraitTest.md#method_testZeroConfigurationMustCoverAllTags)
+* [public testWhitelistStrategy()](../RenanBr.BibTexParser.Test.Processor.TagCoverageTraitTest.md#method_testWhitelistStrategy)
+* [public testDefaultStrategyMustActAsWhitelist()](../RenanBr.BibTexParser.Test.Processor.TagCoverageTraitTest.md#method_testDefaultStrategyMustActAsWhitelist)
+* [public testBlacklist()](../RenanBr.BibTexParser.Test.Processor.TagCoverageTraitTest.md#method_testBlacklist)
+* [public testCaseInsensitiveMatch()](../RenanBr.BibTexParser.Test.Processor.TagCoverageTraitTest.md#method_testCaseInsensitiveMatch)
+* [private invokeGetCoveredTags()](../RenanBr.BibTexParser.Test.Processor.TagCoverageTraitTest.md#method_invokeGetCoveredTags)
 ---
 ### Details
-* File: [administrator/helpers/vendor/renanbr/bibtex-parser/tests/Processor/TagCoverageTraitTest.php](../files/administrator.helpers.vendor.renanbr.bibtex-parser.tests.Processor.TagCoverageTraitTest.md)
+* File: [administrator/helpers/vendor/renanbr/bibtex-parser/tests/Processor/TagCoverageTraitTest.php](../files/administrator.helpers.vendor.renanbr.bibtex-parser.tests.Processor.TagCoverageTraitTest)
 * Package: Default
 * Class Hierarchy: 
   * [\PHPUnit\Framework\TestCase]()
@@ -39,7 +39,7 @@ public testZeroConfigurationMustCoverAllTags()
 ```
 
 **Details:**
-* Inherited From: [\RenanBr\BibTexParser\Test\Processor\TagCoverageTraitTest](../classes/RenanBr.BibTexParser.Test.Processor.TagCoverageTraitTest.md)
+* Inherited From: [\RenanBr\BibTexParser\Test\Processor\TagCoverageTraitTest](../RenanBr.BibTexParser.Test.Processor.TagCoverageTraitTest)
 
 
 
@@ -52,7 +52,7 @@ public testWhitelistStrategy()
 ```
 
 **Details:**
-* Inherited From: [\RenanBr\BibTexParser\Test\Processor\TagCoverageTraitTest](../classes/RenanBr.BibTexParser.Test.Processor.TagCoverageTraitTest.md)
+* Inherited From: [\RenanBr\BibTexParser\Test\Processor\TagCoverageTraitTest](../RenanBr.BibTexParser.Test.Processor.TagCoverageTraitTest)
 
 
 
@@ -65,7 +65,7 @@ public testDefaultStrategyMustActAsWhitelist()
 ```
 
 **Details:**
-* Inherited From: [\RenanBr\BibTexParser\Test\Processor\TagCoverageTraitTest](../classes/RenanBr.BibTexParser.Test.Processor.TagCoverageTraitTest.md)
+* Inherited From: [\RenanBr\BibTexParser\Test\Processor\TagCoverageTraitTest](../RenanBr.BibTexParser.Test.Processor.TagCoverageTraitTest)
 
 
 
@@ -78,7 +78,7 @@ public testBlacklist()
 ```
 
 **Details:**
-* Inherited From: [\RenanBr\BibTexParser\Test\Processor\TagCoverageTraitTest](../classes/RenanBr.BibTexParser.Test.Processor.TagCoverageTraitTest.md)
+* Inherited From: [\RenanBr\BibTexParser\Test\Processor\TagCoverageTraitTest](../RenanBr.BibTexParser.Test.Processor.TagCoverageTraitTest)
 
 
 
@@ -91,7 +91,7 @@ public testCaseInsensitiveMatch()
 ```
 
 **Details:**
-* Inherited From: [\RenanBr\BibTexParser\Test\Processor\TagCoverageTraitTest](../classes/RenanBr.BibTexParser.Test.Processor.TagCoverageTraitTest.md)
+* Inherited From: [\RenanBr\BibTexParser\Test\Processor\TagCoverageTraitTest](../RenanBr.BibTexParser.Test.Processor.TagCoverageTraitTest)
 
 
 
@@ -104,7 +104,7 @@ private invokeGetCoveredTags(  $trait,   $tags)
 ```
 
 **Details:**
-* Inherited From: [\RenanBr\BibTexParser\Test\Processor\TagCoverageTraitTest](../classes/RenanBr.BibTexParser.Test.Processor.TagCoverageTraitTest.md)
+* Inherited From: [\RenanBr\BibTexParser\Test\Processor\TagCoverageTraitTest](../RenanBr.BibTexParser.Test.Processor.TagCoverageTraitTest)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |

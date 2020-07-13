@@ -1,7 +1,7 @@
 # [PubDB](../home.md)
 
 # Class: \PubdbViewPublishers
-### Namespace: [\](../namespaces/default.md)
+### Namespace: [\](../namespaces/default)
 ---
 **Summary:**
 
@@ -12,18 +12,18 @@ View class for a list of Pubdb.
 * No constants found
 ---
 ### Properties
-* [protected $items](../classes/PubdbViewPublishers.md#property_items)
-* [protected $pagination](../classes/PubdbViewPublishers.md#property_pagination)
-* [protected $state](../classes/PubdbViewPublishers.md#property_state)
+* [protected $items](../PubdbViewPublishers.md#property_items)
+* [protected $pagination](../PubdbViewPublishers.md#property_pagination)
+* [protected $state](../PubdbViewPublishers.md#property_state)
 ---
 ### Methods
-* [public display()](../classes/PubdbViewPublishers.md#method_display)
-* [public getState()](../classes/PubdbViewPublishers.md#method_getState)
-* [protected addToolbar()](../classes/PubdbViewPublishers.md#method_addToolbar)
-* [protected getSortFields()](../classes/PubdbViewPublishers.md#method_getSortFields)
+* [public display()](../PubdbViewPublishers.md#method_display)
+* [public getState()](../PubdbViewPublishers.md#method_getState)
+* [protected addToolbar()](../PubdbViewPublishers.md#method_addToolbar)
+* [protected getSortFields()](../PubdbViewPublishers.md#method_getSortFields)
 ---
 ### Details
-* File: [administrator/views/publishers/view.html.php](../files/administrator.views.publishers.view.html.md)
+* File: [administrator/views/publishers/view.html.php](../files/administrator.views.publishers.view.html)
 * Package: Com_Pubdb
 * Class Hierarchy: 
   * [\Joomla\CMS\MVC\View\HtmlView]()
@@ -74,7 +74,7 @@ public display(string  $tpl = null) : void
 Display the view
 
 **Details:**
-* Inherited From: [\PubdbViewPublishers](../classes/PubdbViewPublishers.md)
+* Inherited From: [\PubdbViewPublishers](../PubdbViewPublishers)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -99,7 +99,7 @@ public getState(mixed  $state) : boolean
 Check if state is set
 
 **Details:**
-* Inherited From: [\PubdbViewPublishers](../classes/PubdbViewPublishers.md)
+* Inherited From: [\PubdbViewPublishers](../PubdbViewPublishers)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -120,7 +120,7 @@ protected addToolbar() : void
 Add the page title and toolbar.
 
 **Details:**
-* Inherited From: [\PubdbViewPublishers](../classes/PubdbViewPublishers.md)
+* Inherited From: [\PubdbViewPublishers](../PubdbViewPublishers)
 
 **Returns:** void
 
@@ -141,7 +141,7 @@ protected getSortFields() : void
 Method to order fields
 
 **Details:**
-* Inherited From: [\PubdbViewPublishers](../classes/PubdbViewPublishers.md)
+* Inherited From: [\PubdbViewPublishers](../PubdbViewPublishers)
 
 **Returns:** void
 

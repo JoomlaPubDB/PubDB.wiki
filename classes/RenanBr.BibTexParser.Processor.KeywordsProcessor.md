@@ -1,7 +1,7 @@
 # [PubDB](../home.md)
 
 # Class: \RenanBr\BibTexParser\Processor\KeywordsProcessor
-### Namespace: [\RenanBr\BibTexParser\Processor](../namespaces/RenanBr.BibTexParser.Processor.md)
+### Namespace: [\RenanBr\BibTexParser\Processor](../namespaces/RenanBr.BibTexParser.Processor)
 ---
 **Summary:**
 
@@ -12,22 +12,22 @@ Splits tags contents as array.
 * No constants found
 ---
 ### Properties
-* [private $tagCoverageList](../classes/RenanBr.BibTexParser.Processor.TagCoverageTrait.md#property_tagCoverageList)
-* [private $tagCoverageStrategy](../classes/RenanBr.BibTexParser.Processor.TagCoverageTrait.md#property_tagCoverageStrategy)
+* [private $tagCoverageList](../RenanBr.BibTexParser.Processor.TagCoverageTrait.md#property_tagCoverageList)
+* [private $tagCoverageStrategy](../RenanBr.BibTexParser.Processor.TagCoverageTrait.md#property_tagCoverageStrategy)
 ---
 ### Methods
-* [public setTagCoverage()](../classes/RenanBr.BibTexParser.Processor.TagCoverageTrait.md#method_setTagCoverage)
-* [public __construct()](../classes/RenanBr.BibTexParser.Processor.KeywordsProcessor.md#method___construct)
-* [public __invoke()](../classes/RenanBr.BibTexParser.Processor.KeywordsProcessor.md#method___invoke)
-* [protected getCoveredTags()](../classes/RenanBr.BibTexParser.Processor.TagCoverageTrait.md#method_getCoveredTags)
+* [public setTagCoverage()](../RenanBr.BibTexParser.Processor.TagCoverageTrait.md#method_setTagCoverage)
+* [public __construct()](../RenanBr.BibTexParser.Processor.KeywordsProcessor.md#method___construct)
+* [public __invoke()](../RenanBr.BibTexParser.Processor.KeywordsProcessor.md#method___invoke)
+* [protected getCoveredTags()](../RenanBr.BibTexParser.Processor.TagCoverageTrait.md#method_getCoveredTags)
 ---
 ### Details
-* File: [administrator/helpers/vendor/renanbr/bibtex-parser/src/Processor/KeywordsProcessor.php](../files/administrator.helpers.vendor.renanbr.bibtex-parser.src.Processor.KeywordsProcessor.md)
+* File: [administrator/helpers/vendor/renanbr/bibtex-parser/src/Processor/KeywordsProcessor.php](../files/administrator.helpers.vendor.renanbr.bibtex-parser.src.Processor.KeywordsProcessor)
 * Package: Default
 * Class Hierarchy:
   * \RenanBr\BibTexParser\Processor\KeywordsProcessor
 * Uses Traits:
-  * [\RenanBr\BibTexParser\Processor\TagCoverageTrait](../classes/RenanBr.BibTexParser.Processor.TagCoverageTrait.md)
+  * [\RenanBr\BibTexParser\Processor\TagCoverageTrait](../RenanBr.BibTexParser.Processor.TagCoverageTrait)
 ---
 ## Properties
 <a name="property_tagCoverageList"></a>
@@ -36,7 +36,7 @@ Splits tags contents as array.
 **Type:** array
 
 **Details:**
-* Inherited From: [\RenanBr\BibTexParser\Processor\TagCoverageTrait](../classes/RenanBr.BibTexParser.Processor.TagCoverageTrait.md)
+* Inherited From: [\RenanBr\BibTexParser\Processor\TagCoverageTrait](../RenanBr.BibTexParser.Processor.TagCoverageTrait)
 
 
 <a name="property_tagCoverageStrategy"></a>
@@ -45,7 +45,7 @@ Splits tags contents as array.
 **Type:** string
 
 **Details:**
-* Inherited From: [\RenanBr\BibTexParser\Processor\TagCoverageTrait](../classes/RenanBr.BibTexParser.Processor.TagCoverageTrait.md)
+* Inherited From: [\RenanBr\BibTexParser\Processor\TagCoverageTrait](../RenanBr.BibTexParser.Processor.TagCoverageTrait)
 
 
 
@@ -59,7 +59,7 @@ public setTagCoverage(array  $tags, string  $strategy = null)
 ```
 
 **Details:**
-* Inherited From: [\RenanBr\BibTexParser\Processor\TagCoverageTrait](../classes/RenanBr.BibTexParser.Processor.TagCoverageTrait.md)
+* Inherited From: [\RenanBr\BibTexParser\Processor\TagCoverageTrait](../RenanBr.BibTexParser.Processor.TagCoverageTrait)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -77,7 +77,7 @@ public __construct()
 ```
 
 **Details:**
-* Inherited From: [\RenanBr\BibTexParser\Processor\KeywordsProcessor](../classes/RenanBr.BibTexParser.Processor.KeywordsProcessor.md)
+* Inherited From: [\RenanBr\BibTexParser\Processor\KeywordsProcessor](../RenanBr.BibTexParser.Processor.KeywordsProcessor)
 
 
 
@@ -90,7 +90,7 @@ public __invoke(array  $entry) : array
 ```
 
 **Details:**
-* Inherited From: [\RenanBr\BibTexParser\Processor\KeywordsProcessor](../classes/RenanBr.BibTexParser.Processor.KeywordsProcessor.md)
+* Inherited From: [\RenanBr\BibTexParser\Processor\KeywordsProcessor](../RenanBr.BibTexParser.Processor.KeywordsProcessor)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -115,7 +115,7 @@ Calculates which tags are covered.
 The search performed internally is case-insensitive.
 
 **Details:**
-* Inherited From: [\RenanBr\BibTexParser\Processor\TagCoverageTrait](../classes/RenanBr.BibTexParser.Processor.TagCoverageTrait.md)
+* Inherited From: [\RenanBr\BibTexParser\Processor\TagCoverageTrait](../RenanBr.BibTexParser.Processor.TagCoverageTrait)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |

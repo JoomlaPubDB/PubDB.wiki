@@ -1,7 +1,7 @@
 # [PubDB](../home.md)
 
 # Class: \PubdbTableliterature
-### Namespace: [\](../namespaces/default.md)
+### Namespace: [\](../namespaces/default)
 ---
 **Summary:**
 
@@ -14,17 +14,17 @@ literature Table class
 ### Properties
 ---
 ### Methods
-* [public __construct()](../classes/PubdbTableliterature.md#method___construct)
-* [public bind()](../classes/PubdbTableliterature.md#method_bind)
-* [public check()](../classes/PubdbTableliterature.md#method_check)
-* [public publish()](../classes/PubdbTableliterature.md#method_publish)
-* [public delete()](../classes/PubdbTableliterature.md#method_delete)
-* [protected _getAssetName()](../classes/PubdbTableliterature.md#method__getAssetName)
-* [protected _getAssetParentId()](../classes/PubdbTableliterature.md#method__getAssetParentId)
-* [private JAccessRulestoArray()](../classes/PubdbTableliterature.md#method_JAccessRulestoArray)
+* [public __construct()](../PubdbTableliterature.md#method___construct)
+* [public bind()](../PubdbTableliterature.md#method_bind)
+* [public check()](../PubdbTableliterature.md#method_check)
+* [public publish()](../PubdbTableliterature.md#method_publish)
+* [public delete()](../PubdbTableliterature.md#method_delete)
+* [protected _getAssetName()](../PubdbTableliterature.md#method__getAssetName)
+* [protected _getAssetParentId()](../PubdbTableliterature.md#method__getAssetParentId)
+* [private JAccessRulestoArray()](../PubdbTableliterature.md#method_JAccessRulestoArray)
 ---
 ### Details
-* File: [administrator/tables/literature.php](../files/administrator.tables.literature.md)
+* File: [administrator/tables/literature.php](../files/administrator.tables.literature)
 * Package: Com_Pubdb
 * Class Hierarchy: 
   * [\Joomla\CMS\Table\Table]()
@@ -49,7 +49,7 @@ public __construct(  $db)
 Constructor
 
 **Details:**
-* Inherited From: [\PubdbTableliterature](../classes/PubdbTableliterature.md)
+* Inherited From: [\PubdbTableliterature](../PubdbTableliterature)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -70,7 +70,7 @@ public bind(array  $array, mixed  $ignore = &#039;&#039;) : null&amp;#124;string
 Overloaded bind function to pre-process the params.
 
 **Details:**
-* Inherited From: [\PubdbTableliterature](../classes/PubdbTableliterature.md)
+* Inherited From: [\PubdbTableliterature](../PubdbTableliterature)
 * See Also:
  * [\JTable:bind]()
 ##### Parameters:
@@ -102,7 +102,7 @@ public check() : boolean
 Overloaded check function
 
 **Details:**
-* Inherited From: [\PubdbTableliterature](../classes/PubdbTableliterature.md)
+* Inherited From: [\PubdbTableliterature](../PubdbTableliterature)
 
 **Returns:** boolean
 
@@ -121,7 +121,7 @@ table.  The method respects checked out rows by other users and will attempt
 to checkin rows that it can after adjustments are made.
 
 **Details:**
-* Inherited From: [\PubdbTableliterature](../classes/PubdbTableliterature.md)
+* Inherited From: [\PubdbTableliterature](../PubdbTableliterature)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -153,7 +153,7 @@ public delete(mixed  $pk = null) : boolean
 Delete a record by id
 
 **Details:**
-* Inherited From: [\PubdbTableliterature](../classes/PubdbTableliterature.md)
+* Inherited From: [\PubdbTableliterature](../PubdbTableliterature)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
@@ -174,7 +174,7 @@ protected _getAssetName() : string
 Define a namespaced asset name for inclusion in the #__assets table
 
 **Details:**
-* Inherited From: [\PubdbTableliterature](../classes/PubdbTableliterature.md)
+* Inherited From: [\PubdbTableliterature](../PubdbTableliterature)
 * See Also:
  * [\Joomla\CMS\Table\Table::_getAssetName]()
 
@@ -193,7 +193,7 @@ protected _getAssetParentId(\JTable  $table = null, integer  $id = null) : mixed
 Returns the parent asset's id. If you have a tree structure, retrieve the parent's id using the external key field
 
 **Details:**
-* Inherited From: [\PubdbTableliterature](../classes/PubdbTableliterature.md)
+* Inherited From: [\PubdbTableliterature](../PubdbTableliterature)
 * See Also:
  * [\Joomla\CMS\Table\Table::_getAssetParentId]()
 ##### Parameters:
@@ -217,7 +217,7 @@ private JAccessRulestoArray(array  $jaccessrules) : array
 This function convert an array of JAccessRule objects into an rules array.
 
 **Details:**
-* Inherited From: [\PubdbTableliterature](../classes/PubdbTableliterature.md)
+* Inherited From: [\PubdbTableliterature](../PubdbTableliterature)
 ##### Parameters:
 | Type | Name | Description |
 | ---- | ---- | ----------- |
