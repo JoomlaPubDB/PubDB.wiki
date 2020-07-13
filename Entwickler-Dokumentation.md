@@ -12,6 +12,8 @@ Hauptsächlich bearbeitete Dateien:
 * [PubdbControllerPublicationlists](PubdbControllerPublicationlists)
 * [PubdbModelPublicationlists](PubdbModelPublicationlists)
 * [ModPubdbHelper](ModPubdbHelper)
+* [PubdbViewCitationstyle](PubdbViewCitationstyle)
+* [PubdbLiteraturesCitation](PubdbLiteraturesCitation)
 
 Der Einstieg in die PHP Doku ist hier:
 [PHP Klassen Dokumentation](PHP-Doku)
