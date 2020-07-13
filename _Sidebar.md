@@ -1,3 +1,6 @@
-# [ Admin Doku](https://github.com/JoomlaPubDB/PubDB/wiki/Admin-Dokumentation)
+# [ Home](https://github.com/JoomlaPubDB/PubDB/wiki)
 
-[test](https://github.com/JoomlaPubDB/PubDB/wiki/test)
+[Entwickler-Dokumentation](https://github.com/JoomlaPubDB/PubDB/wiki/Entwickler-Dokumentation)
+<br>
+[Anwender-Dokumentation](https://github.com/JoomlaPubDB/PubDB/wiki/Anwender-Dokumentation)
+<br>
