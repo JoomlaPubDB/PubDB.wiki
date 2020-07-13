@@ -1,4 +1,4 @@
-Willkommen im PubDB wiki!
+Willkommen im PubDB-Wiki!
 <br>
 <br>
 <br>
