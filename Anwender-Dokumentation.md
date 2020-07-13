@@ -29,7 +29,7 @@ Die angelegten Literatureinträge können durch das Anlegen von Menüpunkten ver
 [![5 Literaturliste als Menü-Punkt anlegen](http://img.youtube.com/vi/aRtPEX4-rL8/0.jpg)](http://www.youtube.com/watch?v=aRtPEX4-rL8 "5 Literaturliste als Menü-Punkt anlegen")
 
   * [6 Literaturdaten importieren](https://www.youtube.com/watch?v=vh8hi9uwj0U&list=PLz4tlIoBD0NY_LWyk_TBbkKZ_SwxlIGq8&index=6)<br>
-Um dem Administrator auch das veröffentlichen der Bibliografie zu ermöglichen, gibt es die Möglichkeit des Imports. Die biblio- graphischen Angaben können aus einer Literaturdatenverwaltungssoftware als .bib-File exportiert werden. Diese Datei kann anschließend importiert werden und die Inhalte sind sofort verfügbar. Dadurch kann sehr schnell eine bestehende, umfangreiche Bibliografie veröffentlicht werden.<br>
+Um dem Administrator auch das veröffentlichen der Bibliografie zu ermöglichen, gibt es die Möglichkeit des Imports. Die bibliographischen Angaben können aus einer Literaturdatenverwaltungssoftware als .bib-File exportiert werden. Diese Datei kann anschließend importiert werden und die Inhalte sind sofort verfügbar. Dadurch kann sehr schnell eine bestehende, umfangreiche Bibliografie veröffentlicht werden.<br>
 [![6 Literaturdaten importieren](http://img.youtube.com/vi/vh8hi9uwj0U/0.jpg)](http://www.youtube.com/watch?v=vh8hi9uwj0U "6 Literaturdaten importieren")
 
   * [7 Menü-Eintrag Literaturliste konfigurieren, Export](https://www.youtube.com/watch?v=zBVUnR79vZE&list=PLz4tlIoBD0NY_LWyk_TBbkKZ_SwxlIGq8&index=7)<br>
@@ -37,7 +37,7 @@ Die Anzeige einer Literaturliste kann im Backend unter dem angelegten Menüpunkt
 [![7 Menü-Eintrag Literaturliste konfigurieren, Export](http://img.youtube.com/vi/zBVUnR79vZE/0.jpg)](http://www.youtube.com/watch?v=zBVUnR79vZE "7 Menü-Eintrag Literaturliste konfigurieren, Export")
 
   * [8 Modul anlegen und in Beitrag einbinden](https://www.youtube.com/watch?v=BIS-02LFTEU&list=PLz4tlIoBD0NY_LWyk_TBbkKZ_SwxlIGq8&index=8)<br>
-Die eben unter Punkt „7 Menü-Eintrag Literaturliste konfigurie- ren, Export“ beschriebenen Konfigurationsmöglichkeiten zur Veröffentlichung stehen dem Administrator auch beim Anlegen von Modulen zur Verfügung. Dadurch lassen sich thematisch un- terschiedlich zusammengesetzte Listen erstellen und als Modul in Beiträge einbinden.<br>
+Die eben unter Punkt „7 Menü-Eintrag Literaturliste konfigurieren, Export“ beschriebenen Konfigurationsmöglichkeiten zur Veröffentlichung stehen dem Administrator auch beim Anlegen von Modulen zur Verfügung. Dadurch lassen sich thematisch unterschiedlich zusammengesetzte Listen erstellen und als Modul in Beiträge einbinden.<br>
 [![8 Modul anlegen und in Beitrag einbinden](http://img.youtube.com/vi/BIS-02LFTEU/0.jpg)](http://www.youtube.com/watch?v=BIS-02LFTEU "8 Modul anlegen und in Beitrag einbinden")
 
 
@@ -46,5 +46,5 @@ Es können eigene Zitierstile erstellt werden, hierzu gibt es im Backend ein Men
 [![9 Zitierstil erstellen](http://img.youtube.com/vi/pXEV84iVeEk/0.jpg)](http://www.youtube.com/watch?v=pXEV84iVeEk "9 Zitierstil erstellen")
 
   * [10 Extension deinstallieren (Achtung! Daten werden gelöscht!)](https://www.youtube.com/watch?v=_0nWlEijQVM&list=PLz4tlIoBD0NY_LWyk_TBbkKZ_SwxlIGq8&index=10)<br>
-Die Extension kann restlos aus der Joomla!-Instanz entfernt wer- den. Dazu müssen lediglich die drei Teile Komponente, Modul und das Such-Plug-In deinstalliert werden. Dabei ist zu beachten, dass dadurch auch die Daten verloren gehen, da die Datentabellen gelöscht werden. Deshalb sollte vorher unbedingt ein Export der Bibliografie erfolgen.<br>
+Die Extension kann restlos aus der Joomla!-Instanz entfernt werden. Dazu müssen lediglich die drei Teile Komponente, Modul und das Such-Plug-In deinstalliert werden. Dabei ist zu beachten, dass dadurch auch die Daten verloren gehen, da die Datentabellen gelöscht werden. Deshalb sollte vorher unbedingt ein Export der Bibliografie erfolgen.<br>
 [![10 Extension deinstallieren (Achtung! Daten werden gelöscht!)](http://img.youtube.com/vi/_0nWlEijQVM/0.jpg)](http://www.youtube.com/watch?v=_0nWlEijQVM "10 Extension deinstallieren (Achtung! Daten werden gelöscht!)")
